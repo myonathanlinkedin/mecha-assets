@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "asset_repository": "https://github.com/myonathanlinkedin/mecha-assets",
   "asset_cdn_base_url": "https://raw.githubusercontent.com/myonathanlinkedin/mecha-assets/main",
-  "last_synced": "2026-11-28T21:01:49.933156+00:00",
+  "last_synced": "2026-11-28T23:01:58.848568+00:00",
   "baselines": [
     {
       "id": "baseline_gundam_frame_v1",
@@ -90,7 +90,7 @@
       ]
     }
   ],
-  "last_synthesized_utc": "2026-11-28T21:01:49Z",
+  "last_synthesized_utc": "2026-11-28T23:01:58Z",
   "manifest_tier": "public_cdn_sanitized",
   "modular_parts": [
     {
@@ -121800,6 +121800,1251 @@
         ],
         "topology_hash": "8df54b95f1964438",
         "composition_key": "orbital_funnel_ring_halo+twin_over_shoulder_cannons+destiny_phantom+g_3d51db"
+      }
+    },
+    {
+      "part_id": "llm_gen_head_sensor_121_76cbad",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-HED-975",
+      "name": "RX-93 ν Gundam Sensor Hood Kit",
+      "category": "modular_mission_pack",
+      "primary_hardpoint": "HP-01",
+      "slot_group": "head_sensor",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP01-CRANIAL",
+      "entropy_seed": "67817953c8006b6a739e23add64c37bb4829a9284ff6f01ab4d0040d0af26b48",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 850,
+        "thrust_kgf": 0,
+        "reactor_draw_kw": 210
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-01",
+        "HP-02"
+      ],
+      "structural_specs": {
+        "mass_kg": 850,
+        "bom_computed_mass_kg": 850,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-01",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -13.55,
+            -1.689,
+            -10.2
+          ],
+          "max": [
+            13.55,
+            19.0,
+            6.905
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_head_sensor_121_76cbad.glb",
+          "sha256_hash": "5489d36c4e9cd32aa0d8524b971c6dcc7f289af3ae9bc974c2aa32f1ced63181",
+          "file_size_bytes": 128728,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "High‑precision long‑range targeting and battlefield awareness using the ν Gundam’s forward‑sloped visor and twin sensor ears.",
+        "reactor_power_draw_kw": 210,
+        "vernier_thrust_kgf": 0
+      },
+      "reference_sources": [
+        {
+          "title": "RX-93 ν Gundam",
+          "url": "https://gundam.fandom.com/wiki/RX-93_%CE%BD_Gundam",
+          "source": "Gundam Wiki",
+          "summary": "The RX-93 ν Gundam was one of the most advanced mobile suits during the Second Neo Zeon War in U.C. 0093, and was used by Amuro Ray who was also involved in designing the machine. It was manufactured at Anaheim Electronics' Von Braun plant and hastily completed in a short period of time (about three months) under the supervision of chief engineer October Saran. Its design was based on the average specification values of each successive generations of Gundam-type units from the original RX-78-2 Gundam to the MSZ-010"
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "RX-93 ν Gundam Sensor Hood Kit",
+        "concept_slug": "nu_gundam_head_sensor_hood",
+        "concept_tokens": [
+          "hood",
+          "sensor"
+        ],
+        "component_count": 10,
+        "primitive_types": 5,
+        "primitive_counts": {
+          "sculpted_pod": 1,
+          "machined_sensor_bezel": 1,
+          "cylinder": 3,
+          "fin": 1,
+          "box": 4
+        },
+        "aabb_size_mm": [
+          27.1,
+          20.7,
+          17.1
+        ],
+        "aabb_ratios": [
+          1.0,
+          0.763,
+          0.631
+        ],
+        "topology_hash": "79516c209b4d66d5",
+        "composition_key": "sniper_optical_visor_hood+dual_temple_vulcans+rear_cooling_crest+twin_vfin_antennae+kampfer_midnight+g_73bed4"
+      }
+    },
+    {
+      "part_id": "llm_gen_chest_armor_121_12a331",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-CHS-976",
+      "name": "XXXG-01H Heavyarms Barton Suppressive Cuirass",
+      "category": "armor",
+      "primary_hardpoint": "HP-09",
+      "slot_group": "chest_armor",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP09-PECTORAL",
+      "entropy_seed": "c3d8092bb7e30f3ae5a11efa509d05316b3090553738649df5c140f27ad05da8",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 4200,
+        "thrust_kgf": 185000,
+        "reactor_draw_kw": 1450
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-09",
+        "HP-10"
+      ],
+      "structural_specs": {
+        "mass_kg": 4200,
+        "bom_computed_mass_kg": 4200,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-09",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -18.717,
+            -4.477,
+            0.2
+          ],
+          "max": [
+            18.717,
+            8.458,
+            11.441
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_chest_armor_121_12a331.glb",
+          "sha256_hash": "d60c239c0903687c18cd4b4b4fbe9f4405321adb34659530e576d44f67f58246",
+          "file_size_bytes": 248788,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "Long-range suppressive fire chest armor integrating twin mega-particle rib cannons and stepped radiator vents for sustained battleship-level output.",
+        "reactor_power_draw_kw": 1450,
+        "vernier_thrust_kgf": 185000
+      },
+      "reference_sources": [
+        {
+          "title": "XXXG-01H Gundam Heavyarms",
+          "url": "https://gundam.fandom.com/wiki/XXXG-01H_Gundam_Heavyarms",
+          "source": "Gundam Wiki",
+          "summary": "Created by Gundam Scientist Doktor S, the XXXG-01H Gundam Heavyarms was developed in the L3 Colonies under the financial support of the Barton Foundation. The Heavyarms is a long-range attack unit with a variety of built-in firearms. Its design is a combination of the firepower aspect of the Wing Gundam Zero with an emphasis on overwhelming suppressive fire. Its overall firepower is comparable to 3 to 5 battleships', but its attack power drops drastically once it run out of ammunition. However, with the skilled cir"
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "XXXG-01H Heavyarms Barton Suppressive Cuirass",
+        "concept_slug": "heavyarms_barton_suppressive_cuirass",
+        "concept_tokens": [
+          "barton",
+          "cuirass",
+          "heavyarms",
+          "suppressive",
+          "xxxg"
+        ],
+        "component_count": 11,
+        "primitive_types": 6,
+        "primitive_counts": {
+          "sculpted_pod": 2,
+          "stepped_armor_panel": 2,
+          "recessed_vent_grille": 1,
+          "machined_sensor_bezel": 1,
+          "cylinder": 1,
+          "box": 4
+        },
+        "aabb_size_mm": [
+          37.4,
+          12.9,
+          11.2
+        ],
+        "aabb_ratios": [
+          1.0,
+          0.346,
+          0.3
+        ],
+        "topology_hash": "31c450640cf654e6",
+        "composition_key": "demolition_cage_bumper_plastron+center_mega_emitter+lower_abdominal_era+twin_pectoral_vents+upper_collar_gorget+destiny_phantom+g_8d636f"
+      }
+    },
+    {
+      "part_id": "llm_gen_shoulder_pods_121_81db89",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-SHL-977",
+      "name": "NZ-666 Kshatriya Miniature Shoulder Pods",
+      "category": "weapon",
+      "primary_hardpoint": "HP-03",
+      "slot_group": "shoulder_pods",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP03-SHOULDER",
+      "entropy_seed": "f2b34bb66c060396dbfe9fc6e015aa6da0d135c6b1c22fba5b4cdf1198930f69",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 950,
+        "thrust_kgf": 18000,
+        "reactor_draw_kw": 950
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-03",
+        "HP-05"
+      ],
+      "structural_specs": {
+        "mass_kg": 950,
+        "bom_computed_mass_kg": 950,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-03",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -59.207,
+            -13.256,
+            -15.228
+          ],
+          "max": [
+            59.207,
+            31.493,
+            14.028
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_shoulder_pods_121_81db89.glb",
+          "sha256_hash": "3385a8a0baeec2db78037bc8021fe3166ba97e3bb15a1893ef35f400df93ad18",
+          "file_size_bytes": 334076,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "Provides high‑mobility, shielded missile launch and forward sensor capability, mirroring the Kshatriya’s compact psycho‑frame thrust and close‑quarters combat focus.",
+        "reactor_power_draw_kw": 950,
+        "vernier_thrust_kgf": 18000
+      },
+      "reference_sources": [
+        {
+          "title": "NZ-666 Kshatriya",
+          "url": "https://gundam.fandom.com/wiki/NZ-666_Kshatriya",
+          "source": "Gundam Wiki",
+          "summary": "The NZ-666 Kshatriya was designed with the intention of miniaturizing the NZ-000 Queen Mansa - which was more than 40 meters tall - while retaining its performance. This was done through the implementation of new technology, including the installation of Psycho-Frame around its cockpit. Since Neo Zeon lost the ability to manufacture Psycho-Frame following the Second Neo Zeon War, the Kshatriya became a one-off unit. Another factor that contributed to its miniaturization was that most of its functions are concentrat"
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "NZ-666 Kshatriya Miniature Shoulder Pods",
+        "concept_slug": "kshatriya_shoulder_pod_zenith",
+        "concept_tokens": [
+          "kshatriya",
+          "miniature",
+          "pod",
+          "pods",
+          "zenith"
+        ],
+        "component_count": 11,
+        "primitive_types": 6,
+        "primitive_counts": {
+          "servo_drum": 1,
+          "box": 4,
+          "fin": 3,
+          "stepped_armor_panel": 1,
+          "machined_sensor_bezel": 1,
+          "cylinder": 1
+        },
+        "aabb_size_mm": [
+          118.4,
+          44.7,
+          29.3
+        ],
+        "aabb_ratios": [
+          1.0,
+          0.378,
+          0.247
+        ],
+        "topology_hash": "afce7585f45bbca2",
+        "composition_key": "wing_shield_binder_pauldrons+upper_missile_cap+kampfer_midnight+g_3a5295"
+      }
+    },
+    {
+      "part_id": "llm_gen_waist_ordnance_121_18a6dc",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-WST-978",
+      "name": "F91 Gundam Waist Missile & Ambac Pack",
+      "category": "armor",
+      "primary_hardpoint": "HP-13",
+      "slot_group": "waist_ordnance",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP13-WAIST",
+      "entropy_seed": "4e8a488b28ab499d07072cd21297361341a01929984d11b97108b954c9f4d813",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 2500,
+        "thrust_kgf": 120000,
+        "reactor_draw_kw": 1200
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-13",
+        "HP-17"
+      ],
+      "structural_specs": {
+        "mass_kg": 2500,
+        "bom_computed_mass_kg": 2500,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-13",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -34.12,
+            -6.736,
+            -23.152
+          ],
+          "max": [
+            34.12,
+            7.165,
+            -9.2
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_waist_ordnance_121_18a6dc.glb",
+          "sha256_hash": "045d12ac75186f629f27338dc2e8adf013abf5c826dafa84555cd737a673accd",
+          "file_size_bytes": 383312,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "Provides high-speed, multi-directional missile and ambac ordnance for rapid assault and close-range defense.",
+        "reactor_power_draw_kw": 1200,
+        "vernier_thrust_kgf": 120000
+      },
+      "reference_sources": [
+        {
+          "title": "F91 Gundam F91",
+          "url": "https://gundam.fandom.com/wiki/F91_Gundam_F91",
+          "source": "Gundam Wiki",
+          "summary": "Based on F90V Gundam F90 VSBR Type, the F91 Gundam F91 is a prototype machine created under SNRI’s ‘Formula Project’. The Formula Project, also known as F Project, is a miniaturized MS development program meant to address technological problems such as the upsizing and increasing cost of MS, and to rectify Anaheim Electronics’ monopolization of the MS industry. The F91 was developed to reached the ‘performance limit tidemark of present day MS’, and as such, its capabilities exceed that of contemporary machines. SNR"
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "F91 Gundam Waist Missile & Ambac Pack",
+        "concept_slug": "f91_waist_missile_ambac_pack",
+        "concept_tokens": [
+          "ambac",
+          "missile"
+        ],
+        "component_count": 13,
+        "primitive_types": 9,
+        "primitive_counts": {
+          "servo_drum": 1,
+          "sculpted_pod": 1,
+          "fin": 1,
+          "machined_sensor_bezel": 1,
+          "recessed_vent_grille": 1,
+          "box": 4,
+          "revolved": 2,
+          "stepped_armor_panel": 1,
+          "cylinder": 1
+        },
+        "aabb_size_mm": [
+          68.2,
+          13.9,
+          14.0
+        ],
+        "aabb_ratios": [
+          1.0,
+          0.204,
+          0.204
+        ],
+        "topology_hash": "6b4ce06e9a152876",
+        "composition_key": "twin_hip_missile_pods+forward_rail_prongs+kampfer_midnight+g_cab46e"
+      }
+    },
+    {
+      "part_id": "llm_gen_leg_thrusters_121_2cc7fa",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-LEG-979",
+      "name": "RX-78-02 HP‑24 Aero Interceptor Calf Thruster Kit",
+      "category": "propulsion",
+      "primary_hardpoint": "HP-24",
+      "slot_group": "leg_thrusters",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP24-CALF",
+      "entropy_seed": "a77305f04592463ba200a067a73dc6030bc683d40f2737fc9077f7f7c92e8cac",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 2100,
+        "thrust_kgf": 120000,
+        "reactor_draw_kw": 1200
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-24",
+        "HP-26"
+      ],
+      "structural_specs": {
+        "mass_kg": 2100,
+        "bom_computed_mass_kg": 2100,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-24",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -42.03,
+            -17.608,
+            -9.42
+          ],
+          "max": [
+            42.03,
+            12.003,
+            8.722
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_leg_thrusters_121_2cc7fa.glb",
+          "sha256_hash": "acf5a0e914b8c86c7f6ff0a5ee19440a29d016848a16a714595b4ea3e91b7cd2",
+          "file_size_bytes": 302300,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "Provides 150% thrust output with vectored ankle verniers for rapid maneuvering and high-speed thrust vectoring, ideal for close-quarters combat and rapid repositioning.",
+        "reactor_power_draw_kw": 1200,
+        "vernier_thrust_kgf": 120000
+      },
+      "reference_sources": [
+        {
+          "title": "RX-78-02 Gundam",
+          "url": "https://gundam.fandom.com/wiki/RX-78-02_Gundam",
+          "source": "Gundam Wiki",
+          "summary": "Its estimate generator output was from 1000&nbsp;kW to 1400&nbsp;kW, its target output was to be at least 150% of the RCX-76 . The operation tests of the RX-78-02, a prototype MS of the Earth Federation, were carried out in secret, but civilian Amuro Ray coincidentally became its pilot when Zeon Forces assaulted Side 7. The RX-78-02 utilizes its wide array of portable weapons such as its beam rifle and hyper bazooka. It also has fixed weaponry such as two shoulder magnums on the left shoulder, a gatling gun on the "
+        },
+        {
+          "title": "Mobile Suit Gundam: Hathaway",
+          "url": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Hathaway",
+          "source": "Wikipedia",
+          "summary": "Mobile Suit Gundam: Hathaway (Japanese: 機動戦士ガンダム 閃光のハサウェイ, Hepburn: Kidō Senshi Gandamu Senkō no Hasauei; lit. 'Mobile Suit Gundam: Hathaway's Flash') is a Japanese science fiction animated film and the first part of a planned trilogy in the Gundam franchise. Adapted from the 1989–1990 novel of the same name by Yoshiyuki Tomino, it is directed by Shuko Murase, written by Yasuyuki Muto, scored by Hiroyuki Sawano, and "
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "RX-78-02 HP‑24 Aero Interceptor Calf Thruster Kit",
+        "concept_slug": "hp24_aero_interceptor_calf_thruster",
+        "concept_tokens": [
+          "aero",
+          "interceptor",
+          "thruster"
+        ],
+        "component_count": 11,
+        "primitive_types": 5,
+        "primitive_counts": {
+          "sculpted_pod": 1,
+          "box": 4,
+          "cylinder": 4,
+          "stepped_armor_panel": 1,
+          "vernier": 1
+        },
+        "aabb_size_mm": [
+          84.1,
+          29.6,
+          18.1
+        ],
+        "aabb_ratios": [
+          1.0,
+          0.352,
+          0.216
+        ],
+        "topology_hash": "df90e89ff3d5ad4a",
+        "composition_key": "armored_missile_pod_greaves+forward_knee_spike+kampfer_midnight+g_3cb084"
+      }
+    },
+    {
+      "part_id": "llm_gen_aux_weapon_121_18a734",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-WPN-980",
+      "name": "RX-78-02 Side-7 Buster Verneir Mk.I",
+      "category": "weapon",
+      "primary_hardpoint": "HP-11",
+      "slot_group": "aux_weapon",
+      "weapon_grip_type": "melee_hilt_grip",
+      "adapter_id": "ADP-HP11-WEAPON",
+      "entropy_seed": "d4b81579f189a7bc87b52b85bef916c5e81215be86bc8fd80ba6e41990c78957",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 850,
+        "thrust_kgf": 4500,
+        "reactor_draw_kw": 320
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-11",
+        "HP-12"
+      ],
+      "structural_specs": {
+        "mass_kg": 850,
+        "bom_computed_mass_kg": 850,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-11",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -2.3,
+            -11.359,
+            -8.584
+          ],
+          "max": [
+            10.082,
+            45.488,
+            49.871
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_aux_weapon_121_18a734.glb",
+          "sha256_hash": "730d3f7ffdf2b5408cea202b5d3b1aa27d5f5cfffc8f3f55207cdb797ac30799",
+          "file_size_bytes": 59928,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "Primary anti-armor melee weapon integrating the RX-78-02's standard Buster Sword with pommel-mounted vernier thrusters for high-mobility thrust attacks.",
+        "reactor_power_draw_kw": 320,
+        "vernier_thrust_kgf": 4500
+      },
+      "reference_sources": [
+        {
+          "title": "RX-78-02 Gundam",
+          "url": "https://gundam.fandom.com/wiki/RX-78-02_Gundam",
+          "source": "Gundam Wiki",
+          "summary": "Its estimate generator output was from 1000&nbsp;kW to 1400&nbsp;kW, its target output was to be at least 150% of the RCX-76 . The operation tests of the RX-78-02, a prototype MS of the Earth Federation, were carried out in secret, but civilian Amuro Ray coincidentally became its pilot when Zeon Forces assaulted Side 7. The RX-78-02 utilizes its wide array of portable weapons such as its beam rifle and hyper bazooka. It also has fixed weaponry such as two shoulder magnums on the left shoulder, a gatling gun on the "
+        },
+        {
+          "title": "Gundam (fictional robot)",
+          "url": "https://en.wikipedia.org/wiki/Gundam_(fictional_robot)",
+          "source": "Wikipedia",
+          "summary": "The RX-78-2 Gundam (Japanese: RX-78-2 ガンダム, Hepburn: Āru Ekkusu Nanajū Hachi no Ni Gandamu) is a piloted mecha introduced in 1979 in Yoshiyuki Tomino's and Sunrise's anime series Mobile Suit Gundam. In the series, it is a prototype weapon used by the Earth Federation. The mecha ends up in the hands of Amuro Ray, the son of Tem Ray, who designed the Gundam. Amuro Ray goes on to pilot the mecha for the Earth Federation"
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "RX-78-02 Side-7 Buster Verneir Mk.I",
+        "concept_slug": "rx78_side7_buster_vernier",
+        "concept_tokens": [
+          "buster",
+          "side",
+          "verneir",
+          "vernier"
+        ],
+        "component_count": 9,
+        "primitive_types": 3,
+        "primitive_counts": {
+          "cylinder": 5,
+          "box": 1,
+          "spike": 3
+        },
+        "aabb_size_mm": [
+          12.4,
+          56.8,
+          58.5
+        ],
+        "aabb_ratios": [
+          0.212,
+          0.972,
+          1.0
+        ],
+        "topology_hash": "ebc9b392825d87cf",
+        "composition_key": "mega_siege_warhammer_mace+twin_guard_wings+exia_gn_cyan+g_ca87ec"
+      }
+    },
+    {
+      "part_id": "llm_gen_aux_shield_121_f41fb4",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-SHD-981",
+      "name": "RX-0 Physalis HP-07 Heavy Bunker Shield",
+      "category": "armor",
+      "primary_hardpoint": "HP-07",
+      "slot_group": "aux_shield",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP07-FOREARM",
+      "entropy_seed": "06f0e1b5958258abe98e464ac40f113aca560c4b2b3500161648e4b38422cbdd",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 1800,
+        "thrust_kgf": 50000,
+        "reactor_draw_kw": 1200
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-07",
+        "HP-08"
+      ],
+      "structural_specs": {
+        "mass_kg": 1800,
+        "bom_computed_mass_kg": 1800,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-07",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -18.097,
+            -26.631,
+            -18.166
+          ],
+          "max": [
+            -1.7,
+            18.034,
+            21.524
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_aux_shield_121_f41fb4.glb",
+          "sha256_hash": "df7e96aec67212cc7b06fad3e66c62d2a530cd4bd55bd5abff6c0972d5a382f7",
+          "file_size_bytes": 243460,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "Heavy-assault forearm shield integrating a nuclear-warhead I-Field emitter, missile micro-bay and ram spikes for close-range breaching and area denial.",
+        "reactor_power_draw_kw": 1200,
+        "vernier_thrust_kgf": 50000
+      },
+      "reference_sources": [
+        {
+          "title": "RX-78GP02A Gundam \"Physalis\"",
+          "url": "https://gundam.fandom.com/wiki/RX-78GP02A_Gundam_%22Physalis%22",
+          "source": "Gundam Wiki",
+          "summary": "The Gundam \"Physalis\" was initially supposed to be an assault-use, heavy mobile suit similar to the Principality of Zeon's Dom series. This was eventually dropped and replaced by the goal of being the most powerful MS to date. Inadvertently, this led to the Physalis being armed with the most deadly weapon available, a nuclear warhead. The second research division of Anaheim Electronics in charge of developing the Physalis was mainly comprised of former Zeon engineers, so Zeon-based technology is strongly incorporat"
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "RX-0 Physalis HP-07 Heavy Bunker Shield",
+        "concept_slug": "physalis_aux_shield_heavy",
+        "concept_tokens": [
+          "bunker",
+          "physalis",
+          "shield"
+        ],
+        "component_count": 21,
+        "primitive_types": 6,
+        "primitive_counts": {
+          "curved_armor_plate": 1,
+          "stepped_armor_panel": 3,
+          "machined_sensor_bezel": 1,
+          "box": 8,
+          "fin": 3,
+          "cylinder": 5
+        },
+        "aabb_size_mm": [
+          16.4,
+          44.7,
+          39.7
+        ],
+        "aabb_ratios": [
+          0.367,
+          1.0,
+          0.889
+        ],
+        "topology_hash": "e777180000bca79a",
+        "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+sazabi_verka+g_9f08a2"
+      }
+    },
+    {
+      "part_id": "llm_gen_dorsal_pack_121_b3d8b8",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-DPK-982",
+      "name": "Wing Zero Dorsal Pack",
+      "category": "propulsion",
+      "primary_hardpoint": "HP-00",
+      "slot_group": "dorsal_pack",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP00-DORSAL",
+      "entropy_seed": "c133afb521a2524b6b430bc9096fc244597edbcef53a1499eb3cba781a0bfd16",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 5200,
+        "thrust_kgf": 200000,
+        "reactor_draw_kw": 1200
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-00"
+      ],
+      "structural_specs": {
+        "mass_kg": 5200,
+        "bom_computed_mass_kg": 5200,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-00",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -37.774,
+            -21.736,
+            -25.0
+          ],
+          "max": [
+            37.774,
+            38.016,
+            8.0
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_dorsal_pack_121_b3d8b8.glb",
+          "sha256_hash": "9265e2a14fa8cbfafa6cdd6043a23985d520cdc9ef0f3477bbce1823625ded02",
+          "file_size_bytes": 319148,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "High‑speed mobile suit with advanced wing binders for rapid aerial maneuvers and integrated shoulder cannons.",
+        "reactor_power_draw_kw": 1200,
+        "vernier_thrust_kgf": 200000
+      },
+      "reference_sources": [
+        {
+          "title": "XXXG-00W0 Wing Gundam Zero",
+          "url": "https://gundam.fandom.com/wiki/XXXG-00W0_Wing_Gundam_Zero",
+          "source": "Gundam Wiki",
+          "summary": "Wing Zero was the first Gundam designed by the five engineers who had developed the OZ-00MS Tallgeese. Around A.C. 175, the MS, which was developed as a \"weapon\" by OZ, began to evolve as an epoch-making mobile weapon based on the Tallgeese (Prototype Leo). Meanwhile, several engineers that were at the core of the Tallgeese development ran away from OZ to develop even higher performance MS. Five of them gathered to develop a MS that would adopt \"technology and materials that did not yet exist at that point in time\""
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "Wing Zero Dorsal Pack",
+        "concept_slug": "wing_zero_dorsal_pack",
+        "concept_tokens": [
+          "wing",
+          "zero"
+        ],
+        "component_count": 23,
+        "primitive_types": 6,
+        "primitive_counts": {
+          "sculpted_pod": 1,
+          "machined_sensor_bezel": 1,
+          "cylinder": 10,
+          "box": 5,
+          "fin": 4,
+          "vernier": 2
+        },
+        "aabb_size_mm": [
+          75.5,
+          59.8,
+          33.0
+        ],
+        "aabb_ratios": [
+          1.0,
+          0.791,
+          0.437
+        ],
+        "topology_hash": "cce44b9ddecf9488",
+        "composition_key": "quad_xwing_aero_binder+twin_over_shoulder_cannons+tallgeese_imperial+g_99e894"
+      }
+    },
+    {
+      "part_id": "llm_gen_head_sensor_122_7cf7e6",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-HED-983",
+      "name": "MSA-0011 S Gundam Heavy Oni‑Crest Sensor Crown",
+      "category": "modular_mission_pack",
+      "primary_hardpoint": "HP-01",
+      "slot_group": "head_sensor",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP01-CRANIAL",
+      "entropy_seed": "801ee14211557a6c3a049c489ca7d1e4e050f18ebcca8fb692d7b2285b429072",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 5800,
+        "thrust_kgf": 150000,
+        "reactor_draw_kw": 1300
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-01",
+        "HP-02"
+      ],
+      "structural_specs": {
+        "mass_kg": 5800,
+        "bom_computed_mass_kg": 5800,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-01",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -14.967,
+            -2.016,
+            -12.312
+          ],
+          "max": [
+            14.967,
+            22.375,
+            4.328
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_head_sensor_122_7cf7e6.glb",
+          "sha256_hash": "2f7675a9289b0a4d647b64f98340caf169ab27d402004868f6d227a2c0454757",
+          "file_size_bytes": 182968,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "Provides reinforced sensor and command capabilities, integrating high‑gain AWACS radar with fortified Oni‑horn armor to endure heavy fire while coordinating battlefield data for th",
+        "reactor_power_draw_kw": 1300,
+        "vernier_thrust_kgf": 150000
+      },
+      "reference_sources": [
+        {
+          "title": "MSA-0011 S Gundam",
+          "url": "https://gundam.fandom.com/wiki/MSA-0011_S_Gundam",
+          "source": "Gundam Wiki",
+          "summary": "The S Gundam was a very heavily armed and armored mobile suit. Constructed from Gundarium γ alloy composite, it was able to take a physical pounding that would destroy a lesser mobile suit, which would come in handy with Ryou Roots's poor piloting skills. The S Gundam was a fourth generation MS developed by Anaheim Electronics following the MSZ-010 ΖΖ Gundam. Although it employs a core block system that shares similar features such as a system that allows independent operation of separated units, its design concept"
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "MSA-0011 S Gundam Heavy Oni‑Crest Sensor Crown",
+        "concept_slug": "s_gundam_heavy_awacs_oni_crest",
+        "concept_tokens": [
+          "awacs",
+          "crest",
+          "crown",
+          "msa",
+          "oni",
+          "sensor"
+        ],
+        "component_count": 13,
+        "primitive_types": 5,
+        "primitive_counts": {
+          "cylinder": 2,
+          "revolved": 2,
+          "box": 6,
+          "fin": 2,
+          "sculpted_pod": 1
+        },
+        "aabb_size_mm": [
+          29.9,
+          24.4,
+          16.6
+        ],
+        "aabb_ratios": [
+          1.0,
+          0.815,
+          0.556
+        ],
+        "topology_hash": "8931a57e7dc71f8f",
+        "composition_key": "quad_blade_awacs_crown+dual_temple_vulcans+rear_cooling_crest+twin_vfin_antennae+wing_zero_pearl+g_55cdcc"
+      }
+    },
+    {
+      "part_id": "llm_gen_chest_armor_122_20fbce",
+      "blueprint_family": "llm_freeform_cad",
+      "serial_number": "GXM-GEN-CHS-984",
+      "name": "ZGMF-X20A Strike Freedom Chest Gatling Armor",
+      "category": "armor",
+      "primary_hardpoint": "HP-09",
+      "slot_group": "chest_armor",
+      "weapon_grip_type": null,
+      "adapter_id": "ADP-HP09-PECTORAL",
+      "entropy_seed": "4753a53849688fa2dfaf10700d35f6497fe8c438dd4c860dc3747cf0467dd9de",
+      "synthesis_origin": "llm_cad_architect",
+      "llm_design_source": "web_grounded_groq_bandai_cad_v5_true_infinite",
+      "llm_blueprint_params": {
+        "mass_kg": 1200,
+        "thrust_kgf": 0,
+        "reactor_draw_kw": 120
+      },
+      "faction_compatibility": "universal_gundam_universe",
+      "compatible_hardpoints": [
+        "HP-09",
+        "HP-10"
+      ],
+      "structural_specs": {
+        "mass_kg": 1200,
+        "bom_computed_mass_kg": 1200,
+        "primary_material": "gundarium_alloy_gamma",
+        "center_of_mass": [
+          0.0,
+          48.0,
+          -18.0
+        ]
+      },
+      "hardpoints": [
+        {
+          "id": "HP-09",
+          "type": "uhis_trapezoidal_dovetail",
+          "position_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orientation_euler_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clearance_mm": 0.15
+        }
+      ],
+      "cad_mesh_definition": {
+        "format": "binary_gltf_glb",
+        "scale_ratio": "1:100",
+        "units": "millimeters",
+        "bounding_box_aabb_mm": {
+          "min": [
+            -18.527,
+            -4.259,
+            0.2
+          ],
+          "max": [
+            18.527,
+            11.944,
+            12.294
+          ]
+        },
+        "asset_reference": {
+          "relative_url": "models/parts/llm_gen_chest_armor_122_20fbce.glb",
+          "sha256_hash": "8267e7b5a1192abe2c38351e59a6defa3ae8ea3d36a22c9e625bd468ce23e457",
+          "file_size_bytes": 175560,
+          "compression": "meshopt"
+        }
+      },
+      "pbr_material": {
+        "color_hex": "#1a2530",
+        "roughness": 0.35,
+        "metalness": 0.85
+      },
+      "telemetry_and_lore": {
+        "operational_role": "Provides fast gatling fire support and central mega-emitter for beam shield activation, enabling suppression of enemy formations while preserving Armor.",
+        "reactor_power_draw_kw": 120,
+        "vernier_thrust_kgf": 0
+      },
+      "reference_sources": [
+        {
+          "title": "ZGMF-X20A Strike Freedom Gundam",
+          "url": "https://gundam.fandom.com/wiki/ZGMF-X20A_Strike_Freedom_Gundam",
+          "source": "Gundam Wiki",
+          "summary": "A mobile suit tuned to meet Kira Yamato's needs, the Strike Freedom has Variable Phase Shift Armor, and like its predecessor, ZGMF-X10A Freedom Gundam, is primarily armed with powerful ranged weapons. Its armaments include head-mounted CIWS, an abdomen-mounted multi-phase beam cannon, hip-mounted railguns, combinable beam sabers and beam rifles, Super DRAGOON pods controlled by an improved DRAGOON system, and beam shields. It is powered by the new Hyper-Deuterion Engine, and is also equipped with the Neutron Jammer"
+        }
+      ],
+      "geometry_fingerprint": {
+        "name": "ZGMF-X20A Strike Freedom Chest Gatling Armor",
+        "concept_slug": "strike_freedom_chest_gatling_emitter",
+        "concept_tokens": [
+          "emitter",
+          "freedom",
+          "gatling",
+          "strike",
+          "zgmf"
+        ],
+        "component_count": 10,
+        "primitive_types": 6,
+        "primitive_counts": {
+          "revolved": 1,
+          "cylinder": 2,
+          "sculpted_pod": 1,
+          "recessed_vent_grille": 1,
+          "fin": 1,
+          "box": 4
+        },
+        "aabb_size_mm": [
+          37.1,
+          16.2,
+          12.1
+        ],
+        "aabb_ratios": [
+          1.0,
+          0.437,
+          0.326
+        ],
+        "topology_hash": "46a1bfe6b30a5ab2",
+        "composition_key": "aero_intake_reactor_cowling+center_mega_emitter+lower_abdominal_era+twin_pectoral_vents+upper_collar_gorget+kampfer_midnight+g_d702af"
       }
     }
   ]
