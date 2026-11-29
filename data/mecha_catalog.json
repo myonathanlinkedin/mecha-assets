@@ -90,7 +90,7 @@
       ]
     }
   ],
-  "last_synthesized_utc": "2026-11-29T08:32:34Z",
+  "last_synthesized_utc": "2026-11-29T08:40:54Z",
   "manifest_tier": "public_cdn_sanitized",
   "modular_parts": [
     {
@@ -633,7 +633,7 @@
         "format": "binary_gltf_glb",
         "asset_reference": {
           "relative_url": "models/parts/weapon_beam_rifle_rx.glb",
-          "sha256_hash": "a00c495357e9d2d77335c008718309702df45f29b2ad14ca8c04cced5d163657",
+          "sha256_hash": "87b3af12e6b964683cb5bbb5834c38e642122438e852a0ae481aa72fdc6afeb5",
           "file_size_bytes": 107284,
           "compression": "meshopt"
         },
@@ -1398,7 +1398,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_weapon_hyper_bazooka.glb",
-          "sha256_hash": "6ad4c30baa277212e3dd0aa8e77ac77586387b458497f486d884548d73213eb0",
+          "sha256_hash": "3974e0d5307277890dcc9873ec71fc3e130f284587c929200eed3bc6ae95a89e",
           "file_size_bytes": 100180,
           "compression": "meshopt"
         },
@@ -2089,7 +2089,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_dorsal_funnel_containers.glb",
-          "sha256_hash": "ef112eec437d1fefdb8553c0bc7a530bae98a0e097ff98da97917362cb1da3f2",
+          "sha256_hash": "16429a1d88fb67810a32874ba6b9d432f5dd41cba2603f95e13f453e6f3f9da2",
           "file_size_bytes": 207516,
           "compression": "meshopt"
         }
@@ -3682,7 +3682,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_004_f4658c.glb",
-          "sha256_hash": "44f56d8dfef6a14e9ba850e690b8f9d9ad9942f82028a4fe7a78aef73d48350a",
+          "sha256_hash": "3609843a9dfd99ffc12fa0dd69944f567180c0d0cdd7a49e9c6c4d29c8f02a6b",
           "file_size_bytes": 114768,
           "compression": "meshopt"
         }
@@ -6706,7 +6706,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_006_d4b7c1.glb",
-          "sha256_hash": "2ded86ae0a236e34a22ccb8cf3e5036af3bc1a9743b5e2cca1fda9147a97eeb2",
+          "sha256_hash": "09da8e46fb7456c67bdbe037d97f19243d81fe88008b7ccca8de5ccd48d39c11",
           "file_size_bytes": 110568,
           "compression": "meshopt"
         }
@@ -7715,7 +7715,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_008_44ec6d.glb",
-          "sha256_hash": "6ea53fba8e87947c7ccdb2d8821837f6bf6044fb72131b8ca72d1a7e723585bc",
+          "sha256_hash": "6477625819e15252b899c4c36cd369bcea8507b799061ab8204153bc92f2019e",
           "file_size_bytes": 106244,
           "compression": "meshopt"
         }
@@ -10721,7 +10721,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_010_74f40d.glb",
-          "sha256_hash": "cdf8a48ae050de43e54be6a7502c47e3e585fb6407f15442bc5c63a92c99799e",
+          "sha256_hash": "1e5daebc1c011a226fe80cf4a6fedc28978b43076e8171b2eb77468046ac439b",
           "file_size_bytes": 116688,
           "compression": "meshopt"
         }
@@ -11728,7 +11728,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_012_5eeabe.glb",
-          "sha256_hash": "61f3b5b6db3713e6e109bf070f1710ee1e04edc3ee136c42bfaafcd15836de36",
+          "sha256_hash": "c168a61e5e97762f76f2bef3eb7df67c76d0739184ec6b105381551037c58c28",
           "file_size_bytes": 106732,
           "compression": "meshopt"
         }
@@ -14727,7 +14727,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_016_45e66c.glb",
-          "sha256_hash": "6a60a2756cea221b761402985da0b792aa96db1f07a08609ce15ce04f8025fbd",
+          "sha256_hash": "ca1ec738c45c9347ae3a5ecab7ffa8da4e0bd4664904cd82e365525aefea4228",
           "file_size_bytes": 110108,
           "compression": "meshopt"
         }
@@ -15736,7 +15736,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_017_ce09da.glb",
-          "sha256_hash": "4410cf9d47b5ddca9a69053419f176a8931216eff59e43d25cb5f7c5c9fd0063",
+          "sha256_hash": "19b1d7ec9ea93333dd14df94521ac8f7dc8a6519e27a65f9fb942a401d0d3603",
           "file_size_bytes": 73168,
           "compression": "meshopt"
         }
@@ -17754,7 +17754,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_030_f5c9cb.glb",
-          "sha256_hash": "b84301bac4859d626412ef49afd2ee1e5101108738766ca7fbf96a4d801802a7",
+          "sha256_hash": "7eb740dc9d688f5ca491b57f01496bd679a07a8c7234e8f2ede9ef1c1d8e507e",
           "file_size_bytes": 117360,
           "compression": "meshopt"
         }
@@ -19776,7 +19776,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_034_367adb.glb",
-          "sha256_hash": "13406604fa957478e0fcf9779b8e4060cc3d7d526d8bb6d8eccbca1985492f22",
+          "sha256_hash": "0bd2dabad8a832d1eb23276f419b781129bcdd213bcb686bbf509e0d816f84b3",
           "file_size_bytes": 110696,
           "compression": "meshopt"
         }
@@ -21797,7 +21797,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_024_e4d03f.glb",
-          "sha256_hash": "fa96cf9231383bcf0bfdb897e07c1c0998e3c00ad20504ec8bafaace87a85aba",
+          "sha256_hash": "b206adfff431790c638c73a39cb5e96da708cbd0e513768bd390a697ae63090b",
           "file_size_bytes": 117124,
           "compression": "meshopt"
         }
@@ -23819,7 +23819,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_036_a10f1e.glb",
-          "sha256_hash": "621175c17003402581aa7bd593ba07577b6c650d5541a06a748f74bbdb653455",
+          "sha256_hash": "11299ebb045fdf4f2d98e91ea24208721fad47e46ee7ad76efd37d865613ea54",
           "file_size_bytes": 117396,
           "compression": "meshopt"
         }
@@ -25853,7 +25853,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_042_8e3fe3.glb",
-          "sha256_hash": "d26e129f1e5888160619efeac9f02cc2622df27fe97cd70988e1c940eaa3eec1",
+          "sha256_hash": "d398b0e1b882177a1dc65d0497c575301fefb75e3677e6fc57a7f1b2eb89fb3b",
           "file_size_bytes": 117296,
           "compression": "meshopt"
         }
@@ -26865,7 +26865,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_043_f69f85.glb",
-          "sha256_hash": "ac8ef5ccdbc531b00bfcbad42fb82874c23540158e9fe3dafa49b733c10562ac",
+          "sha256_hash": "125e04c7ba2dda06095e250b8ddf484e5fb5af79a1f5d8cb5287ca66c5176637",
           "file_size_bytes": 73216,
           "compression": "meshopt"
         }
@@ -27869,7 +27869,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_046_c8b620.glb",
-          "sha256_hash": "2c1b27d6e0a70b5d01437a1b229653ed7b509cd9b5cff2e77df80d9c160e9fd0",
+          "sha256_hash": "01f0d9a58e9f8be7030bcf09737e2333117a065ecc043dd0fe5c6102de3fc69a",
           "file_size_bytes": 85260,
           "compression": "meshopt"
         }
@@ -29895,7 +29895,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_048_65f15c.glb",
-          "sha256_hash": "75aa23ca666267986c8ee34c39972e8c85d03fe41e98216dedff2a4a31061e19",
+          "sha256_hash": "d3ce24286a09bf5c7fcad9cbe860927917657d8b073e1a55409931d004a495e2",
           "file_size_bytes": 77308,
           "compression": "meshopt"
         }
@@ -31677,7 +31677,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_046_e7d2fc.glb",
-          "sha256_hash": "2e61089974bdcffd11bef3f5c397db5376f3032c87906b884e787b1847f70808",
+          "sha256_hash": "0b9cef1cfd3af959d44ecd4acc075b965e58614b732e7ecfaba8013ecead9287",
           "file_size_bytes": 156848,
           "compression": "meshopt"
         }
@@ -33574,7 +33574,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_032_e43dc4.glb",
-          "sha256_hash": "853b5e49b7ea940d5b9a8b86e7ccd196384ffdc19f5ddb7eb90a01208b8c95fc",
+          "sha256_hash": "be8c54b69e37adc8e5be2e53a55a910c42e270cd85af73c3c613e2535be31e59",
           "file_size_bytes": 92872,
           "compression": "meshopt"
         }
@@ -34208,7 +34208,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_033_9c7678.glb",
-          "sha256_hash": "191b791c5122c5f843aa0457d1adce0a4b370fdec6a7e86744ab562241cd12a7",
+          "sha256_hash": "58a2e022f3ee8d45666b8d58b59f1e19f428c7bec8a6c9cf92859bac80258561",
           "file_size_bytes": 130260,
           "compression": "meshopt"
         }
@@ -35087,7 +35087,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_034_08a3bf.glb",
-          "sha256_hash": "72112707e289423a8b2c63bec27d9412818257ceceee8c4986831b5aa3c9ea5a",
+          "sha256_hash": "4a8cf825b0cff36f02ca9a16012370bc53563a7743738d5e517c2191d92b3eba",
           "file_size_bytes": 84084,
           "compression": "meshopt"
         }
@@ -36970,7 +36970,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_036_f34830.glb",
-          "sha256_hash": "7e095265d1a32e566d29718aa0f5fe1892a14be6a8f8484282a063d6323cfa7e",
+          "sha256_hash": "887bd4d46dccb806f1ef20a94999f974b8036d014ca84fd1fe4e048d07d6d9ec",
           "file_size_bytes": 93028,
           "compression": "meshopt"
         }
@@ -38116,7 +38116,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_037_2f39e5.glb",
-          "sha256_hash": "a05295d5ccba4bfb37c11242a3870d3934c06f668e3cacc5c484e510c038d9de",
+          "sha256_hash": "c8447c295d591e9961922c643b67ef22d95c0a61d15bbf61fef0df86b7ea6156",
           "file_size_bytes": 157572,
           "compression": "meshopt"
         }
@@ -38996,7 +38996,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_038_4982d1.glb",
-          "sha256_hash": "312ef1c05783292c16a2ad58dbcb8d64e580a871128238cc5929a1785f2aef0d",
+          "sha256_hash": "daa025f422a587b823a981bd94e151bb344895161719036748e1a275bfbe65b1",
           "file_size_bytes": 87804,
           "compression": "meshopt"
         }
@@ -41027,7 +41027,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_040_5c984c.glb",
-          "sha256_hash": "d0e606225b771b25cb41e8c9b1753a635a42df7db4daa457a85e8dbb27efd9b5",
+          "sha256_hash": "2e7ed25e835a9dba4ab16613a5b5e3b416aeb6171e8418a61cfcc52ad48b6658",
           "file_size_bytes": 91900,
           "compression": "meshopt"
         }
@@ -43053,7 +43053,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_042_8b3d8d.glb",
-          "sha256_hash": "4f599b4e7ad4a63972f1fc17c927e96377c4b6f962e80788d69805eecb59b4fd",
+          "sha256_hash": "dc8f948c981b33490028e1b594a88572ba341337c366649dc7c3e91f7c311ece",
           "file_size_bytes": 77400,
           "compression": "meshopt"
         }
@@ -45073,7 +45073,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_044_43ba4a.glb",
-          "sha256_hash": "3443b953816769baee70ccd2276e74002fe77c20e01727b32433bde2ef7514ae",
+          "sha256_hash": "dcaaeaa41a550430c405a7dda454f935281dcb145fc7c24d96fb5ac1a0b072fe",
           "file_size_bytes": 91964,
           "compression": "meshopt"
         }
@@ -46216,7 +46216,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_045_91f52c.glb",
-          "sha256_hash": "4cca40e700f7449262f18a0ef6ab091967deabcd8d9c35ec59e995ff49951f42",
+          "sha256_hash": "5b538909945391e089af668f2a2484fab225f711c781c5c5bf9d352054d77e68",
           "file_size_bytes": 141716,
           "compression": "meshopt"
         }
@@ -47094,7 +47094,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_046_654a4b.glb",
-          "sha256_hash": "8ce36012bc93dd630445ec73bde3ccd657ad7feb5a592a114ecb6551bacedb49",
+          "sha256_hash": "b9f1eb456d874d456f4714eaa9f0496b5af9258f61fe1b3f066efa02c598d08d",
           "file_size_bytes": 72700,
           "compression": "meshopt"
         }
@@ -49114,7 +49114,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_048_72befd.glb",
-          "sha256_hash": "91753f975704ba4a70cd58c721e32aacd0c9dc6ed64f641860c6c9ab7521c715",
+          "sha256_hash": "730fc10d56470751fe3a8f7d7afd0752fe9a95b62736d6a25a230f9bdc713300",
           "file_size_bytes": 130972,
           "compression": "meshopt"
         }
@@ -51117,7 +51117,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_050_f3a953.glb",
-          "sha256_hash": "567b0b663ffe9f1459cf809c60c0e896a30f9e8c995842b7e50c3d3e9be1e989",
+          "sha256_hash": "72ea912e3356764baea224884a04bd5c3d427df95dc100ceab40f65cdadf55ab",
           "file_size_bytes": 93132,
           "compression": "meshopt"
         }
@@ -51246,7 +51246,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_050_a7ca9a.glb",
-          "sha256_hash": "9f8f57e4a16d63784c46c89d1e6bbd8470b6d08d8e6c72a08f45680ddc1b78f2",
+          "sha256_hash": "81a7198ce83ee7e1190055380b26b66be5116487c59df76c662a6555d286f574",
           "file_size_bytes": 156836,
           "compression": "meshopt"
         }
@@ -53144,7 +53144,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_052_64d01f.glb",
-          "sha256_hash": "875854aafe242bc2146f4538f9c2c953ff18248d4db2fc76b62811d6f6c23c7b",
+          "sha256_hash": "43d87f67533bc0b1e7f4ff378f44ea13a261cddb436c68a457252b0b07724e51",
           "file_size_bytes": 82384,
           "compression": "meshopt"
         }
@@ -55162,7 +55162,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_054_601e16.glb",
-          "sha256_hash": "bde6dcec3282c987e5ade83ab8abbb3a77f06dca132f1b9b0e1e3952d89db074",
+          "sha256_hash": "c322b14d6fb9c557d96c3176f30031f33aa33f6013a2edfe61bd2bfbb0749844",
           "file_size_bytes": 131828,
           "compression": "meshopt"
         }
@@ -55290,7 +55290,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_054_a6c6a7.glb",
-          "sha256_hash": "f3b8144873e6df193af490a05fc942646a188d1ec3916c1f36d3080b0e44fbe7",
+          "sha256_hash": "94e109e8218bf35d819ebf0e65f557059b9da6cc061fd655d672b079ddb55ac4",
           "file_size_bytes": 141260,
           "compression": "meshopt"
         }
@@ -56167,7 +56167,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_055_27f913.glb",
-          "sha256_hash": "d09352c595e8fb3a83d383ecef8c466556def041eb779c76c8c045387beeaab0",
+          "sha256_hash": "7560991c03eb7b461a7de103eb129bd90b8d5c9a5f8d6094dd07d79b681493d0",
           "file_size_bytes": 80932,
           "compression": "meshopt"
         }
@@ -57191,7 +57191,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_056_b3f75d.glb",
-          "sha256_hash": "ea1c4f8d8e1877543107f467ba9a3292fa643195b6a0b38ea97745fe8d57acd8",
+          "sha256_hash": "bb9dfa2a21981caed63d7d093cc232a82a7e74d7871060ddc8a596c7964e09c4",
           "file_size_bytes": 82212,
           "compression": "meshopt"
         }
@@ -59227,7 +59227,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_058_1a9b97.glb",
-          "sha256_hash": "f789b7b3706e5760d3108a4a74a3f6a9a9d9f945ab52d86b79a046707efa2c46",
+          "sha256_hash": "40a2ee09250ae06ac3a433df306ecac4d5db5e953cb233a4d1462d67f351c8aa",
           "file_size_bytes": 97616,
           "compression": "meshopt"
         }
@@ -61241,7 +61241,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_060_327fd1.glb",
-          "sha256_hash": "7150b51b234f01891e4962c296f7eb72e890d4208dddbfde4a1f21f93e0ec302",
+          "sha256_hash": "df7dd283ebecd85dca366557b99c89f2ddb69d222515b46496d51c4f9605c65b",
           "file_size_bytes": 142272,
           "compression": "meshopt"
         }
@@ -63268,7 +63268,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_062_07c127.glb",
-          "sha256_hash": "ae20c710c25021d5aab00be1fd685942096e9ff1187ed3f4299c52fd6b39e23b",
+          "sha256_hash": "1371c86fe6fe7779234f743272a113c7cd67b60197b5faf99bcc41134baa0982",
           "file_size_bytes": 141540,
           "compression": "meshopt"
         }
@@ -65325,7 +65325,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_064_a921a1.glb",
-          "sha256_hash": "145241e7549e3c78349c63c440b5853024060ae3d7c2a8a9515757beb795093c",
+          "sha256_hash": "a2fd1a418498804c5ea467505fcfdfa6e158707818c66e2608e90eebe2ef3862",
           "file_size_bytes": 103056,
           "compression": "meshopt"
         }
@@ -67379,7 +67379,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_066_41e26d.glb",
-          "sha256_hash": "f3cec7c4f3ad66aba722151f0c345bf1594e93385b12fa741232b1d04e0f26a0",
+          "sha256_hash": "f1660bad186c4a47f910b952e9931a31245a1d8bca2d7b2097919da82f1fdb41",
           "file_size_bytes": 132800,
           "compression": "meshopt"
         }
@@ -69416,7 +69416,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_068_a38786.glb",
-          "sha256_hash": "a49a578e8d1b06b6aac2b4d15509a0b8f02952f5bbd4970b99caa74fc65c6ce9",
+          "sha256_hash": "cd637f2375d3f3973d77e91f3822f784b28555032f33d4cfb5aa8a8835d30751",
           "file_size_bytes": 87464,
           "compression": "meshopt"
         }
@@ -70416,7 +70416,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_069_1bb5ed.glb",
-          "sha256_hash": "2af174245facd978f6d88c60d529b3f74415bae2f516b8506b5e8cf6fd4e125a",
+          "sha256_hash": "03752c9c579eb46ccb81b62b37ec246f15ba9a9549f83e197ff3b7411b136648",
           "file_size_bytes": 135320,
           "compression": "meshopt"
         }
@@ -71415,7 +71415,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_070_dc5c1d.glb",
-          "sha256_hash": "194af793aa37a020f906d3214021df3f9676e6ae94e0a0ae6225002a4959e7e9",
+          "sha256_hash": "733c1654fde9f68ad62c947c842a4b36ac087d8aa307b31d8b1e00238441906f",
           "file_size_bytes": 95672,
           "compression": "meshopt"
         }
@@ -72406,7 +72406,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_071_875de3.glb",
-          "sha256_hash": "cf74658b984e7ba082295bb3a3932bc22fb4ef2b27adbc65e74e66096d585268",
+          "sha256_hash": "dc121991cd6473144f8383ab050b96ee8b7bcc71681f67c73080c71ecf0239f8",
           "file_size_bytes": 135236,
           "compression": "meshopt"
         }
@@ -73409,7 +73409,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_072_479377.glb",
-          "sha256_hash": "5acb5d4cab9a6eb6af2b2a7c1187bbedbba28d566f9c6a24a1072562cd8e66b5",
+          "sha256_hash": "a5c083174943d670ab1db1750631defccb8b85851e5928081e07f1878d1b9570",
           "file_size_bytes": 90856,
           "compression": "meshopt"
         }
@@ -74402,7 +74402,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_073_01cd8f.glb",
-          "sha256_hash": "56cf7c68559cfa2335764148dfe9fc27bbeb3d98341ae1dde2d3d40b79159cc2",
+          "sha256_hash": "2519e716260601a4f9de038358b952baf29152a6008b64fa95088a4a5cc58efc",
           "file_size_bytes": 136608,
           "compression": "meshopt"
         }
@@ -75396,7 +75396,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_074_af8475.glb",
-          "sha256_hash": "9543e33964b585f1811bc6461d480f6e244c6b60d8079218b5ed0cc4a2b2d2cd",
+          "sha256_hash": "b951469d67b786b8c2a21f40bcc9d0415463272b1062456eacb164f4c729ab84",
           "file_size_bytes": 95788,
           "compression": "meshopt"
         }
@@ -76396,7 +76396,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_075_b7cccd.glb",
-          "sha256_hash": "45eaf8d14dddac187beab7674ace8cc4669a61394478518961589354d485eecc",
+          "sha256_hash": "43322f92f8962da2b4988a76a6aa287fbd32f07e0d2523bcbf91ad0d570d55e1",
           "file_size_bytes": 144452,
           "compression": "meshopt"
         }
@@ -77384,7 +77384,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_076_365c48.glb",
-          "sha256_hash": "27a68b4fbbe91f452c2dbf359a551c976cefe474a5b69f0e0880c09fe4c05742",
+          "sha256_hash": "08427751514a941b2c1992f08de994948c1101e65aa73bde99287be11a0c5ec7",
           "file_size_bytes": 100532,
           "compression": "meshopt"
         }
@@ -78382,7 +78382,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_077_3fc2b5.glb",
-          "sha256_hash": "fd9f0007446c2aaac4a9b15a74a45ea9a726192b247626f4980d1b203a1cdc22",
+          "sha256_hash": "350ef6997b1d266e1ffdc12ebfd2d1ac70be09e1a03399f2d1a157248cadbb53",
           "file_size_bytes": 146472,
           "compression": "meshopt"
         }
@@ -79387,7 +79387,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_078_d7c229.glb",
-          "sha256_hash": "947adde5f20e782ea2d66be5fa2a4c2c108ea0f1734393b7533b5329f352778c",
+          "sha256_hash": "8a49f00a786a2be2eb83749fc45772d1f79d8c66ecc37bce1ab90cdd9ddc20d1",
           "file_size_bytes": 106852,
           "compression": "meshopt"
         }
@@ -91386,7 +91386,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_090_df5ca8.glb",
-          "sha256_hash": "d85f58979b7f7b2f018df0b787d0ee474f059655b13c243547fc319008a85a0c",
+          "sha256_hash": "2ad9a356719297962f8c51b1851ca946f177a494306dfc18bdf424247dd13353",
           "file_size_bytes": 88504,
           "compression": "meshopt"
         }
@@ -93389,7 +93389,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_092_811de6.glb",
-          "sha256_hash": "8a9fc73e0b59f8407959dc7fff761d56639f7760a5121254b3487b5c95b4a71a",
+          "sha256_hash": "be7590ab155bdcb944ffc7fde8607779277d118230b1b0c2034e9948352bb1cf",
           "file_size_bytes": 128924,
           "compression": "meshopt"
         }
@@ -95386,7 +95386,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_094_8fb555.glb",
-          "sha256_hash": "c0a6e0798e9d2110ef2f9e82d71dcd9b094cad3f829c92db2a25830493aff811",
+          "sha256_hash": "fbd5b9c58723dda01d2fce8c26ed4155ce232bffe1a3892bb7d7a81b09301882",
           "file_size_bytes": 131012,
           "compression": "meshopt"
         }
@@ -97388,7 +97388,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_096_4a06d2.glb",
-          "sha256_hash": "1a7b8e1d3ade300fddf5d9f29eaa1a6887a6c4c54f906cb6aef3f385ad6cf346",
+          "sha256_hash": "4f0acbafa3200348663412484d970fdf70779bedb0a4fe63c3115fe0689b83fa",
           "file_size_bytes": 91152,
           "compression": "meshopt"
         }
@@ -99398,7 +99398,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_098_e49fa6.glb",
-          "sha256_hash": "4aefc288eac844a8ab268710a4224065c7469e21579f03549cef74a8514a4f91",
+          "sha256_hash": "8a40b2d78337a3d2dad07a5c2bc7763c3a4da258659f79135283e94f0f7136f5",
           "file_size_bytes": 84052,
           "compression": "meshopt"
         }
@@ -101408,7 +101408,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_100_125efa.glb",
-          "sha256_hash": "2dcb77540ac632ffc33d5c4f896cce1059d39c65ddffec4864b7a3402c976662",
+          "sha256_hash": "8e6a31add4c76ca402749508b3c496831cf617b7ac28a7eff44984f690de6ff8",
           "file_size_bytes": 210756,
           "compression": "meshopt"
         }
@@ -103410,7 +103410,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_102_9ab5a1.glb",
-          "sha256_hash": "ae9b52e7c98c10981cf206bc6d23a94c633fa08df7f8db9d4d437011321fc18a",
+          "sha256_hash": "46f2870502303f5ccc57a2b2b4f02e67cd493578503421da6e80945954f91aad",
           "file_size_bytes": 306780,
           "compression": "meshopt"
         }
@@ -105428,7 +105428,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_104_ea0d3c.glb",
-          "sha256_hash": "a836c6ea87837bcec4af64be31cbbf4985af06fb8866616679e9d2e19443c00b",
+          "sha256_hash": "4c049fc860bd9b6892e9a12f43d3b14bcf16b073383fed9071c4440f810a36c4",
           "file_size_bytes": 248636,
           "compression": "meshopt"
         }
@@ -107437,7 +107437,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_106_47f4e4.glb",
-          "sha256_hash": "4dc64d924ffd892c811eefbf7f89cdf9df3975550c7507fe0e32e27867612181",
+          "sha256_hash": "95d1576449099af3edc1dc0287293e9784d24c407ed75964ef6365a318672c77",
           "file_size_bytes": 200908,
           "compression": "meshopt"
         }
@@ -109452,7 +109452,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_108_ebe4b9.glb",
-          "sha256_hash": "4ce6bec97d3bdf300f9d1493c54dd6accf4fdfac08c743b2be00af162d75d926",
+          "sha256_hash": "e4e24ad25a8929b3d9bd94761b2a545552044d371b6ae70e3d5b3da86ace7ef4",
           "file_size_bytes": 209916,
           "compression": "meshopt"
         }
@@ -111455,7 +111455,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_110_77d6ba.glb",
-          "sha256_hash": "58a633c46c6756ca6b454df43b4505a9317d13ed8e02b54fa5bb813a94e2036a",
+          "sha256_hash": "5563981b9cc22cca0d8599cf9b4ff1d0725ae2224b85c14f423670a6ff08ca06",
           "file_size_bytes": 305816,
           "compression": "meshopt"
         }
@@ -113468,7 +113468,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_112_1de6f9.glb",
-          "sha256_hash": "0fbd68f6b8490e3e093b72517e0a71fa6923f6e6d6abe58f9e37da75489bfd5d",
+          "sha256_hash": "79f52ae90b25d5d3e4ca71d4e857a5a3a2e0940d94d5d38d71fad562a2176849",
           "file_size_bytes": 249696,
           "compression": "meshopt"
         }
@@ -115490,7 +115490,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_114_1882e8.glb",
-          "sha256_hash": "5f2c54047963bc8f852c9385cf4cc9c757ab02e9b07a96f888c2c0f4e403d37d",
+          "sha256_hash": "2fad8cbad88f868b3aeaa819b9f00bfa2abaa1074bf4e404a1d01005fa312d4d",
           "file_size_bytes": 201496,
           "compression": "meshopt"
         }
@@ -117493,7 +117493,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_116_e26604.glb",
-          "sha256_hash": "7daa913191d9a117c90798d6d13f5dd06ff2120311f5b8efca71b8ed906f7bea",
+          "sha256_hash": "2204db4cae37b600bfbe983e121db652ffa43cd8ac0eebaaa2038726a0d39b0b",
           "file_size_bytes": 212420,
           "compression": "meshopt"
         }
@@ -119525,7 +119525,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_118_6d3b39.glb",
-          "sha256_hash": "e3f63664075b4ef07492528a11b27d3aa2700e208722db010b30ef4947016c21",
+          "sha256_hash": "f139bceffcf22a420e680f7b802ea69834aa7027d0709bcab7fa4cd43a2dc96c",
           "file_size_bytes": 305308,
           "compression": "meshopt"
         }
@@ -121571,7 +121571,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_120_671aba.glb",
-          "sha256_hash": "ddedd31686da7a12c8264b248a17742f4907a567b8dbd527a753ff2335e775ff",
+          "sha256_hash": "9979cd0572e47c994b0c15487ef53bd44a47d7014341f201694e58df658dc7f3",
           "file_size_bytes": 248020,
           "compression": "meshopt"
         }
@@ -123578,7 +123578,7 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_weapon_122_87f9e3.glb",
-          "sha256_hash": "029cd5c9743d7895fb48966847abdca8d42f4938694bff051d0215182dbaec72",
+          "sha256_hash": "771ceb8090846e844a9ad01698cfcc6a472b69345a9130f09c5fddca1ee270b3",
           "file_size_bytes": 200764,
           "compression": "meshopt"
         }
