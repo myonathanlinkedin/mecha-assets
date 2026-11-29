@@ -9,8 +9,8 @@
       "faction": "hero_federation",
       "name": "RX-Type Advanced Movable Frame",
       "mesh_url": "models/baselines/baseline_gundam_frame_v1.glb",
-      "sha256_hash": "10316ec821c2f9a7445180821964a3b29f5ce7d526665c7b008cc484c561f19e",
-      "file_size_bytes": 2156012,
+      "sha256_hash": "f082cbf55e04e897457e54c4b1ee88d434fdb2c57b82501f7d5d79bb93e8cd00",
+      "file_size_bytes": 2141484,
       "base_mass_kg": 24500,
       "bom_computed_mass_kg": 28758,
       "effective_k2_m2": 1.7462,
@@ -90,7 +90,7 @@
       ]
     }
   ],
-  "last_synthesized_utc": "2026-11-29T10:37:02.555089+00:00",
+  "last_synthesized_utc": "2026-11-29T14:46:56Z",
   "manifest_tier": "public_cdn_sanitized",
   "modular_parts": [
     {
@@ -558,20 +558,20 @@
         "format": "binary_gltf_glb",
         "asset_reference": {
           "relative_url": "models/parts/mission_pack_type_c_cqc.glb",
-          "sha256_hash": "b40f366261221fdb3761b3279de07b9ab44ace9cb8cb5f23ece73c67b58c3b45",
-          "file_size_bytes": 197176,
+          "sha256_hash": "67859ad6566499fdf2523671d6a9a407b1fd88e3c9d9d84f864f74863da2e919",
+          "file_size_bytes": 258824,
           "compression": "meshopt"
         },
         "bounding_box_aabb_mm": {
           "min": [
-            -17.76578930955975,
-            -51.57169952494657,
-            -16.519668578092883
+            -17.344,
+            -51.572,
+            -18.281
           ],
           "max": [
             12.0,
-            27.39265770330618,
-            20.704601910623865
+            27.53,
+            23.138
           ]
         }
       },
@@ -585,8 +585,8 @@
         "reactor_power_draw_kw": 320,
         "vernier_thrust_kgf": 12000
       },
-      "glb_sha256": "b40f366261221fdb3761b3279de07b9ab44ace9cb8cb5f23ece73c67b58c3b45",
-      "glb_size_bytes": 197176,
+      "glb_sha256": "67859ad6566499fdf2523671d6a9a407b1fd88e3c9d9d84f864f74863da2e919",
+      "glb_size_bytes": 258824,
       "subsystem_count": 22
     },
     {
@@ -708,20 +708,20 @@
         "format": "binary_gltf_glb",
         "asset_reference": {
           "relative_url": "models/parts/armor_tower_shield_fed.glb",
-          "sha256_hash": "5e4a909c04fc475b036c8a3aa82394afd66c0167ddf90992b1a05ce5c361daf5",
-          "file_size_bytes": 90444,
+          "sha256_hash": "d9f4a6cf7d4d413bd6f0caaecc2b45d42145f3dcb6f5b72dbf049029ef7838b5",
+          "file_size_bytes": 229416,
           "compression": "meshopt"
         },
         "bounding_box_aabb_mm": {
           "min": [
-            -12.716824774453599,
-            -36.55733072702707,
-            -17.044581562688208
+            -14.278,
+            -36.881,
+            -19.025
           ],
           "max": [
             12.0,
-            28.799716913600243,
-            22.613142898214928
+            27.951,
+            22.214
           ]
         }
       },
@@ -735,8 +735,8 @@
         "reactor_power_draw_kw": 0,
         "vernier_thrust_kgf": 0
       },
-      "glb_sha256": "5e4a909c04fc475b036c8a3aa82394afd66c0167ddf90992b1a05ce5c361daf5",
-      "glb_size_bytes": 90444,
+      "glb_sha256": "d9f4a6cf7d4d413bd6f0caaecc2b45d42145f3dcb6f5b72dbf049029ef7838b5",
+      "glb_size_bytes": 229416,
       "subsystem_count": 10
     },
     {
@@ -1556,20 +1556,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.069,
-            -33.171,
-            -15.001
+            -17.734,
+            -35.257,
+            -17.823
           ],
           "max": [
             -1.7,
-            24.312,
-            18.445
+            24.476,
+            20.63
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_shield_twin_gatling.glb",
-          "sha256_hash": "b805e21bd324cf7000e06dd3aa0b27018f552d0abf0467b8736d422c3b979b13",
-          "file_size_bytes": 127288,
+          "sha256_hash": "9fba59f5f27bf258a1c74dd8264f2aa66ca6414e825765a79aecdf564645cd8d",
+          "file_size_bytes": 207440,
           "compression": "meshopt"
         }
       },
@@ -1583,8 +1583,8 @@
         "reactor_power_draw_kw": 410,
         "vernier_thrust_kgf": 0
       },
-      "glb_sha256": "b805e21bd324cf7000e06dd3aa0b27018f552d0abf0467b8736d422c3b979b13",
-      "glb_size_bytes": 127288,
+      "glb_sha256": "9fba59f5f27bf258a1c74dd8264f2aa66ca6414e825765a79aecdf564645cd8d",
+      "glb_size_bytes": 207440,
       "subsystem_count": 9
     },
     {
@@ -2790,20 +2790,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.528,
-            -40.323,
-            -13.492
+            -16.8,
+            -37.17,
+            -16.522
           ],
           "max": [
             -1.7,
-            19.0,
-            16.073
+            18.764,
+            17.666
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_002_6691c8.glb",
-          "sha256_hash": "47ac9bc3bd0d202c637fcb8794936cdff8e4f0d3df213450fe3be3ccc306e37c",
-          "file_size_bytes": 152528,
+          "sha256_hash": "56229e2885c5b105a6efee4d7a98aa5f4f3e3ac918a72af1b4ec2c7fa7c24ab2",
+          "file_size_bytes": 191792,
           "compression": "meshopt"
         }
       },
@@ -2854,8 +2854,8 @@
         "topology_hash": "def30489b1db927d",
         "composition_key": "twin_pincer_claw_shield+side_missile_microbay+federation_rx"
       },
-      "glb_sha256": "47ac9bc3bd0d202c637fcb8794936cdff8e4f0d3df213450fe3be3ccc306e37c",
-      "glb_size_bytes": 152528,
+      "glb_sha256": "56229e2885c5b105a6efee4d7a98aa5f4f3e3ac918a72af1b4ec2c7fa7c24ab2",
+      "glb_size_bytes": 191792,
       "subsystem_count": 17
     },
     {
@@ -3795,20 +3795,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.585,
+            -16.816,
             -23.89,
-            -17.007
+            -17.048
           ],
           "max": [
             -1.7,
             19.89,
-            17.268
+            17.178
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_003_aaae34.glb",
-          "sha256_hash": "c583edc31f977c13251ddb88cb7f32c0d7a45981de78f69f06e54515b153c6e7",
-          "file_size_bytes": 113668,
+          "sha256_hash": "d52e88fa2020ba9692d7bffcf6a86a8bc05f050d1a525911cf2cd98ffa80fa1a",
+          "file_size_bytes": 121536,
           "compression": "meshopt"
         }
       },
@@ -3865,8 +3865,8 @@
         "topology_hash": "89355ab64d36f8f2",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+unicorn_destroy"
       },
-      "glb_sha256": "c583edc31f977c13251ddb88cb7f32c0d7a45981de78f69f06e54515b153c6e7",
-      "glb_size_bytes": 113668,
+      "glb_sha256": "d52e88fa2020ba9692d7bffcf6a86a8bc05f050d1a525911cf2cd98ffa80fa1a",
+      "glb_size_bytes": 121536,
       "subsystem_count": 11
     },
     {
@@ -4801,20 +4801,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -15.43,
-            -32.052,
-            -13.946
+            -15.327,
+            -30.137,
+            -16.881
           ],
           "max": [
             -1.7,
-            23.911,
-            15.196
+            19.432,
+            20.905
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_004_2e4cf2.glb",
-          "sha256_hash": "32524d6721f66961f89df7ed3678b0fb0b461d903c83aec2c463bb65545b529e",
-          "file_size_bytes": 74728,
+          "sha256_hash": "7822d51b30b783af9d76d071051352cc06ed5f9bd856936acd2a2a5625cd1c0e",
+          "file_size_bytes": 116788,
           "compression": "meshopt"
         }
       },
@@ -4867,8 +4867,8 @@
         "topology_hash": "0b775e87c4ca6c36",
         "composition_key": "booster_wing_aero_shield+underslung_vernier_pair+federation_rx"
       },
-      "glb_sha256": "32524d6721f66961f89df7ed3678b0fb0b461d903c83aec2c463bb65545b529e",
-      "glb_size_bytes": 74728,
+      "glb_sha256": "7822d51b30b783af9d76d071051352cc06ed5f9bd856936acd2a2a5625cd1c0e",
+      "glb_size_bytes": 116788,
       "subsystem_count": 7
     },
     {
@@ -5812,20 +5812,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.996,
-            -20.498,
-            -17.229
+            -18.322,
+            -27.328,
+            -18.7
           ],
           "max": [
             -1.7,
-            19.938,
-            19.234
+            18.565,
+            22.116
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_005_52b3a0.glb",
-          "sha256_hash": "090cc0a2d4582d4b5debf52396beeb9ad3566c41aff684645a94c09554f79290",
-          "file_size_bytes": 135848,
+          "sha256_hash": "9d884416c73cc46cba8a916a63dd37996e20fd550f2a2444054212cb926fe2e3",
+          "file_size_bytes": 188620,
           "compression": "meshopt"
         }
       },
@@ -5876,8 +5876,8 @@
         "topology_hash": "04c6d58ef0961ab4",
         "composition_key": "spiked_knuckle_breacher_buckler+top_ram_spikes+federation_rx"
       },
-      "glb_sha256": "090cc0a2d4582d4b5debf52396beeb9ad3566c41aff684645a94c09554f79290",
-      "glb_size_bytes": 135848,
+      "glb_sha256": "9d884416c73cc46cba8a916a63dd37996e20fd550f2a2444054212cb926fe2e3",
+      "glb_size_bytes": 188620,
       "subsystem_count": 11
     },
     {
@@ -6820,20 +6820,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -18.164,
-            -43.772,
-            -14.784
+            -17.329,
+            -40.335,
+            -18.073
           ],
           "max": [
             -1.7,
-            20.855,
-            17.465
+            20.629,
+            19.202
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_009_c58a88.glb",
-          "sha256_hash": "c45b31d1f27166546ff39c1cd4978e24b60628ef2c722fd982dca804a00c57e6",
-          "file_size_bytes": 139960,
+          "sha256_hash": "040893cd7efdae9e588b64759a317b7167afa6f57b650dbf105657a28fba2b16",
+          "file_size_bytes": 178852,
           "compression": "meshopt"
         }
       },
@@ -6886,8 +6886,8 @@
         "topology_hash": "c764ac732ac92c59",
         "composition_key": "twin_pincer_claw_shield+top_ram_spikes+full_armor_tactical"
       },
-      "glb_sha256": "c45b31d1f27166546ff39c1cd4978e24b60628ef2c722fd982dca804a00c57e6",
-      "glb_size_bytes": 139960,
+      "glb_sha256": "040893cd7efdae9e588b64759a317b7167afa6f57b650dbf105657a28fba2b16",
+      "glb_size_bytes": 178852,
       "subsystem_count": 15
     },
     {
@@ -7828,20 +7828,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.996,
-            -20.498,
-            -17.229
+            -18.322,
+            -27.328,
+            -18.7
           ],
           "max": [
             -1.7,
-            24.19,
-            19.234
+            18.565,
+            22.116
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_006_cb84af.glb",
-          "sha256_hash": "6cfca0ad1fe236a46a450ab52887fc32ebd497aaf66573cffb93e79a36251cda",
-          "file_size_bytes": 130868,
+          "sha256_hash": "9db03a4c37e98258057d25c9ea9e61fbead49203195a49a199f37ddfcc7653b1",
+          "file_size_bytes": 183664,
           "compression": "meshopt"
         }
       },
@@ -7895,8 +7895,8 @@
         "topology_hash": "39a4028cf4c2c2dd",
         "composition_key": "spiked_knuckle_breacher_buckler+underslung_vernier_pair+full_armor_tactical"
       },
-      "glb_sha256": "6cfca0ad1fe236a46a450ab52887fc32ebd497aaf66573cffb93e79a36251cda",
-      "glb_size_bytes": 130868,
+      "glb_sha256": "9db03a4c37e98258057d25c9ea9e61fbead49203195a49a199f37ddfcc7653b1",
+      "glb_size_bytes": 183664,
       "subsystem_count": 11
     },
     {
@@ -8829,20 +8829,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -15.43,
-            -32.052,
-            -13.946
+            -15.327,
+            -30.137,
+            -16.881
           ],
           "max": [
             -1.7,
-            23.911,
-            15.196
+            19.432,
+            20.905
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_013_eac5ed.glb",
-          "sha256_hash": "5b56f9c8fcad6b140b3014f39da98e63c1845943699db10e92e989ef674586a8",
-          "file_size_bytes": 74748,
+          "sha256_hash": "4fa0cfb5b43d1fb654d9e65efca5c5b9728c900678a8c99a43c463bb746df4a1",
+          "file_size_bytes": 116820,
           "compression": "meshopt"
         }
       },
@@ -8894,8 +8894,8 @@
         "topology_hash": "cfaa68cd53134588",
         "composition_key": "booster_wing_aero_shield+none+titans_mk2"
       },
-      "glb_sha256": "5b56f9c8fcad6b140b3014f39da98e63c1845943699db10e92e989ef674586a8",
-      "glb_size_bytes": 74748,
+      "glb_sha256": "4fa0cfb5b43d1fb654d9e65efca5c5b9728c900678a8c99a43c463bb746df4a1",
+      "glb_size_bytes": 116820,
       "subsystem_count": 7
     },
     {
@@ -9833,20 +9833,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.996,
-            -20.498,
-            -17.229
+            -18.322,
+            -27.328,
+            -18.7
           ],
           "max": [
             -1.7,
-            19.938,
-            19.234
+            18.565,
+            22.116
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_007_77b8fa.glb",
-          "sha256_hash": "7e320eb38ee17b77d4a6acebc0a2e57b79e7e362806f12231f43c92faf791742",
-          "file_size_bytes": 115836,
+          "sha256_hash": "ad3e61b6e3f2b0df8c09e80023434451ff37839baa46214e5aa35ae3b47d6bcb",
+          "file_size_bytes": 168608,
           "compression": "meshopt"
         }
       },
@@ -9897,8 +9897,8 @@
         "topology_hash": "647de7a4e98ead62",
         "composition_key": "spiked_knuckle_breacher_buckler+none+titans_mk2"
       },
-      "glb_sha256": "7e320eb38ee17b77d4a6acebc0a2e57b79e7e362806f12231f43c92faf791742",
-      "glb_size_bytes": 115836,
+      "glb_sha256": "ad3e61b6e3f2b0df8c09e80023434451ff37839baa46214e5aa35ae3b47d6bcb",
+      "glb_size_bytes": 168608,
       "subsystem_count": 9
     },
     {
@@ -10837,20 +10837,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.013,
+            -17.24,
             -25.287,
-            -18.138
+            -18.178
           ],
           "max": [
             -1.7,
             21.287,
-            18.332
+            18.233
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_010_6a04ef.glb",
-          "sha256_hash": "2a42e2ebf58461d613a0c0736a7a3ab069902147589b3c488e7541b833475784",
-          "file_size_bytes": 142312,
+          "sha256_hash": "21a71508282bafe19d65b160d998dea3e08b2bd1d2f48ef282c20917cefefd66",
+          "file_size_bytes": 150056,
           "compression": "meshopt"
         }
       },
@@ -10903,8 +10903,8 @@
         "topology_hash": "ff61776368e93ddb",
         "composition_key": "ifield_hex_plasma_shield+side_missile_microbay+nu_vanguard"
       },
-      "glb_sha256": "2a42e2ebf58461d613a0c0736a7a3ab069902147589b3c488e7541b833475784",
-      "glb_size_bytes": 142312,
+      "glb_sha256": "21a71508282bafe19d65b160d998dea3e08b2bd1d2f48ef282c20917cefefd66",
+      "glb_size_bytes": 150056,
       "subsystem_count": 14
     },
     {
@@ -11841,20 +11841,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.996,
-            -20.498,
-            -17.229
+            -18.322,
+            -27.328,
+            -18.7
           ],
           "max": [
             -1.7,
-            19.938,
-            19.234
+            18.565,
+            22.116
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_012_a8f401.glb",
-          "sha256_hash": "9a967d8a5aa6520265dcb2a381aabb765db28c924e29483e067187162867d998",
-          "file_size_bytes": 148284,
+          "sha256_hash": "c558927b65aad16022965e9103989a2b3f59a1becb1e23920dd9879b38bf094a",
+          "file_size_bytes": 201060,
           "compression": "meshopt"
         }
       },
@@ -11906,8 +11906,8 @@
         "topology_hash": "2c514830d9de0ee1",
         "composition_key": "spiked_knuckle_breacher_buckler+side_missile_microbay+full_armor_tactical"
       },
-      "glb_sha256": "9a967d8a5aa6520265dcb2a381aabb765db28c924e29483e067187162867d998",
-      "glb_size_bytes": 148284,
+      "glb_sha256": "c558927b65aad16022965e9103989a2b3f59a1becb1e23920dd9879b38bf094a",
+      "glb_size_bytes": 201060,
       "subsystem_count": 13
     },
     {
@@ -12839,20 +12839,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.013,
+            -17.24,
             -25.287,
-            -18.138
+            -18.178
           ],
           "max": [
             -1.7,
             21.287,
-            18.332
+            18.233
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_016_f4f01f.glb",
-          "sha256_hash": "1e5027bd1b9360c0a811f07ca2f31b42fc305841f5e493823b10925120e0b03c",
-          "file_size_bytes": 109852,
+          "sha256_hash": "83ca2851a3f38107459ebe47a20a5e71e576bd0b6959586f58a770d9491a3122",
+          "file_size_bytes": 117600,
           "compression": "meshopt"
         }
       },
@@ -12905,8 +12905,8 @@
         "topology_hash": "3317b8498f7e28b3",
         "composition_key": "ifield_hex_plasma_shield+none+full_armor_tactical"
       },
-      "glb_sha256": "1e5027bd1b9360c0a811f07ca2f31b42fc305841f5e493823b10925120e0b03c",
-      "glb_size_bytes": 109852,
+      "glb_sha256": "83ca2851a3f38107459ebe47a20a5e71e576bd0b6959586f58a770d9491a3122",
+      "glb_size_bytes": 117600,
       "subsystem_count": 10
     },
     {
@@ -13838,20 +13838,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.056,
-            -17.953,
-            -14.761
+            -17.199,
+            -23.842,
+            -16.03
           ],
           "max": [
             -1.7,
-            16.919,
-            16.67
+            15.743,
+            19.155
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_014_cc45fd.glb",
-          "sha256_hash": "5d1553a42769c8f8c1f5b5c02d451938c454e07b5bb19b524cfb8db5b62558b0",
-          "file_size_bytes": 120176,
+          "sha256_hash": "413dd88e4f50814e5bf450d77affef4f39e1fc05f454b6b11896ab38e1445c1c",
+          "file_size_bytes": 173392,
           "compression": "meshopt"
         }
       },
@@ -13906,8 +13906,8 @@
         "topology_hash": "add2708d731b8350",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+unicorn_destroy"
       },
-      "glb_sha256": "5d1553a42769c8f8c1f5b5c02d451938c454e07b5bb19b524cfb8db5b62558b0",
-      "glb_size_bytes": 120176,
+      "glb_sha256": "413dd88e4f50814e5bf450d77affef4f39e1fc05f454b6b11896ab38e1445c1c",
+      "glb_size_bytes": 173392,
       "subsystem_count": 10
     },
     {
@@ -14841,20 +14841,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.656,
+            -17.876,
             -27.383,
-            -19.833
+            -19.872
           ],
           "max": [
             -1.7,
-            24.19,
-            19.927
+            23.383,
+            19.815
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_017_42a123.glb",
-          "sha256_hash": "39e1ab772af884e0c42c52e7e3d602010e16a0d4f08657ade759b6176bcb5f51",
-          "file_size_bytes": 124840,
+          "sha256_hash": "eacd433bc8735fc54b3d2ccd5ccce8616443d298f1d0a8a2f2e5bd26e3b52b67",
+          "file_size_bytes": 131708,
           "compression": "meshopt"
         }
       },
@@ -14908,8 +14908,8 @@
         "topology_hash": "dba0e11e23cbe03a",
         "composition_key": "ifield_hex_plasma_shield+underslung_vernier_pair+titans_mk2"
       },
-      "glb_sha256": "39e1ab772af884e0c42c52e7e3d602010e16a0d4f08657ade759b6176bcb5f51",
-      "glb_size_bytes": 124840,
+      "glb_sha256": "eacd433bc8735fc54b3d2ccd5ccce8616443d298f1d0a8a2f2e5bd26e3b52b67",
+      "glb_size_bytes": 131708,
       "subsystem_count": 12
     },
     {
@@ -15848,20 +15848,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -15.43,
-            -32.052,
-            -13.946
+            -15.327,
+            -30.137,
+            -16.881
           ],
           "max": [
             -1.7,
-            23.911,
-            15.196
+            19.432,
+            20.905
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_018_858383.glb",
-          "sha256_hash": "348501930d33784102d288277537d47be9805e1b3db22faead65642e68299498",
-          "file_size_bytes": 94736,
+          "sha256_hash": "0c9a35e215c40158c6db5a0a52eea318982b20ea50642753b89239cc22d204c7",
+          "file_size_bytes": 136808,
           "compression": "meshopt"
         }
       },
@@ -15914,8 +15914,8 @@
         "topology_hash": "82746f5dc18bd2db",
         "composition_key": "booster_wing_aero_shield+top_ram_spikes+nu_vanguard"
       },
-      "glb_sha256": "348501930d33784102d288277537d47be9805e1b3db22faead65642e68299498",
-      "glb_size_bytes": 94736,
+      "glb_sha256": "0c9a35e215c40158c6db5a0a52eea318982b20ea50642753b89239cc22d204c7",
+      "glb_size_bytes": 136808,
       "subsystem_count": 9
     },
     {
@@ -16858,20 +16858,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.585,
+            -16.816,
             -23.89,
-            -17.007
+            -17.048
           ],
           "max": [
             -1.7,
             19.89,
-            17.268
+            17.178
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_025_c41145.glb",
-          "sha256_hash": "4fc3322259be430e02533ca2c449cb358b8166c3af87b0500849ba6e2f417150",
-          "file_size_bytes": 129820,
+          "sha256_hash": "daf5c5870670eb6632862de9e4d54517428f2bfce8ef4ae04c211baa5808fe5c",
+          "file_size_bytes": 137692,
           "compression": "meshopt"
         }
       },
@@ -16927,8 +16927,8 @@
         "topology_hash": "4b657f10bf722158",
         "composition_key": "ifield_hex_plasma_shield+top_ram_spikes+nu_vanguard"
       },
-      "glb_sha256": "4fc3322259be430e02533ca2c449cb358b8166c3af87b0500849ba6e2f417150",
-      "glb_size_bytes": 129820,
+      "glb_sha256": "daf5c5870670eb6632862de9e4d54517428f2bfce8ef4ae04c211baa5808fe5c",
+      "glb_size_bytes": 137692,
       "subsystem_count": 12
     },
     {
@@ -17870,20 +17870,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -15.43,
-            -32.052,
-            -13.946
+            -15.327,
+            -30.137,
+            -16.881
           ],
           "max": [
             -1.7,
-            23.911,
-            15.196
+            19.432,
+            20.905
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_019_eeb76e.glb",
-          "sha256_hash": "5b387a517f28ad7acf87f03e523a5790a238555430ed43956f56bfe6bfc056bf",
-          "file_size_bytes": 78572,
+          "sha256_hash": "5ca28762e58f9183c374c16f1e3acb3b9321dbaaeb6344a7cfb97cc1aeb234d2",
+          "file_size_bytes": 120632,
           "compression": "meshopt"
         }
       },
@@ -17937,8 +17937,8 @@
         "topology_hash": "21cd3c9672dd0f41",
         "composition_key": "booster_wing_aero_shield+center_ifield_emitter+federation_rx"
       },
-      "glb_sha256": "5b387a517f28ad7acf87f03e523a5790a238555430ed43956f56bfe6bfc056bf",
-      "glb_size_bytes": 78572,
+      "glb_sha256": "5ca28762e58f9183c374c16f1e3acb3b9321dbaaeb6344a7cfb97cc1aeb234d2",
+      "glb_size_bytes": 120632,
       "subsystem_count": 8
     },
     {
@@ -18884,20 +18884,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.944,
-            -42.622,
-            -14.353
+            -17.153,
+            -39.28,
+            -17.556
           ],
           "max": [
             -1.7,
-            23.469,
-            17.001
+            20.007,
+            18.69
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_028_18e9c9.glb",
-          "sha256_hash": "6e133d76eff783658ab7d62952b2278c64e78ef521fded1982e4e62e29aacd0f",
-          "file_size_bytes": 134996,
+          "sha256_hash": "796bb5a400e70f1c8188d5656bc845fef4eb18486fe92017b83519a5acd15fdd",
+          "file_size_bytes": 174124,
           "compression": "meshopt"
         }
       },
@@ -18954,8 +18954,8 @@
         "topology_hash": "23b793266170cf5a",
         "composition_key": "twin_pincer_claw_shield+underslung_vernier_pair+federation_rx"
       },
-      "glb_sha256": "6e133d76eff783658ab7d62952b2278c64e78ef521fded1982e4e62e29aacd0f",
-      "glb_size_bytes": 134996,
+      "glb_sha256": "796bb5a400e70f1c8188d5656bc845fef4eb18486fe92017b83519a5acd15fdd",
+      "glb_size_bytes": 174124,
       "subsystem_count": 15
     },
     {
@@ -19891,20 +19891,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -15.43,
-            -32.052,
-            -13.946
+            -15.327,
+            -30.137,
+            -16.881
           ],
           "max": [
             -1.7,
-            23.911,
-            15.196
+            19.432,
+            20.905
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_031_63667f.glb",
-          "sha256_hash": "c2511688e814f61f7520fb91414fdce15c9723e444496d8bccea2d39b34f5a66",
-          "file_size_bytes": 107176,
+          "sha256_hash": "78e045095441ee1ea20efd51ae591ab29320c6e37fc7495a9f11242440e14e7a",
+          "file_size_bytes": 149264,
           "compression": "meshopt"
         }
       },
@@ -19958,8 +19958,8 @@
         "topology_hash": "090a1353b062f6cc",
         "composition_key": "booster_wing_aero_shield+side_missile_microbay+char_crimson"
       },
-      "glb_sha256": "c2511688e814f61f7520fb91414fdce15c9723e444496d8bccea2d39b34f5a66",
-      "glb_size_bytes": 107176,
+      "glb_sha256": "78e045095441ee1ea20efd51ae591ab29320c6e37fc7495a9f11242440e14e7a",
+      "glb_size_bytes": 149264,
       "subsystem_count": 11
     },
     {
@@ -20899,20 +20899,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -18.164,
-            -43.772,
-            -14.784
+            -17.329,
+            -40.335,
+            -18.073
           ],
           "max": [
             -1.7,
-            20.855,
-            17.465
+            20.629,
+            19.202
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_029_1ac1a6.glb",
-          "sha256_hash": "5912ffdc2d9e5cd992f0bb10fabd8a866e2d07f0472515a439f5b5df9dc79129",
-          "file_size_bytes": 119916,
+          "sha256_hash": "a4d4760624693a2c68333333cbdb46a8a2d53e5e566f61ad6a0a5de38fc99e19",
+          "file_size_bytes": 158804,
           "compression": "meshopt"
         }
       },
@@ -20967,8 +20967,8 @@
         "topology_hash": "e6b99b140ce16ac1",
         "composition_key": "twin_pincer_claw_shield+none+federation_rx"
       },
-      "glb_sha256": "5912ffdc2d9e5cd992f0bb10fabd8a866e2d07f0472515a439f5b5df9dc79129",
-      "glb_size_bytes": 119916,
+      "glb_sha256": "a4d4760624693a2c68333333cbdb46a8a2d53e5e566f61ad6a0a5de38fc99e19",
+      "glb_size_bytes": 158804,
       "subsystem_count": 13
     },
     {
@@ -21913,20 +21913,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -15.878,
-            -34.609,
-            -15.193
+            -15.766,
+            -32.531,
+            -18.378
           ],
           "max": [
             -1.7,
-            26.116,
-            16.438
+            21.251,
+            22.633
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_034_6ca05e.glb",
-          "sha256_hash": "6906a0952cfbc5f8fa659e8ef5592394d722153b3e57f010d5b2c9f06000602e",
-          "file_size_bytes": 107232,
+          "sha256_hash": "31f973b21bc40cb32640ed4455fe3ad173282032dc8ae3f2bd241b6c15aea000",
+          "file_size_bytes": 148932,
           "compression": "meshopt"
         }
       },
@@ -21979,8 +21979,8 @@
         "topology_hash": "4e713628d1399fb8",
         "composition_key": "booster_wing_aero_shield+side_missile_microbay+underslung_vernier_pair+federation_rx+acc_gold@s1.0200"
       },
-      "glb_sha256": "6906a0952cfbc5f8fa659e8ef5592394d722153b3e57f010d5b2c9f06000602e",
-      "glb_size_bytes": 107232,
+      "glb_sha256": "31f973b21bc40cb32640ed4455fe3ad173282032dc8ae3f2bd241b6c15aea000",
+      "glb_size_bytes": 148932,
       "subsystem_count": 11
     },
     {
@@ -22918,20 +22918,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.871,
+            -17.098,
             -24.821,
-            -17.761
+            -17.801
           ],
           "max": [
             -1.7,
             20.821,
-            17.977
+            17.881
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_035_65aa28.glb",
-          "sha256_hash": "92d1a68e0847c8986d9c6daedcf57738f2263799dc3072fbc478e5762f2bd091",
-          "file_size_bytes": 113688,
+          "sha256_hash": "7c084e49e43a4a270a7d8fe85911c12e1625d90ef1429f96c8abd9ca37c127ef",
+          "file_size_bytes": 121540,
           "compression": "meshopt"
         }
       },
@@ -22987,8 +22987,8 @@
         "topology_hash": "fd1a06e0b22fd466",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+exia_gn_cyan+acc_optic@s0.9800"
       },
-      "glb_sha256": "92d1a68e0847c8986d9c6daedcf57738f2263799dc3072fbc478e5762f2bd091",
-      "glb_size_bytes": 113688,
+      "glb_sha256": "7c084e49e43a4a270a7d8fe85911c12e1625d90ef1429f96c8abd9ca37c127ef",
+      "glb_size_bytes": 121540,
       "subsystem_count": 11
     },
     {
@@ -23935,20 +23935,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.798,
-            -41.856,
-            -14.066
+            -17.035,
+            -38.577,
+            -17.211
           ],
           "max": [
             -1.7,
-            19.824,
-            16.692
+            19.592,
+            18.349
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_036_2c8354.glb",
-          "sha256_hash": "f9464325001a55d9b41def445bfe28a57bfa741fe0c7a5bca71bc4f6f93c6a98",
-          "file_size_bytes": 152568,
+          "sha256_hash": "282fbdb14975f3c362955b1dfc5b29f0d2346fe178f40f09d516c0e66c283610",
+          "file_size_bytes": 191712,
           "compression": "meshopt"
         }
       },
@@ -24002,8 +24002,8 @@
         "topology_hash": "980db78d9588c082",
         "composition_key": "twin_pincer_claw_shield+side_missile_microbay+underslung_vernier_pair+federation_rx+acc_gold@s1.0400"
       },
-      "glb_sha256": "f9464325001a55d9b41def445bfe28a57bfa741fe0c7a5bca71bc4f6f93c6a98",
-      "glb_size_bytes": 152568,
+      "glb_sha256": "282fbdb14975f3c362955b1dfc5b29f0d2346fe178f40f09d516c0e66c283610",
+      "glb_size_bytes": 191712,
       "subsystem_count": 17
     },
     {
@@ -24943,20 +24943,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.013,
+            -17.24,
             -25.287,
-            -18.138
+            -18.178
           ],
           "max": [
             -1.7,
             21.287,
-            18.332
+            18.233
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_037_0cc27d.glb",
-          "sha256_hash": "ae9024aa249a4e3808b3cce10c2d0f6ee1051510974102c99e677a93dbf78395",
-          "file_size_bytes": 142288,
+          "sha256_hash": "cfa2c848d2667c64dc682283c5a624be3ac01c5a6556dd8e2efc3bd0e1bb37ea",
+          "file_size_bytes": 150016,
           "compression": "meshopt"
         }
       },
@@ -25011,8 +25011,8 @@
         "topology_hash": "b13d8aa738f857be",
         "composition_key": "ifield_hex_plasma_shield+side_missile_microbay+underslung_vernier_pair+nu_vanguard+acc_gold@s1.0000"
       },
-      "glb_sha256": "ae9024aa249a4e3808b3cce10c2d0f6ee1051510974102c99e677a93dbf78395",
-      "glb_size_bytes": 142288,
+      "glb_sha256": "cfa2c848d2667c64dc682283c5a624be3ac01c5a6556dd8e2efc3bd0e1bb37ea",
+      "glb_size_bytes": 150016,
       "subsystem_count": 14
     },
     {
@@ -25968,20 +25968,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.761,
-            -41.664,
-            -13.994
+            -17.006,
+            -38.4,
+            -17.125
           ],
           "max": [
             -1.7,
-            19.721,
-            16.614
+            19.489,
+            18.264
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_039_528a3e.glb",
-          "sha256_hash": "45fdd7fe516cf0fb2c95936064e6904931c058dd3940fd31f6fe2b2f856c1279",
-          "file_size_bytes": 140132,
+          "sha256_hash": "65b4664c059dc4ca5b56c2443807fbc13f138d2425f7255d32fcb6a43c72c145",
+          "file_size_bytes": 179236,
           "compression": "meshopt"
         }
       },
@@ -26037,8 +26037,8 @@
         "topology_hash": "42e2e1f8b6f65f41",
         "composition_key": "twin_pincer_claw_shield+top_ram_spikes+underslung_vernier_pair+federation_rx+acc_gold@s1.0350"
       },
-      "glb_sha256": "45fdd7fe516cf0fb2c95936064e6904931c058dd3940fd31f6fe2b2f856c1279",
-      "glb_size_bytes": 140132,
+      "glb_sha256": "65b4664c059dc4ca5b56c2443807fbc13f138d2425f7255d32fcb6a43c72c145",
+      "glb_size_bytes": 179236,
       "subsystem_count": 15
     },
     {
@@ -26980,20 +26980,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -15.85,
-            -34.449,
-            -15.115
+            -15.739,
+            -32.381,
+            -18.284
           ],
           "max": [
             -1.7,
-            25.978,
-            16.36
+            21.137,
+            22.525
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_041_e1a2eb.glb",
-          "sha256_hash": "28112b89bd0ae7092d7198e9f460b8ef53b8c0c2cc516a517d9028381aa4dd14",
-          "file_size_bytes": 78620,
+          "sha256_hash": "94d17c904f85030c48ae80fa529dfe22fa175ccc6fc0944a0f6fb10542358c95",
+          "file_size_bytes": 120268,
           "compression": "meshopt"
         }
       },
@@ -27048,8 +27048,8 @@
         "topology_hash": "bb53131b22472041",
         "composition_key": "booster_wing_aero_shield+center_ifield_emitter+underslung_vernier_pair+federation_rx+acc_gold@s1.0150"
       },
-      "glb_sha256": "28112b89bd0ae7092d7198e9f460b8ef53b8c0c2cc516a517d9028381aa4dd14",
-      "glb_size_bytes": 78620,
+      "glb_sha256": "94d17c904f85030c48ae80fa529dfe22fa175ccc6fc0944a0f6fb10542358c95",
+      "glb_size_bytes": 120268,
       "subsystem_count": 8
     },
     {
@@ -27983,20 +27983,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.661,
-            -41.089,
-            -13.779
+            -16.918,
+            -37.873,
+            -16.867
           ],
           "max": [
             -1.7,
-            19.412,
-            16.382
+            19.178,
+            18.008
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_040_ff0d04.glb",
-          "sha256_hash": "52f0682e22b569f10c277b91b52d561eb748606de0f2e0f32f6720ae2f108071",
-          "file_size_bytes": 152536,
+          "sha256_hash": "13db27b24c69bb0a53664cf196d0ca2ce8d4ee6dfb3c1262af72a48903245e1d",
+          "file_size_bytes": 191900,
           "compression": "meshopt"
         }
       },
@@ -28054,8 +28054,8 @@
         "topology_hash": "d3a40dd28dc3c090",
         "composition_key": "twin_pincer_claw_shield+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+full_armor_tactical+acc_gunmetal@s1.0200"
       },
-      "glb_sha256": "52f0682e22b569f10c277b91b52d561eb748606de0f2e0f32f6720ae2f108071",
-      "glb_size_bytes": 152536,
+      "glb_sha256": "13db27b24c69bb0a53664cf196d0ca2ce8d4ee6dfb3c1262af72a48903245e1d",
+      "glb_size_bytes": 191900,
       "subsystem_count": 17
     },
     {
@@ -28999,20 +28999,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.683,
-            -19.65,
-            -16.406
+            -17.947,
+            -26.166,
+            -17.81
           ],
           "max": [
             -1.7,
-            18.932,
-            18.38
+            17.624,
+            21.129
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_045_584616.glb",
-          "sha256_hash": "4ab8a3356670591d242ea8c4e3290195f685a56c6d2801ed96d68d39b5ac5927",
-          "file_size_bytes": 120108,
+          "sha256_hash": "7433cb9806433c5a35da3b75f9b66ca970a0b67837f9a35854c9462f2cdf2e1d",
+          "file_size_bytes": 172448,
           "compression": "meshopt"
         }
       },
@@ -29067,8 +29067,8 @@
         "topology_hash": "99bfe0e4f97d28dd",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+side_missile_microbay+full_armor_tactical+acc_gold@s1.0400"
       },
-      "glb_sha256": "4ab8a3356670591d242ea8c4e3290195f685a56c6d2801ed96d68d39b5ac5927",
-      "glb_size_bytes": 120108,
+      "glb_sha256": "7433cb9806433c5a35da3b75f9b66ca970a0b67837f9a35854c9462f2cdf2e1d",
+      "glb_size_bytes": 172448,
       "subsystem_count": 10
     },
     {
@@ -30011,20 +30011,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.462,
-            -39.94,
-            -13.348
+            -16.741,
+            -36.818,
+            -16.35
           ],
           "max": [
             -1.7,
-            18.793,
-            15.918
+            18.557,
+            17.496
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_042_dda00a.glb",
-          "sha256_hash": "9a3bdc66ad166c2145189c3a974d72dd442cceeb6a5fafd1bda6524b7dae4282",
-          "file_size_bytes": 152508,
+          "sha256_hash": "e42f66f9c03da63529a2e43bb45bf66192f1ac42502d19daeee8f3c0bbc509e8",
+          "file_size_bytes": 191784,
           "compression": "meshopt"
         }
       },
@@ -30079,8 +30079,8 @@
         "topology_hash": "7283c56c43269329",
         "composition_key": "twin_pincer_claw_shield+side_missile_microbay+top_ram_spikes+federation_rx@s0.9900"
       },
-      "glb_sha256": "9a3bdc66ad166c2145189c3a974d72dd442cceeb6a5fafd1bda6524b7dae4282",
-      "glb_size_bytes": 152508,
+      "glb_sha256": "e42f66f9c03da63529a2e43bb45bf66192f1ac42502d19daeee8f3c0bbc509e8",
+      "glb_size_bytes": 191784,
       "subsystem_count": 17
     },
     {
@@ -30782,20 +30782,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.801,
-            -38.246,
-            -14.384
+            -16.824,
+            -38.444,
+            -17.335
           ],
           "max": [
             -1.7,
-            24.832,
-            16.973
+            20.222,
+            17.504
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_048_f85e8b.glb",
-          "sha256_hash": "df9199ec966baa46394a93b30bba8f698e9a0a3590204c31d4445132378cc6dd",
-          "file_size_bytes": 116664,
+          "sha256_hash": "1e663c2b37b42936319362c19e965da897f72941526997c29f2f0833d1a5a2a0",
+          "file_size_bytes": 147888,
           "compression": "meshopt"
         }
       },
@@ -30848,8 +30848,8 @@
         "topology_hash": "8aa3a1e2f98a322b",
         "composition_key": "scissor_beam_mantle_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+federation_rx+acc_gold+g_b59ac5@s1.0200"
       },
-      "glb_sha256": "df9199ec966baa46394a93b30bba8f698e9a0a3590204c31d4445132378cc6dd",
-      "glb_size_bytes": 116664,
+      "glb_sha256": "1e663c2b37b42936319362c19e965da897f72941526997c29f2f0833d1a5a2a0",
+      "glb_size_bytes": 147888,
       "subsystem_count": 12
     },
     {
@@ -31287,20 +31287,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.727,
-            -41.472,
-            -13.922
+            -16.977,
+            -38.225,
+            -17.039
           ],
           "max": [
             -1.7,
-            19.618,
-            16.537
+            19.385,
+            18.178
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_043_17dfd2.glb",
-          "sha256_hash": "59f5be4a3cd5935c35d8f69633d71d25c6253179daa1e64309dec99e1c0ddca2",
-          "file_size_bytes": 123952,
+          "sha256_hash": "e2fa151305d128135cadb2086f5d6810893d91b1486176cc4d2e47178e69c581",
+          "file_size_bytes": 163056,
           "compression": "meshopt"
         }
       },
@@ -31356,8 +31356,8 @@
         "topology_hash": "c82d472267a3ec1e",
         "composition_key": "twin_pincer_claw_shield+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+full_armor_tactical+acc_gold@s1.0300"
       },
-      "glb_sha256": "59f5be4a3cd5935c35d8f69633d71d25c6253179daa1e64309dec99e1c0ddca2",
-      "glb_size_bytes": 123952,
+      "glb_sha256": "e2fa151305d128135cadb2086f5d6810893d91b1486176cc4d2e47178e69c581",
+      "glb_size_bytes": 163056,
       "subsystem_count": 14
     },
     {
@@ -31665,20 +31665,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.197,
-            -26.439,
-            -16.587
+            -17.402,
+            -30.361,
+            -18.384
           ],
           "max": [
             -1.7,
-            20.377,
-            17.726
+            21.224,
+            21.29
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_046_e7d2fc.glb",
-          "sha256_hash": "0b9cef1cfd3af959d44ecd4acc075b965e58614b732e7ecfaba8013ecead9287",
-          "file_size_bytes": 156848,
+          "sha256_hash": "e81d1f4ec9070ac360fd00ea84f688b3e117bee609d9f817be76f123fd15553f",
+          "file_size_bytes": 176020,
           "compression": "meshopt"
         }
       },
@@ -31731,8 +31731,8 @@
         "topology_hash": "5d5b551b5a0c9c37",
         "composition_key": "heavy_tower_bunker_shield+top_ram_spikes+underslung_vernier_pair+federation_rx+acc_gold+g_9cc580@s1.0450"
       },
-      "glb_sha256": "0b9cef1cfd3af959d44ecd4acc075b965e58614b732e7ecfaba8013ecead9287",
-      "glb_size_bytes": 157064,
+      "glb_sha256": "e81d1f4ec9070ac360fd00ea84f688b3e117bee609d9f817be76f123fd15553f",
+      "glb_size_bytes": 176020,
       "subsystem_count": 16
     },
     {
@@ -31918,20 +31918,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.995,
-            -37.726,
-            -13.225
+            -16.476,
+            -38.221,
+            -16.553
           ],
           "max": [
             -1.7,
-            13.728,
-            14.813
+            17.743,
+            16.924
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_047_19d4c7.glb",
-          "sha256_hash": "62b1cfa6d51d1978068c6fb8e8100b15f71b529fe3bb6854bb03dd3be9c2aa02",
-          "file_size_bytes": 90384,
+          "sha256_hash": "0753a2b6109aa9ffd13276d4ecc1334248bc1612e67cf1e43c0ba50d8ecf7100",
+          "file_size_bytes": 105996,
           "compression": "meshopt"
         }
       },
@@ -31984,8 +31984,8 @@
         "topology_hash": "67b2539757d7d85a",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+side_missile_microbay+federation_rx+acc_gold+g_66e182@s1.0200"
       },
-      "glb_sha256": "62b1cfa6d51d1978068c6fb8e8100b15f71b529fe3bb6854bb03dd3be9c2aa02",
-      "glb_size_bytes": 90384,
+      "glb_sha256": "0753a2b6109aa9ffd13276d4ecc1334248bc1612e67cf1e43c0ba50d8ecf7100",
+      "glb_size_bytes": 105996,
       "subsystem_count": 13
     },
     {
@@ -32044,20 +32044,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.945,
-            -39.134,
-            -14.752
+            -16.969,
+            -39.337,
+            -17.777
           ],
           "max": [
             -1.7,
-            25.489,
-            17.374
+            20.768,
+            17.918
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_049_d5138e.glb",
-          "sha256_hash": "a81e58d50037a2e848e610951484c1db8501b2bcd9be13da37d55c011dbb49bc",
-          "file_size_bytes": 145784,
+          "sha256_hash": "117bd394bab15d0cf112ff95dbe017b18c595d43a9233759c2265eb4c6197797",
+          "file_size_bytes": 177056,
           "compression": "meshopt"
         }
       },
@@ -32110,8 +32110,8 @@
         "topology_hash": "9d3722d3f831df23",
         "composition_key": "scissor_beam_mantle_shield+side_missile_microbay+underslung_vernier_pair+federation_rx+acc_gold+g_6fa717@s1.0450"
       },
-      "glb_sha256": "a81e58d50037a2e848e610951484c1db8501b2bcd9be13da37d55c011dbb49bc",
-      "glb_size_bytes": 145784,
+      "glb_sha256": "117bd394bab15d0cf112ff95dbe017b18c595d43a9233759c2265eb4c6197797",
+      "glb_size_bytes": 177056,
       "subsystem_count": 15
     },
     {
@@ -36075,20 +36075,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.745,
-            -19.82,
-            -16.571
+            -18.022,
+            -26.398,
+            -17.988
           ],
           "max": [
             -1.7,
-            19.133,
-            18.551
+            17.812,
+            21.326
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_035_00c244.glb",
-          "sha256_hash": "7057b67858e421bfd54b431d578d13b83fe11fa852183827d36734bb09b5eaa2",
-          "file_size_bytes": 134612,
+          "sha256_hash": "fe8c25b10e456b78c3df7aa46094f21dcf6070270b3b89fd9731784091c9d286",
+          "file_size_bytes": 187124,
           "compression": "meshopt"
         }
       },
@@ -36141,8 +36141,8 @@
         "topology_hash": "bdabdbb65f738a7e",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+top_ram_spikes+sinanju_gloss_red+acc_crimson+g_1df793@s1.0500"
       },
-      "glb_sha256": "7057b67858e421bfd54b431d578d13b83fe11fa852183827d36734bb09b5eaa2",
-      "glb_size_bytes": 134612,
+      "glb_sha256": "fe8c25b10e456b78c3df7aa46094f21dcf6070270b3b89fd9731784091c9d286",
+      "glb_size_bytes": 187124,
       "subsystem_count": 12
     },
     {
@@ -37089,20 +37089,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.156,
+            -17.381,
             -25.753,
-            -18.514
+            -18.554
           ],
           "max": [
             -1.7,
             21.753,
-            18.686
+            18.584
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_036_66bb51.glb",
-          "sha256_hash": "ddb15a01a3cd67e5d1c21a89c4a194c67c988c22a7332f6d8ee2887e8481b071",
-          "file_size_bytes": 128160,
+          "sha256_hash": "db1b75677fe96ecd83058e28f68efb9d3e3a0f63c2ade912d057b8965b14b668",
+          "file_size_bytes": 135904,
           "compression": "meshopt"
         }
       },
@@ -37157,8 +37157,8 @@
         "topology_hash": "e312610adc5bbeb2",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+underslung_vernier_pair+banshee_obsidian+acc_dark+g_9d2d0b@s1.0200"
       },
-      "glb_sha256": "ddb15a01a3cd67e5d1c21a89c4a194c67c988c22a7332f6d8ee2887e8481b071",
-      "glb_size_bytes": 128160,
+      "glb_sha256": "db1b75677fe96ecd83058e28f68efb9d3e3a0f63c2ade912d057b8965b14b668",
+      "glb_size_bytes": 135904,
       "subsystem_count": 13
     },
     {
@@ -38104,20 +38104,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.298,
-            -26.792,
-            -16.834
+            -17.506,
+            -30.769,
+            -18.658
           ],
           "max": [
             -1.7,
-            20.698,
-            17.971
+            21.558,
+            21.587
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_037_2f39e5.glb",
-          "sha256_hash": "c8447c295d591e9961922c643b67ef22d95c0a61d15bbf61fef0df86b7ea6156",
-          "file_size_bytes": 157572,
+          "sha256_hash": "7d5bc8284bc869f7d5e089f25148805061eb5afd83180ddec70622bb224a255f",
+          "file_size_bytes": 176568,
           "compression": "meshopt"
         }
       },
@@ -38168,8 +38168,8 @@
         "topology_hash": "53421f8c0411d87e",
         "composition_key": "heavy_tower_bunker_shield+top_ram_spikes+zeon_olive_ace+g_bd86c2"
       },
-      "glb_sha256": "c8447c295d591e9961922c643b67ef22d95c0a61d15bbf61fef0df86b7ea6156",
-      "glb_size_bytes": 157856,
+      "glb_sha256": "7d5bc8284bc869f7d5e089f25148805061eb5afd83180ddec70622bb224a255f",
+      "glb_size_bytes": 176568,
       "subsystem_count": 16
     },
     {
@@ -39111,20 +39111,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.961,
-            -37.551,
-            -13.156
+            -16.445,
+            -38.043,
+            -16.468
           ],
           "max": [
             -1.7,
-            13.653,
-            14.743
+            17.646,
+            16.844
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_038_6e18af.glb",
-          "sha256_hash": "3aaf215f79b136ff7fcec47e1d292e2816db64d021b2e125e5fa81753614d62b",
-          "file_size_bytes": 92560,
+          "sha256_hash": "72a3e20db631700967a77f88dfded2bcdbfef5b2186db9cd32358a7576149507",
+          "file_size_bytes": 108184,
           "compression": "meshopt"
         }
       },
@@ -39183,8 +39183,8 @@
         "topology_hash": "58da8bc9f6a2c4a8",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+underslung_vernier_pair+nu_vanguard+acc_gold+g_22ad80@s1.0150"
       },
-      "glb_sha256": "3aaf215f79b136ff7fcec47e1d292e2816db64d021b2e125e5fa81753614d62b",
-      "glb_size_bytes": 92560,
+      "glb_sha256": "72a3e20db631700967a77f88dfded2bcdbfef5b2186db9cd32358a7576149507",
+      "glb_size_bytes": 108184,
       "subsystem_count": 13
     },
     {
@@ -40124,20 +40124,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.031,
-            -39.668,
-            -14.973
+            -17.055,
+            -39.873,
+            -18.042
           ],
           "max": [
             -1.7,
-            25.884,
-            17.615
+            21.095,
+            18.167
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_039_448be3.glb",
-          "sha256_hash": "ca69b50dbb4d511f532361c551e2c22cde3a473c4c3b6b69b268c51127ced069",
-          "file_size_bytes": 132540,
+          "sha256_hash": "431244bc037476dfbb22659c1f0bb7b6592a06c4b7eed14693d838130c8015d9",
+          "file_size_bytes": 163804,
           "compression": "meshopt"
         }
       },
@@ -40189,8 +40189,8 @@
         "topology_hash": "e073c18e846bcce8",
         "composition_key": "scissor_beam_mantle_shield+top_ram_spikes+wing_zero_pearl+g_6380e4"
       },
-      "glb_sha256": "ca69b50dbb4d511f532361c551e2c22cde3a473c4c3b6b69b268c51127ced069",
-      "glb_size_bytes": 132540,
+      "glb_sha256": "431244bc037476dfbb22659c1f0bb7b6592a06c4b7eed14693d838130c8015d9",
+      "glb_size_bytes": 163804,
       "subsystem_count": 13
     },
     {
@@ -41147,20 +41147,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.056,
-            -17.953,
-            -14.761
+            -17.199,
+            -23.842,
+            -16.03
           ],
           "max": [
             -1.7,
-            16.919,
-            16.67
+            15.743,
+            19.155
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_040_ce06ee.glb",
-          "sha256_hash": "0f125e56355dc99faa95822665e5ab33f772f9ebce32dc252c64e013a26a90cc",
-          "file_size_bytes": 151672,
+          "sha256_hash": "543e372ae0cd8d73308214b101fe97097e37a7a22c65981faf425c3c20dcc7c1",
+          "file_size_bytes": 204876,
           "compression": "meshopt"
         }
       },
@@ -41220,8 +41220,8 @@
         "topology_hash": "d132802c3fe8ab5b",
         "composition_key": "spiked_knuckle_breacher_buckler+top_ram_spikes+underslung_vernier_pair+strike_freedom_royal+g_4c763e"
       },
-      "glb_sha256": "0f125e56355dc99faa95822665e5ab33f772f9ebce32dc252c64e013a26a90cc",
-      "glb_size_bytes": 151672,
+      "glb_sha256": "543e372ae0cd8d73308214b101fe97097e37a7a22c65981faf425c3c20dcc7c1",
+      "glb_size_bytes": 204876,
       "subsystem_count": 13
     },
     {
@@ -42164,20 +42164,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.298,
-            -26.792,
-            -16.834
+            -17.506,
+            -30.769,
+            -18.658
           ],
           "max": [
             -1.7,
-            23.469,
-            17.971
+            21.558,
+            21.587
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_041_b0bd77.glb",
-          "sha256_hash": "98dc7deb0ecaa8acf24512eb1f159b8064ddc2c9b226c4dcbc6b7394938be4c3",
-          "file_size_bytes": 151512,
+          "sha256_hash": "39b9be251aa393d5818e48c1853848c8867b8ec2f04569e86929e8d2fbe221f8",
+          "file_size_bytes": 170552,
           "compression": "meshopt"
         }
       },
@@ -42230,8 +42230,8 @@
         "topology_hash": "92cbb3013e5b0915",
         "composition_key": "heavy_tower_bunker_shield+underslung_vernier_pair+barbatos_iron+g_93429a"
       },
-      "glb_sha256": "98dc7deb0ecaa8acf24512eb1f159b8064ddc2c9b226c4dcbc6b7394938be4c3",
-      "glb_size_bytes": 151512,
+      "glb_sha256": "39b9be251aa393d5818e48c1853848c8867b8ec2f04569e86929e8d2fbe221f8",
+      "glb_size_bytes": 170552,
       "subsystem_count": 16
     },
     {
@@ -43166,19 +43166,19 @@
         "bounding_box_aabb_mm": {
           "min": [
             -16.259,
-            -35.569,
-            -15.661
+            -33.429,
+            -18.939
           ],
           "max": [
             -1.7,
-            26.943,
-            16.904
+            21.884,
+            23.281
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_042_589366.glb",
-          "sha256_hash": "73aaf1ffd698b2f2732ce83067014cae774968897bfb1e621e3f236d8ff502eb",
-          "file_size_bytes": 121680,
+          "sha256_hash": "e12625f89a55042fd77b66130326c7243ff2d0efaba5303f5624ce78eb842c2e",
+          "file_size_bytes": 163384,
           "compression": "meshopt"
         }
       },
@@ -43229,8 +43229,8 @@
         "topology_hash": "382ba4e136d812e5",
         "composition_key": "booster_wing_aero_shield+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+tallgeese_imperial+acc_gold+g_1d55c4@s1.0500"
       },
-      "glb_sha256": "73aaf1ffd698b2f2732ce83067014cae774968897bfb1e621e3f236d8ff502eb",
-      "glb_size_bytes": 121680,
+      "glb_sha256": "e12625f89a55042fd77b66130326c7243ff2d0efaba5303f5624ce78eb842c2e",
+      "glb_size_bytes": 163384,
       "subsystem_count": 13
     },
     {
@@ -44172,20 +44172,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.801,
-            -38.246,
-            -14.384
+            -16.824,
+            -38.444,
+            -17.335
           ],
           "max": [
             -1.7,
-            24.832,
-            16.973
+            20.222,
+            17.504
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_043_01cd69.glb",
-          "sha256_hash": "44f40003f0a620159dd99e65d12bd9d866c98265acffbed3be6a3a32b5fe31fc",
-          "file_size_bytes": 116376,
+          "sha256_hash": "dca7756914a24bc0ff065d6d89ca283ddb55e2ff5df048b59dd618c5a0e6263b",
+          "file_size_bytes": 147596,
           "compression": "meshopt"
         }
       },
@@ -44239,8 +44239,8 @@
         "topology_hash": "a8459ffb8d05eba6",
         "composition_key": "scissor_beam_mantle_shield+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+full_armor_tactical+acc_gold+g_e0d909@s1.0200"
       },
-      "glb_sha256": "44f40003f0a620159dd99e65d12bd9d866c98265acffbed3be6a3a32b5fe31fc",
-      "glb_size_bytes": 116376,
+      "glb_sha256": "dca7756914a24bc0ff065d6d89ca283ddb55e2ff5df048b59dd618c5a0e6263b",
+      "glb_size_bytes": 147596,
       "subsystem_count": 12
     },
     {
@@ -45184,20 +45184,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.262,
-            -39.123,
-            -13.775
+            -16.723,
+            -39.638,
+            -17.229
           ],
           "max": [
             -1.7,
-            14.329,
-            15.375
+            18.517,
+            17.564
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_044_e2ebd9.glb",
-          "sha256_hash": "29406a58198c4253535cb94b02ce67aeea8913d235515381249c79002551ed96",
-          "file_size_bytes": 106856,
+          "sha256_hash": "12c4836dd6372df4e9c2a6bf999a6d1989578ee88b717910585a3944dc4bc4d2",
+          "file_size_bytes": 122472,
           "compression": "meshopt"
         }
       },
@@ -45251,8 +45251,8 @@
         "topology_hash": "4ee26953ef6c65d1",
         "composition_key": "rotary_beam_disc_buckler+top_ram_spikes+sazabi_verka+g_e3f938"
       },
-      "glb_sha256": "29406a58198c4253535cb94b02ce67aeea8913d235515381249c79002551ed96",
-      "glb_size_bytes": 106856,
+      "glb_sha256": "12c4836dd6372df4e9c2a6bf999a6d1989578ee88b717910585a3944dc4bc4d2",
+      "glb_size_bytes": 122472,
       "subsystem_count": 14
     },
     {
@@ -46204,20 +46204,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.298,
-            -26.792,
-            -16.834
+            -17.506,
+            -30.769,
+            -18.658
           ],
           "max": [
             -1.7,
-            20.698,
-            17.971
+            21.558,
+            21.587
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_045_91f52c.glb",
-          "sha256_hash": "5b538909945391e089af668f2a2484fab225f711c781c5c5bf9d352054d77e68",
-          "file_size_bytes": 141716,
+          "sha256_hash": "e907f0629982683c7df43ef4c78f8b1c5d0527702736355f2aa68fb6d944ced9",
+          "file_size_bytes": 160752,
           "compression": "meshopt"
         }
       },
@@ -46268,8 +46268,8 @@
         "topology_hash": "4b42bb5246db780c",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+unicorn_awakened_gn+g_1ff0f6"
       },
-      "glb_sha256": "5b538909945391e089af668f2a2484fab225f711c781c5c5bf9d352054d77e68",
-      "glb_size_bytes": 142000,
+      "glb_sha256": "e907f0629982683c7df43ef4c78f8b1c5d0527702736355f2aa68fb6d944ced9",
+      "glb_size_bytes": 160752,
       "subsystem_count": 15
     },
     {
@@ -47206,20 +47206,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.37,
+            -17.593,
             -26.451,
-            -19.08
+            -19.119
           ],
           "max": [
             -1.7,
             22.451,
-            19.218
+            19.112
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_046_fe5eb1.glb",
-          "sha256_hash": "ce979d5758ea2da76971861da1eaa1d6a2d8784af3511d186ccd77993a08599f",
-          "file_size_bytes": 128684,
+          "sha256_hash": "b59396f97301a789a46c3b6d89b8be49a359d960bbe37d9db0fb0bfba17cfb11",
+          "file_size_bytes": 136412,
           "compression": "meshopt"
         }
       },
@@ -47271,8 +47271,8 @@
         "topology_hash": "a4140f6b6598119d",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+side_missile_microbay+sazabi_verka+acc_gold+g_8f661f@s1.0500"
       },
-      "glb_sha256": "ce979d5758ea2da76971861da1eaa1d6a2d8784af3511d186ccd77993a08599f",
-      "glb_size_bytes": 128684,
+      "glb_sha256": "b59396f97301a789a46c3b6d89b8be49a359d960bbe37d9db0fb0bfba17cfb11",
+      "glb_size_bytes": 136412,
       "subsystem_count": 13
     },
     {
@@ -48219,20 +48219,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.557,
-            -19.31,
-            -16.077
+            -17.798,
+            -25.701,
+            -17.454
           ],
           "max": [
             -1.7,
-            18.529,
-            18.038
+            17.248,
+            20.734
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_047_1e1bbe.glb",
-          "sha256_hash": "a651c45af0fd6723fb3f21bf1261748ae5059fa9addb55f20d72933822b69599",
-          "file_size_bytes": 134904,
+          "sha256_hash": "c01ca3e5dfd3d4e9bd611c5ceeaa13abe70fb8514edc7c142eec5a432a2f3f3e",
+          "file_size_bytes": 187704,
           "compression": "meshopt"
         }
       },
@@ -48292,8 +48292,8 @@
         "topology_hash": "ff941ff21adb2870",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+exia_gn_cyan+acc_cobalt+g_470af4@s1.0200"
       },
-      "glb_sha256": "a651c45af0fd6723fb3f21bf1261748ae5059fa9addb55f20d72933822b69599",
-      "glb_size_bytes": 134904,
+      "glb_sha256": "c01ca3e5dfd3d4e9bd611c5ceeaa13abe70fb8514edc7c142eec5a432a2f3f3e",
+      "glb_size_bytes": 187704,
       "subsystem_count": 12
     },
     {
@@ -49228,20 +49228,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.262,
-            -39.123,
-            -13.775
+            -16.723,
+            -39.638,
+            -17.229
           ],
           "max": [
             -1.7,
-            23.469,
-            15.375
+            18.517,
+            17.564
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_048_115aaf.glb",
-          "sha256_hash": "fe1f7e3c105e83aec2a2d1e82c6423c04acaaf5ec5eeb39f1acc5ecdda5072cb",
-          "file_size_bytes": 102180,
+          "sha256_hash": "8611a941c4b76d3842c5ca20e1d372d01a6555279648f7cdc2bdf8e5a2e032eb",
+          "file_size_bytes": 117784,
           "compression": "meshopt"
         }
       },
@@ -49293,8 +49293,8 @@
         "topology_hash": "7d6629440f4cbda8",
         "composition_key": "rotary_beam_disc_buckler+underslung_vernier_pair+destiny_phantom+g_ce8235"
       },
-      "glb_sha256": "fe1f7e3c105e83aec2a2d1e82c6423c04acaaf5ec5eeb39f1acc5ecdda5072cb",
-      "glb_size_bytes": 102180,
+      "glb_sha256": "8611a941c4b76d3842c5ca20e1d372d01a6555279648f7cdc2bdf8e5a2e032eb",
+      "glb_size_bytes": 117784,
       "subsystem_count": 14
     },
     {
@@ -50230,20 +50230,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.858,
-            -38.602,
-            -14.531
+            -16.882,
+            -38.801,
+            -17.512
           ],
           "max": [
             -1.7,
-            25.095,
-            17.134
+            20.44,
+            17.67
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_049_649115.glb",
-          "sha256_hash": "00f88ca3337d88743f6d0ed6e21de256c4c5a2f663f53dc4095f91ed7604dccc",
-          "file_size_bytes": 116868,
+          "sha256_hash": "c838b89a3945998157a66188fc1772ee49a8ccd24969060f57dedb24385eba29",
+          "file_size_bytes": 148152,
           "compression": "meshopt"
         }
       },
@@ -50294,8 +50294,8 @@
         "topology_hash": "d60044f650a49b67",
         "composition_key": "scissor_beam_mantle_shield+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+tallgeese_imperial+acc_gold+g_2db5bd@s1.0300"
       },
-      "glb_sha256": "00f88ca3337d88743f6d0ed6e21de256c4c5a2f663f53dc4095f91ed7604dccc",
-      "glb_size_bytes": 116868,
+      "glb_sha256": "c838b89a3945998157a66188fc1772ee49a8ccd24969060f57dedb24385eba29",
+      "glb_size_bytes": 148152,
       "subsystem_count": 12
     },
     {
@@ -51234,20 +51234,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.332,
-            -26.91,
-            -16.917
+            -17.541,
+            -30.905,
+            -18.749
           ],
           "max": [
             -1.7,
-            20.805,
-            18.053
+            21.669,
+            21.686
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_050_a7ca9a.glb",
-          "sha256_hash": "81a7198ce83ee7e1190055380b26b66be5116487c59df76c662a6555d286f574",
-          "file_size_bytes": 156836,
+          "sha256_hash": "ef574b00dbcd06dd0754b9acdd79270b1e8f10123ccad8883ab59e38269a925e",
+          "file_size_bytes": 175896,
           "compression": "meshopt"
         }
       },
@@ -51301,8 +51301,8 @@
         "topology_hash": "9a733c78448d285b",
         "composition_key": "heavy_tower_bunker_shield+top_ram_spikes+underslung_vernier_pair+full_armor_tactical+acc_amber+g_c458d0@s1.0650"
       },
-      "glb_sha256": "81a7198ce83ee7e1190055380b26b66be5116487c59df76c662a6555d286f574",
-      "glb_size_bytes": 157132,
+      "glb_sha256": "ef574b00dbcd06dd0754b9acdd79270b1e8f10123ccad8883ab59e38269a925e",
+      "glb_size_bytes": 175896,
       "subsystem_count": 16
     },
     {
@@ -52249,19 +52249,19 @@
         "bounding_box_aabb_mm": {
           "min": [
             -16.418,
-            -35.409,
-            -15.583
+            -33.279,
+            -18.846
           ],
           "max": [
             -1.7,
-            26.805,
-            16.826
+            21.819,
+            23.173
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_051_15b197.glb",
-          "sha256_hash": "d83931a3a985dc6ef53eea283eff0ab19cafb697bc0c50d165d65243d614f2b2",
-          "file_size_bytes": 122624,
+          "sha256_hash": "258cc1690948890e28660e04704574ab4c49aa2aa1c26171ccf7c3148d811a80",
+          "file_size_bytes": 164304,
           "compression": "meshopt"
         }
       },
@@ -52316,8 +52316,8 @@
         "topology_hash": "bc22ce759d3407cb",
         "composition_key": "booster_wing_aero_shield+side_missile_microbay+underslung_vernier_pair+sazabi_verka+acc_gold+g_7470c5@s1.0450"
       },
-      "glb_sha256": "d83931a3a985dc6ef53eea283eff0ab19cafb697bc0c50d165d65243d614f2b2",
-      "glb_size_bytes": 122624,
+      "glb_sha256": "258cc1690948890e28660e04704574ab4c49aa2aa1c26171ccf7c3148d811a80",
+      "glb_size_bytes": 164304,
       "subsystem_count": 13
     },
     {
@@ -53261,20 +53261,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.46,
-            -34.932,
-            -12.123
+            -15.981,
+            -35.388,
+            -15.199
           ],
           "max": [
             -1.7,
-            12.528,
-            13.69
+            16.195,
+            15.644
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_052_20890c.glb",
-          "sha256_hash": "e7c67ea7f4a40614376c19cdf6f7b412dd975ba3d2d5f4ab5ff68ca0cfe7b530",
-          "file_size_bytes": 120652,
+          "sha256_hash": "8ecf43d92dd53f66caec767652916811cbb6d59adbf21e9f37ea54ec75e4bc06",
+          "file_size_bytes": 136300,
           "compression": "meshopt"
         }
       },
@@ -53326,8 +53326,8 @@
         "topology_hash": "cfcc1cd3aeb2f062",
         "composition_key": "rotary_beam_disc_buckler+side_missile_microbay+kampfer_midnight+g_182e70"
       },
-      "glb_sha256": "e7c67ea7f4a40614376c19cdf6f7b412dd975ba3d2d5f4ab5ff68ca0cfe7b530",
-      "glb_size_bytes": 120652,
+      "glb_sha256": "8ecf43d92dd53f66caec767652916811cbb6d59adbf21e9f37ea54ec75e4bc06",
+      "glb_size_bytes": 136300,
       "subsystem_count": 16
     },
     {
@@ -54266,20 +54266,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.204,
-            -40.734,
-            -15.416
+            -17.229,
+            -40.945,
+            -18.573
           ],
           "max": [
             -1.7,
-            26.673,
-            18.097
+            21.75,
+            18.664
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_053_b3f54b.glb",
-          "sha256_hash": "ac64850986e073413eb863c90d14c2a526bb09d2ed171e33bd81fb0ed3821e14",
-          "file_size_bytes": 113068,
+          "sha256_hash": "b6a1e9100e65c2bf380456ba313ff9d22291f98697f66105eae18da7fe889640",
+          "file_size_bytes": 144024,
           "compression": "meshopt"
         }
       },
@@ -54340,8 +54340,8 @@
         "topology_hash": "046c98f7b533f0d0",
         "composition_key": "scissor_beam_mantle_shield+underslung_vernier_pair+zeon_olive_ace+g_df1ab6"
       },
-      "glb_sha256": "ac64850986e073413eb863c90d14c2a526bb09d2ed171e33bd81fb0ed3821e14",
-      "glb_size_bytes": 113068,
+      "glb_sha256": "b6a1e9100e65c2bf380456ba313ff9d22291f98697f66105eae18da7fe889640",
+      "glb_size_bytes": 144024,
       "subsystem_count": 11
     },
     {
@@ -55278,20 +55278,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.096,
-            -26.088,
-            -16.34
+            -17.298,
+            -29.955,
+            -18.11
           ],
           "max": [
             -1.7,
-            20.055,
-            17.481
+            20.89,
+            20.993
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_054_a6c6a7.glb",
-          "sha256_hash": "94e109e8218bf35d819ebf0e65f557059b9da6cc061fd655d672b079ddb55ac4",
-          "file_size_bytes": 141260,
+          "sha256_hash": "f0855131616446f1405e9290ec898f4e8bc5a86580282295abec1cb1f857dbbe",
+          "file_size_bytes": 160596,
           "compression": "meshopt"
         }
       },
@@ -55341,8 +55341,8 @@
         "topology_hash": "a879260141f52370",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+sinanju_gloss_red+acc_gold+g_a22886@s1.0300"
       },
-      "glb_sha256": "94e109e8218bf35d819ebf0e65f557059b9da6cc061fd655d672b079ddb55ac4",
-      "glb_size_bytes": 141332,
+      "glb_sha256": "f0855131616446f1405e9290ec898f4e8bc5a86580282295abec1cb1f857dbbe",
+      "glb_size_bytes": 160596,
       "subsystem_count": 15
     },
     {
@@ -56294,20 +56294,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.432,
-            -18.971,
-            -15.748
+            -17.648,
+            -25.237,
+            -17.098
           ],
           "max": [
             -1.7,
-            18.126,
-            17.696
+            16.872,
+            20.339
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_055_787426.glb",
-          "sha256_hash": "ac08752a8e98bf9888935194ee8ba345bb38ef0ef1eb2b25c2d3f82b6ddb49ac",
-          "file_size_bytes": 151032,
+          "sha256_hash": "8a3f2163396460c0035576539f30d050a3fcdae1247d807d1dbd1d9cad9a0944",
+          "file_size_bytes": 204176,
           "compression": "meshopt"
         }
       },
@@ -56359,8 +56359,8 @@
         "topology_hash": "3d8225fd6399859e",
         "composition_key": "spiked_knuckle_breacher_buckler+top_ram_spikes+underslung_vernier_pair+gouf_cobalt+g_1e3f59"
       },
-      "glb_sha256": "ac08752a8e98bf9888935194ee8ba345bb38ef0ef1eb2b25c2d3f82b6ddb49ac",
-      "glb_size_bytes": 151032,
+      "glb_sha256": "8a3f2163396460c0035576539f30d050a3fcdae1247d807d1dbd1d9cad9a0944",
+      "glb_size_bytes": 204176,
       "subsystem_count": 13
     },
     {
@@ -57310,20 +57310,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.861,
-            -37.027,
-            -12.949
+            -16.352,
+            -37.513,
+            -16.214
           ],
           "max": [
             -1.7,
-            13.428,
-            14.532
+            17.356,
+            16.604
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_056_441414.glb",
-          "sha256_hash": "69f286e31274ab63c2ad797fe44dc0cbbfdab0589a658a5b9f47c9293e7ef540",
-          "file_size_bytes": 86616,
+          "sha256_hash": "b422beb990a0597a9cf547699af5b75a78d6ba7ad07cc6523a42afafe1382bac",
+          "file_size_bytes": 102208,
           "compression": "meshopt"
         }
       },
@@ -57374,8 +57374,8 @@
         "topology_hash": "c68b5d07b977a534",
         "composition_key": "rotary_beam_disc_buckler+none+wing_zero_pearl+g_89c721"
       },
-      "glb_sha256": "69f286e31274ab63c2ad797fe44dc0cbbfdab0589a658a5b9f47c9293e7ef540",
-      "glb_size_bytes": 86616,
+      "glb_sha256": "b422beb990a0597a9cf547699af5b75a78d6ba7ad07cc6523a42afafe1382bac",
+      "glb_size_bytes": 102208,
       "subsystem_count": 12
     },
     {
@@ -58324,20 +58324,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.686,
-            -37.535,
-            -14.089
+            -16.708,
+            -37.729,
+            -16.981
           ],
           "max": [
             -1.7,
-            24.306,
-            16.652
+            19.787,
+            17.173
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_057_9ee200.glb",
-          "sha256_hash": "f40fbf574b81984900a26ffa29afef10a6eb43526eb7191e3824678988e396ca",
-          "file_size_bytes": 136396,
+          "sha256_hash": "bd190a35c98409498babbe1a3d79191bbc0bda04ebd708e0ea5185bbeca7911e",
+          "file_size_bytes": 147708,
           "compression": "meshopt"
         }
       },
@@ -58397,8 +58397,8 @@
         "topology_hash": "f05bdc838e5dd580",
         "composition_key": "scissor_beam_mantle_shield+center_ifield_emitter+top_ram_spikes+strike_freedom_royal+g_10570f"
       },
-      "glb_sha256": "f40fbf574b81984900a26ffa29afef10a6eb43526eb7191e3824678988e396ca",
-      "glb_size_bytes": 136396,
+      "glb_sha256": "bd190a35c98409498babbe1a3d79191bbc0bda04ebd708e0ea5185bbeca7911e",
+      "glb_size_bytes": 147708,
       "subsystem_count": 14
     },
     {
@@ -59344,20 +59344,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.029,
-            -25.853,
-            -16.175
+            -17.229,
+            -29.684,
+            -17.927
           ],
           "max": [
             -1.7,
-            19.841,
-            17.318
+            20.668,
+            20.795
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_058_8ab3bb.glb",
-          "sha256_hash": "54ece67651f71a4940abd40315d4b53944ed84e5a5c3013a6bfac7132c244c35",
-          "file_size_bytes": 173412,
+          "sha256_hash": "967184d8d72e21c2454c9c5a26a860a4d09de4397e765cb24f95a5f0967deff9",
+          "file_size_bytes": 160296,
           "compression": "meshopt"
         }
       },
@@ -59414,7 +59414,9 @@
         ],
         "topology_hash": "296c4e6924b3c25c",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+side_missile_microbay+gouf_cobalt+acc_cobalt+g_b72a44@s1.0200"
-      }
+      },
+      "glb_sha256": "967184d8d72e21c2454c9c5a26a860a4d09de4397e765cb24f95a5f0967deff9",
+      "glb_size_bytes": 160296
     },
     {
       "part_id": "llm_gen_dorsal_pack_058_60a6b9",
@@ -60347,20 +60349,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.132,
-            -38.023,
-            -12.63
+            -16.447,
+            -35.06,
+            -15.488
           ],
           "max": [
             -1.7,
-            20.586,
-            15.144
+            17.522,
+            16.642
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_059_36d89d.glb",
-          "sha256_hash": "5a793bcebb73e0e67e1a7eeaedb5894fe59547dd6b29fa7cb21c4b61c2448d27",
-          "file_size_bytes": 170500,
+          "sha256_hash": "16b892a3967de980f165317e1507e4c62842475834daf0b9196c9ec9fb488767",
+          "file_size_bytes": 194684,
           "compression": "meshopt"
         }
       },
@@ -60413,8 +60415,8 @@
         "topology_hash": "4c71d64f8ef7146e",
         "composition_key": "twin_pincer_claw_shield+top_ram_spikes+underslung_vernier_pair+barbatos_iron+g_88df1e"
       },
-      "glb_sha256": "5a793bcebb73e0e67e1a7eeaedb5894fe59547dd6b29fa7cb21c4b61c2448d27",
-      "glb_size_bytes": 170500,
+      "glb_sha256": "16b892a3967de980f165317e1507e4c62842475834daf0b9196c9ec9fb488767",
+      "glb_size_bytes": 194684,
       "subsystem_count": 19
     },
     {
@@ -61358,20 +61360,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.745,
-            -19.82,
-            -16.571
+            -18.022,
+            -26.398,
+            -17.988
           ],
           "max": [
             -1.7,
-            19.133,
-            18.551
+            17.812,
+            21.326
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_060_bbecd1.glb",
-          "sha256_hash": "ecf4b6e21079cbb25b72b308f464bbb8fb2f65fb493ac2c42b4628716cb58391",
-          "file_size_bytes": 188116,
+          "sha256_hash": "e356fd9391bad7a7914a1ebf08713c4082786a39a7bc847c15da526483a6449a",
+          "file_size_bytes": 188112,
           "compression": "meshopt"
         }
       },
@@ -61421,8 +61423,8 @@
         "topology_hash": "506cea4b2e35f4aa",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+side_missile_microbay+top_ram_spikes+zeon_olive_ace+acc_amber+g_878110@s1.0500"
       },
-      "glb_sha256": "ecf4b6e21079cbb25b72b308f464bbb8fb2f65fb493ac2c42b4628716cb58391",
-      "glb_size_bytes": 188116,
+      "glb_sha256": "e356fd9391bad7a7914a1ebf08713c4082786a39a7bc847c15da526483a6449a",
+      "glb_size_bytes": 188112,
       "subsystem_count": 18
     },
     {
@@ -62373,20 +62375,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.262,
-            -39.123,
-            -13.775
+            -16.825,
+            -39.638,
+            -17.229
           ],
           "max": [
             -1.7,
-            23.469,
-            15.375
+            18.517,
+            17.564
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_061_8979d2.glb",
-          "sha256_hash": "fdd8dd9e6b96f611dd531ef0d0b1261f6dab8e0cb74cae9d9718ae9afb63c839",
-          "file_size_bytes": 121648,
+          "sha256_hash": "15c99afba8fbb961dc977cfa09698dda87051d1a9836581b84782e145cfe7faa",
+          "file_size_bytes": 122252,
           "compression": "meshopt"
         }
       },
@@ -62439,8 +62441,8 @@
         "topology_hash": "3514132a6f9f1e95",
         "composition_key": "rotary_beam_disc_buckler+top_ram_spikes+underslung_vernier_pair+unicorn_awakened_gn+g_54585e"
       },
-      "glb_sha256": "fdd8dd9e6b96f611dd531ef0d0b1261f6dab8e0cb74cae9d9718ae9afb63c839",
-      "glb_size_bytes": 121648,
+      "glb_sha256": "15c99afba8fbb961dc977cfa09698dda87051d1a9836581b84782e145cfe7faa",
+      "glb_size_bytes": 122252,
       "subsystem_count": 16
     },
     {
@@ -63386,20 +63388,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.686,
-            -37.535,
-            -14.089
+            -16.708,
+            -37.729,
+            -16.981
           ],
           "max": [
             -1.7,
-            24.306,
-            16.652
+            19.787,
+            17.173
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_062_c262e1.glb",
-          "sha256_hash": "ecc58c7eb941bb7db49fcd7d6111c92fd3c350c99eda51362843dd2f9d325766",
-          "file_size_bytes": 165660,
+          "sha256_hash": "5d09e0c8422f54216b6e9923cb008ac1547b28ff3053d760ff1ad8b66a033382",
+          "file_size_bytes": 176968,
           "compression": "meshopt"
         }
       },
@@ -63454,8 +63456,8 @@
         "topology_hash": "b1c03bc5ff246795",
         "composition_key": "scissor_beam_mantle_shield+side_missile_microbay+top_ram_spikes+destiny_phantom+g_992466"
       },
-      "glb_sha256": "ecc58c7eb941bb7db49fcd7d6111c92fd3c350c99eda51362843dd2f9d325766",
-      "glb_size_bytes": 165660,
+      "glb_sha256": "5d09e0c8422f54216b6e9923cb008ac1547b28ff3053d760ff1ad8b66a033382",
+      "glb_size_bytes": 176968,
       "subsystem_count": 17
     },
     {
@@ -64418,20 +64420,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.491,
-            -23.975,
-            -14.855
+            -16.676,
+            -27.512,
+            -16.466
           ],
           "max": [
             -1.7,
-            18.128,
-            16.011
+            18.889,
+            19.211
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_063_85e494.glb",
-          "sha256_hash": "3e6d7f0a2cf7e715b516e3ac03c8d4c1f1c67ce773897f8f851e6944bff32fc5",
-          "file_size_bytes": 170104,
+          "sha256_hash": "5aef3c45f4c604e6fdddc38197181415f6945d9930d1c1786cfd5a7b6f755814",
+          "file_size_bytes": 189536,
           "compression": "meshopt"
         }
       },
@@ -64487,7 +64489,9 @@
         ],
         "topology_hash": "9f3f003af19bdfe3",
         "composition_key": "heavy_tower_bunker_shield+side_missile_microbay+kampfer_midnight+g_fc47f9"
-      }
+      },
+      "glb_sha256": "5aef3c45f4c604e6fdddc38197181415f6945d9930d1c1786cfd5a7b6f755814",
+      "glb_size_bytes": 189536
     },
     {
       "part_id": "llm_gen_dorsal_pack_063_351144",
@@ -65444,20 +65448,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.442,
+            -17.664,
             -26.684,
-            -19.268
+            -19.307
           ],
           "max": [
             -1.7,
-            23.469,
-            19.396
+            22.684,
+            19.288
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_064_9d6e41.glb",
-          "sha256_hash": "bfba035cc9170057ac948e72c4dca25b0f524c2f519bc212bf424c4815bf101e",
-          "file_size_bytes": 159900,
+          "sha256_hash": "3831f9ed7587be4696f1752ac7cc2bce655458302553a3071a567197303b2af3",
+          "file_size_bytes": 152604,
           "compression": "meshopt"
         }
       },
@@ -65511,8 +65515,8 @@
         "topology_hash": "e16feb72f7ba59eb",
         "composition_key": "ifield_hex_plasma_shield+top_ram_spikes+underslung_vernier_pair+hyaku_shiki_gold+g_28977b"
       },
-      "glb_sha256": "bfba035cc9170057ac948e72c4dca25b0f524c2f519bc212bf424c4815bf101e",
-      "glb_size_bytes": 159900,
+      "glb_sha256": "3831f9ed7587be4696f1752ac7cc2bce655458302553a3071a567197303b2af3",
+      "glb_size_bytes": 152604,
       "subsystem_count": 16
     },
     {
@@ -66480,19 +66484,19 @@
         "bounding_box_aabb_mm": {
           "min": [
             -16.356,
-            -33.97,
-            -14.881
+            -31.932,
+            -18.004
           ],
           "max": [
             -1.7,
-            25.565,
-            16.127
+            20.796,
+            22.201
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_065_63f3e8.glb",
-          "sha256_hash": "800f4f4f31ef2fdf0bb24f084e0a0caee864d588270b9f495ecc1a307b995a0c",
-          "file_size_bytes": 126096,
+          "sha256_hash": "b50e384f82cb761a81866085b6263ff293cdc583d9545e2feafb36001522aad1",
+          "file_size_bytes": 135328,
           "compression": "meshopt"
         }
       },
@@ -66545,8 +66549,8 @@
         "topology_hash": "d0cade24ff62b2f4",
         "composition_key": "booster_wing_aero_shield+center_ifield_emitter+side_missile_microbay+strike_freedom_royal+acc_gold+g_0f8ba9@s1.0000"
       },
-      "glb_sha256": "800f4f4f31ef2fdf0bb24f084e0a0caee864d588270b9f495ecc1a307b995a0c",
-      "glb_size_bytes": 126096,
+      "glb_sha256": "b50e384f82cb761a81866085b6263ff293cdc583d9545e2feafb36001522aad1",
+      "glb_size_bytes": 135328,
       "subsystem_count": 14
     },
     {
@@ -67496,20 +67500,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.262,
-            -39.123,
-            -13.775
+            -16.723,
+            -39.638,
+            -17.229
           ],
           "max": [
             -1.7,
-            14.329,
-            15.375
+            18.517,
+            17.564
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_066_d421ac.glb",
-          "sha256_hash": "82425bd836fda8c5ed7739d357ea1bc29e323eb264c3e62d53521ec68973090e",
-          "file_size_bytes": 110748,
+          "sha256_hash": "49dc1e02b15783eb59a010738fd3bbf7a64afc47a1f601535a3e8d8fa12460ee",
+          "file_size_bytes": 106348,
           "compression": "meshopt"
         }
       },
@@ -67560,8 +67564,8 @@
         "topology_hash": "646fe271bb8a934d",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+top_ram_spikes+banshee_obsidian+g_f5d7e6"
       },
-      "glb_sha256": "82425bd836fda8c5ed7739d357ea1bc29e323eb264c3e62d53521ec68973090e",
-      "glb_size_bytes": 110748,
+      "glb_sha256": "49dc1e02b15783eb59a010738fd3bbf7a64afc47a1f601535a3e8d8fa12460ee",
+      "glb_size_bytes": 106348,
       "subsystem_count": 15
     },
     {
@@ -68522,20 +68526,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.34,
-            -35.403,
-            -13.204
+            -16.361,
+            -35.585,
+            -15.92
           ],
           "max": [
             -1.7,
-            22.727,
-            15.689
+            18.483,
+            16.178
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_067_80ff7a.glb",
-          "sha256_hash": "f0ce8566a0d581332b27ba4c8591aea8d9c5492bb2387e7ef50b2b203dee5943",
-          "file_size_bytes": 148868,
+          "sha256_hash": "350289a77c9d6c2757436c65d9635b7d0417d38a270ef0971e51ffddecb4d47c",
+          "file_size_bytes": 147532,
           "compression": "meshopt"
         }
       },
@@ -68597,8 +68601,8 @@
         "topology_hash": "6e077f0ecebddc00",
         "composition_key": "scissor_beam_mantle_shield+center_ifield_emitter+side_missile_microbay+barbatos_iron+g_bc2c26"
       },
-      "glb_sha256": "f0ce8566a0d581332b27ba4c8591aea8d9c5492bb2387e7ef50b2b203dee5943",
-      "glb_size_bytes": 148868,
+      "glb_sha256": "350289a77c9d6c2757436c65d9635b7d0417d38a270ef0971e51ffddecb4d47c",
+      "glb_size_bytes": 147532,
       "subsystem_count": 16
     },
     {
@@ -69534,20 +69538,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.5,
-            -27.496,
-            -17.329
+            -17.713,
+            -31.583,
+            -19.206
           ],
           "max": [
             -1.7,
-            21.34,
-            18.461
+            22.226,
+            22.181
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_068_3bfde0.glb",
-          "sha256_hash": "d5f7bcb5bfd9343d51f22a6e74a840a86d6d521fdc0311e8dd8768ce5d2c2a26",
-          "file_size_bytes": 136760,
+          "sha256_hash": "6903f6f2d43aa7512ab87fe3db2005819108000449e07ccb55bd0f3ef667d257",
+          "file_size_bytes": 155768,
           "compression": "meshopt"
         }
       },
@@ -69603,7 +69607,9 @@
         ],
         "topology_hash": "9ada7de82e4b2590",
         "composition_key": "heavy_tower_bunker_shield+none+wing_zero_pearl+g_7610ff"
-      }
+      },
+      "glb_sha256": "6903f6f2d43aa7512ab87fe3db2005819108000449e07ccb55bd0f3ef667d257",
+      "glb_size_bytes": 155768
     },
     {
       "part_id": "llm_gen_dorsal_pack_068_50b623",
@@ -70535,20 +70541,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.383,
-            -41.229,
-            -14.892
+            -17.329,
+            -40.335,
+            -18.073
           ],
           "max": [
             -1.7,
-            20.73,
-            16.935
+            20.629,
+            19.202
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_069_55d7b4.glb",
-          "sha256_hash": "88d5dd22c3e957d44851c8985a008ba1bba21a2800aee696cef6dab5680a7576",
-          "file_size_bytes": 159136,
+          "sha256_hash": "8252fb9ae87da20f63f5eac3fe881697ca47c9e9041d74002a4469dec047078e",
+          "file_size_bytes": 177996,
           "compression": "meshopt"
         }
       },
@@ -70604,7 +70610,9 @@
         ],
         "topology_hash": "c547017ba563c9a1",
         "composition_key": "twin_pincer_claw_shield+center_ifield_emitter+top_ram_spikes+exia_gn_cyan+g_333ada"
-      }
+      },
+      "glb_sha256": "8252fb9ae87da20f63f5eac3fe881697ca47c9e9041d74002a4469dec047078e",
+      "glb_size_bytes": 177996
     },
     {
       "part_id": "llm_gen_dorsal_pack_069_a1c62e",
@@ -71538,20 +71546,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.404,
+            -16.352,
             -37.513,
-            -12.997
+            -16.214
           ],
           "max": [
             -1.7,
-            11.648,
-            13.885
+            17.356,
+            16.604
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_070_53554f.glb",
-          "sha256_hash": "9231a4c76d583cfba7a7adaf130553e450d7a8168e32cf3f9fb99193a5f12238",
-          "file_size_bytes": 139928,
+          "sha256_hash": "a179412b44e9dcece6d2468b31e5e64b774eb95d197b568a734f8c9622816f63",
+          "file_size_bytes": 135520,
           "compression": "meshopt"
         }
       },
@@ -71604,7 +71612,9 @@
         ],
         "topology_hash": "7a6870c453a7db9a",
         "composition_key": "rotary_beam_disc_buckler+side_missile_microbay+top_ram_spikes+sinanju_gloss_red+g_f6f1c0"
-      }
+      },
+      "glb_sha256": "a179412b44e9dcece6d2468b31e5e64b774eb95d197b568a734f8c9622816f63",
+      "glb_size_bytes": 135520
     },
     {
       "part_id": "llm_gen_dorsal_pack_070_c9763b",
@@ -72528,20 +72538,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.031,
+            -17.055,
             -39.873,
-            -14.973
+            -18.042
           ],
           "max": [
             -1.7,
-            25.884,
-            17.394
+            21.095,
+            18.167
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_071_82aaea.glb",
-          "sha256_hash": "33175e55a84eaa9f7b78deab97fa50601030cd8969063d2944148ae7b4c0c9a1",
-          "file_size_bytes": 169724,
+          "sha256_hash": "80ab48e2d314389602270fbd2f003c5c75a3405e26055f24ea80f1fc2d8be0f8",
+          "file_size_bytes": 148512,
           "compression": "meshopt"
         }
       },
@@ -72597,8 +72607,8 @@
         "topology_hash": "41a2fa6bef1062ae",
         "composition_key": "scissor_beam_mantle_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+unicorn_awakened_gn+g_61d578"
       },
-      "glb_sha256": "33175e55a84eaa9f7b78deab97fa50601030cd8969063d2944148ae7b4c0c9a1",
-      "glb_size_bytes": 169724,
+      "glb_sha256": "80ab48e2d314389602270fbd2f003c5c75a3405e26055f24ea80f1fc2d8be0f8",
+      "glb_size_bytes": 148512,
       "subsystem_count": 18
     },
     {
@@ -73535,20 +73545,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.298,
-            -26.792,
-            -16.834
+            -17.506,
+            -30.769,
+            -18.658
           ],
           "max": [
             -1.7,
-            20.698,
-            17.971
+            21.558,
+            21.587
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_072_4aa21d.glb",
-          "sha256_hash": "f09910fff8965aa0b4515309f6e34154d1015c598319858d598a9386fc0bc178",
-          "file_size_bytes": 172164,
+          "sha256_hash": "5d8d5dbf373b2ee59616a88f9ac22319a11f8c83a834bbcd5b59bf69346b2dcf",
+          "file_size_bytes": 176156,
           "compression": "meshopt"
         }
       },
@@ -73601,7 +73611,9 @@
         ],
         "topology_hash": "6dce0f8588349aa5",
         "composition_key": "heavy_tower_bunker_shield+top_ram_spikes+underslung_vernier_pair+destiny_phantom+g_92551d"
-      }
+      },
+      "glb_sha256": "5d8d5dbf373b2ee59616a88f9ac22319a11f8c83a834bbcd5b59bf69346b2dcf",
+      "glb_size_bytes": 176156
     },
     {
       "part_id": "llm_gen_dorsal_pack_072_d6855c",
@@ -74529,20 +74541,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.162,
-            -24.317,
-            -17.585
+            -17.24,
+            -25.287,
+            -18.178
           ],
           "max": [
             -1.7,
-            20.317,
-            17.641
+            21.287,
+            18.233
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_073_68b4fd.glb",
-          "sha256_hash": "5c840ee8a78fef90d6777a63173479b3dcca132ae593b6e111ff8d33774530ed",
-          "file_size_bytes": 149728,
+          "sha256_hash": "5cf6152aa9e29667f58c5b0e7fb9d46d362259c14a5e7b22de5a54675e62ee7c",
+          "file_size_bytes": 137432,
           "compression": "meshopt"
         }
       },
@@ -74596,7 +74608,9 @@
         ],
         "topology_hash": "9f503cfd21c4c470",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+top_ram_spikes+tallgeese_imperial+g_18867a"
-      }
+      },
+      "glb_sha256": "5cf6152aa9e29667f58c5b0e7fb9d46d362259c14a5e7b22de5a54675e62ee7c",
+      "glb_size_bytes": 137432
     },
     {
       "part_id": "llm_gen_dorsal_pack_073_dbf21a",
@@ -75530,20 +75544,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.404,
+            -16.352,
             -37.513,
-            -12.997
+            -16.214
           ],
           "max": [
             -1.7,
-            11.648,
-            13.885
+            17.356,
+            16.604
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_074_b502cc.glb",
-          "sha256_hash": "0b7f225e0737d6950ca1d6a5eda7540d7456d7171af4c29433279802a7e1e172",
-          "file_size_bytes": 105872,
+          "sha256_hash": "26432cf3f803ba6ca7c5c591c337dd8909f2746e1d4459206ed6db612c7df3f2",
+          "file_size_bytes": 106452,
           "compression": "meshopt"
         }
       },
@@ -75596,7 +75610,9 @@
         ],
         "topology_hash": "a5ce2c409a4e0b46",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+underslung_vernier_pair+hyaku_shiki_gold+g_dec1cf"
-      }
+      },
+      "glb_sha256": "26432cf3f803ba6ca7c5c591c337dd8909f2746e1d4459206ed6db612c7df3f2",
+      "glb_size_bytes": 106452
     },
     {
       "part_id": "llm_gen_dorsal_pack_074_5c0271",
@@ -76527,20 +76543,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.861,
-            -23.375,
-            -13.414
+            -17.798,
+            -25.701,
+            -17.454
           ],
           "max": [
             -1.7,
-            16.841,
-            15.386
+            17.248,
+            20.734
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_075_196a51.glb",
-          "sha256_hash": "91f6ff19c5194f9a1ecf3463f4127b53685b3743cb626b85b509ab785b4b0692",
-          "file_size_bytes": 179680,
+          "sha256_hash": "72e773346c45b29c9337870ffd790546733639158f90305e4d648e48d47e62eb",
+          "file_size_bytes": 217460,
           "compression": "meshopt"
         }
       },
@@ -76594,7 +76610,9 @@
         ],
         "topology_hash": "e84412aea9aadfb6",
         "composition_key": "spiked_knuckle_breacher_buckler+side_missile_microbay+underslung_vernier_pair+banshee_obsidian+acc_gunmetal+g_f3c1b2@s1.0200"
-      }
+      },
+      "glb_sha256": "72e773346c45b29c9337870ffd790546733639158f90305e4d648e48d47e62eb",
+      "glb_size_bytes": 217460
     },
     {
       "part_id": "llm_gen_dorsal_pack_075_21335f",
@@ -77518,19 +77536,19 @@
         "bounding_box_aabb_mm": {
           "min": [
             -16.541,
-            -34.891,
-            -15.995
+            -34.626,
+            -19.688
           ],
           "max": [
             -1.7,
-            22.189,
-            18.306
+            21.979,
+            24.145
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_076_b14ff2.glb",
-          "sha256_hash": "388e06151d76c8c94506a62f7fcc8fbcd8ca1be2b202ab730642975a3654b89f",
-          "file_size_bytes": 113740,
+          "sha256_hash": "bf3825aa41267c3f7ed029ff5ad21bc9c07325eca5166c55ca3feab6d52793ab",
+          "file_size_bytes": 135320,
           "compression": "meshopt"
         }
       },
@@ -77585,7 +77603,9 @@
         ],
         "topology_hash": "6c24b0838325dc90",
         "composition_key": "booster_wing_aero_shield+center_ifield_emitter+top_ram_spikes+kampfer_midnight+g_72aab1"
-      }
+      },
+      "glb_sha256": "bf3825aa41267c3f7ed029ff5ad21bc9c07325eca5166c55ca3feab6d52793ab",
+      "glb_size_bytes": 135320
     },
     {
       "part_id": "llm_gen_dorsal_pack_076_f48c70",
@@ -78519,20 +78539,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.298,
-            -26.792,
-            -16.834
+            -17.506,
+            -30.769,
+            -18.658
           ],
           "max": [
             -1.7,
-            20.698,
-            17.971
+            21.558,
+            21.587
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_077_788974.glb",
-          "sha256_hash": "011a78b83e907f84025e1557640e85293ff76bba2138005307fcf5b82246894f",
-          "file_size_bytes": 161664,
+          "sha256_hash": "8958c4b4715759e60d1bf3336c8d809f5554bfe08c0539a90d93912a608cdf86",
+          "file_size_bytes": 160684,
           "compression": "meshopt"
         }
       },
@@ -78588,7 +78608,9 @@
         ],
         "topology_hash": "d8cb082f291586f2",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+top_ram_spikes+strike_freedom_royal+g_8b5081"
-      }
+      },
+      "glb_sha256": "8958c4b4715759e60d1bf3336c8d809f5554bfe08c0539a90d93912a608cdf86",
+      "glb_size_bytes": 160684
     },
     {
       "part_id": "llm_gen_dorsal_pack_077_8bdde0",
@@ -79525,20 +79547,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.03,
+            -15.981,
             -35.388,
-            -12.178
+            -15.199
           ],
           "max": [
             -1.7,
-            10.83,
-            13.091
+            16.195,
+            15.644
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_078_a3ae5a.glb",
-          "sha256_hash": "17fce0127a68304a4797eb14782a5804844bddd8341cec3df56608ffa8ac7d05",
-          "file_size_bytes": 134516,
+          "sha256_hash": "09fcae742d25e8a52005e75932868874e92006a83a228890f622c946e1dff686",
+          "file_size_bytes": 134804,
           "compression": "meshopt"
         }
       },
@@ -79594,7 +79616,9 @@
         ],
         "topology_hash": "ac9d2411e792c94c",
         "composition_key": "rotary_beam_disc_buckler+side_missile_microbay+underslung_vernier_pair+zeon_olive_ace+g_a70a26"
-      }
+      },
+      "glb_sha256": "09fcae742d25e8a52005e75932868874e92006a83a228890f622c946e1dff686",
+      "glb_size_bytes": 134804
     },
     {
       "part_id": "llm_gen_dorsal_pack_078_1aec39",
@@ -80529,20 +80553,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.426,
-            -35.844,
-            -12.753
+            -16.447,
+            -35.06,
+            -15.488
           ],
           "max": [
             -1.7,
-            17.602,
-            14.687
+            17.522,
+            16.642
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_079_7b8ba8.glb",
-          "sha256_hash": "4afe9bdb64ed583d58bbc9833deba9c7210278f607543d67d79b058a9543f0af",
-          "file_size_bytes": 187700,
+          "sha256_hash": "06f3e45cf0eb41da36ad66896c8d12c72763f65ff78d721d04eaa609cd50156f",
+          "file_size_bytes": 207168,
           "compression": "meshopt"
         }
       },
@@ -80605,7 +80629,9 @@
         ],
         "topology_hash": "0ea030862290cb88",
         "composition_key": "twin_pincer_claw_shield+side_missile_microbay+top_ram_spikes+wing_zero_pearl+g_6e9939"
-      }
+      },
+      "glb_sha256": "06f3e45cf0eb41da36ad66896c8d12c72763f65ff78d721d04eaa609cd50156f",
+      "glb_size_bytes": 207168
     },
     {
       "part_id": "llm_gen_dorsal_pack_079_d6fc83",
@@ -81534,20 +81560,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.162,
-            -24.317,
-            -17.585
+            -17.24,
+            -25.287,
+            -18.178
           ],
           "max": [
             -1.7,
-            20.317,
-            17.641
+            21.287,
+            18.233
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_080_f41381.glb",
-          "sha256_hash": "970860759faea7705aa23eb06bf215f4f700cb8cae2b143dd625f1eb78102c06",
-          "file_size_bytes": 177368,
+          "sha256_hash": "4a0b92b9f3a6c499b41a2ee0a7f21265402a0cb9d9b352d26bb72630a6c961f1",
+          "file_size_bytes": 165072,
           "compression": "meshopt"
         }
       },
@@ -81600,7 +81626,9 @@
         ],
         "topology_hash": "e059109d8cc2a26c",
         "composition_key": "ifield_hex_plasma_shield+side_missile_microbay+top_ram_spikes+gouf_cobalt+g_d735ba"
-      }
+      },
+      "glb_sha256": "4a0b92b9f3a6c499b41a2ee0a7f21265402a0cb9d9b352d26bb72630a6c961f1",
+      "glb_size_bytes": 165072
     },
     {
       "part_id": "llm_gen_dorsal_pack_080_bb8b6c",
@@ -82532,19 +82560,19 @@
         "bounding_box_aabb_mm": {
           "min": [
             -16.367,
-            -33.986,
-            -15.681
+            -33.728,
+            -19.126
           ],
           "max": [
             -1.7,
-            22.111,
-            17.965
+            21.908,
+            23.497
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_081_4d6682.glb",
-          "sha256_hash": "e7e4bfbc12b1965d9ec6c0d72396a6d115adca4fda3df2ef5fd93bee9684f93c",
-          "file_size_bytes": 141732,
+          "sha256_hash": "6d466da12f4039551ae326798df24979336756f242ebd5a851f3cc9cd535b474",
+          "file_size_bytes": 163404,
           "compression": "meshopt"
         }
       },
@@ -82596,7 +82624,9 @@
         ],
         "topology_hash": "1ee9dc5d6ee4c168",
         "composition_key": "booster_wing_aero_shield+side_missile_microbay+top_ram_spikes+barbatos_iron+g_b54f34"
-      }
+      },
+      "glb_sha256": "6d466da12f4039551ae326798df24979336756f242ebd5a851f3cc9cd535b474",
+      "glb_size_bytes": 163404
     },
     {
       "part_id": "llm_gen_dorsal_pack_081_c9b094",
@@ -83522,20 +83552,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.894,
-            -25.384,
-            -15.845
+            -17.091,
+            -29.141,
+            -17.562
           ],
           "max": [
             -1.7,
-            19.413,
-            16.991
+            20.222,
+            20.399
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_082_a33a7e.glb",
-          "sha256_hash": "6546e06d9ec2d092202e091d3f1989a3c1b5197f5aa56fd1cd46857c48371887",
-          "file_size_bytes": 189648,
+          "sha256_hash": "be2f032f1ded0df6be2a30f155fa0d012586dbfd1eb7d2743bbb797b3c9020ac",
+          "file_size_bytes": 189032,
           "compression": "meshopt"
         }
       },
@@ -83589,7 +83619,9 @@
         ],
         "topology_hash": "80eb21da0251446a",
         "composition_key": "heavy_tower_bunker_shield+side_missile_microbay+top_ram_spikes+sazabi_verka+g_5b4b16"
-      }
+      },
+      "glb_sha256": "be2f032f1ded0df6be2a30f155fa0d012586dbfd1eb7d2743bbb797b3c9020ac",
+      "glb_size_bytes": 189032
     },
     {
       "part_id": "llm_gen_dorsal_pack_082_9cca04",
@@ -84521,20 +84553,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.778,
+            -16.723,
             -39.638,
-            -13.454
+            -17.229
           ],
           "max": [
             -1.7,
-            11.846,
-            14.068
+            18.517,
+            17.564
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_083_dbc20f.glb",
-          "sha256_hash": "a0ccc31c27fc2f58fa1f34c7d53de8c4a58c49996d4ebb26469da713cff089a5",
-          "file_size_bytes": 122896,
+          "sha256_hash": "2b0e1bc87d430b557f70840b1379d9058a79b80a9d21cb555d782ea13c36aaba",
+          "file_size_bytes": 106024,
           "compression": "meshopt"
         }
       },
@@ -84587,7 +84619,9 @@
         ],
         "topology_hash": "e419b935f090e244",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+side_missile_microbay+exia_gn_cyan+g_5cd555"
-      }
+      },
+      "glb_sha256": "2b0e1bc87d430b557f70840b1379d9058a79b80a9d21cb555d782ea13c36aaba",
+      "glb_size_bytes": 106024
     },
     {
       "part_id": "llm_gen_dorsal_pack_083_61a75b",
@@ -85524,20 +85558,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.321,
-            -24.842,
-            -14.38
+            -18.322,
+            -27.328,
+            -18.7
           ],
           "max": [
             -1.7,
-            18.134,
-            16.397
+            18.565,
+            22.116
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_084_61465a.glb",
-          "sha256_hash": "9a12e5d2f6cdd54bdaea7b8854ebcec8f2d73652f06de56d94a2720c152c91e4",
-          "file_size_bytes": 165380,
+          "sha256_hash": "83557f3c401b26d5ec9c5cf11bc9b562100a6abafc7d58281976ecb7c6069bbf",
+          "file_size_bytes": 203144,
           "compression": "meshopt"
         }
       },
@@ -85590,7 +85624,9 @@
         ],
         "topology_hash": "784b40a186e338b4",
         "composition_key": "spiked_knuckle_breacher_buckler+top_ram_spikes+underslung_vernier_pair+unicorn_awakened_gn+g_f56b69"
-      }
+      },
+      "glb_sha256": "83557f3c401b26d5ec9c5cf11bc9b562100a6abafc7d58281976ecb7c6069bbf",
+      "glb_size_bytes": 203144
     },
     {
       "part_id": "llm_gen_dorsal_pack_084_cec9a3",
@@ -86535,20 +86571,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.446,
-            -25.209,
-            -18.316
+            -17.523,
+            -26.219,
+            -18.931
           ],
           "max": [
             -1.7,
-            21.209,
-            18.321
+            22.219,
+            18.936
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_085_fa3183.glb",
-          "sha256_hash": "b610e6bdc2f06a8db375ffb92bcb5210a943a90ad8a0fe5a830cba3e4751c4e5",
-          "file_size_bytes": 176184,
+          "sha256_hash": "b8521301eb1976545dbf674e2e741f9ff53801c87ace2476228055911ea9514e",
+          "file_size_bytes": 136420,
           "compression": "meshopt"
         }
       },
@@ -86603,7 +86639,9 @@
         ],
         "topology_hash": "100aa99fb975dfa8",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+side_missile_microbay+underslung_vernier_pair+strike_freedom_royal+g_626171@s1.0400"
-      }
+      },
+      "glb_sha256": "b8521301eb1976545dbf674e2e741f9ff53801c87ace2476228055911ea9514e",
+      "glb_size_bytes": 136420
     },
     {
       "part_id": "llm_gen_dorsal_pack_085_3c67ce",
@@ -87534,20 +87572,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.788,
-            -37.998,
-            -13.609
+            -16.8,
+            -37.17,
+            -16.522
           ],
           "max": [
             -1.7,
-            18.853,
-            15.586
+            18.764,
+            17.666
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_086_383622.glb",
-          "sha256_hash": "ac7c5017b4a552ccf74d94bcb7782d2b1879387116272abba0f32b9e26259c59",
-          "file_size_bytes": 153336,
+          "sha256_hash": "7b808c7d25250489be98872a90b8d84bf9b8370da3158c52cbb42be2e94d6e3e",
+          "file_size_bytes": 177588,
           "compression": "meshopt"
         }
       },
@@ -87602,7 +87640,9 @@
         ],
         "topology_hash": "4615f6e6b32e0aac",
         "composition_key": "twin_pincer_claw_shield+center_ifield_emitter+underslung_vernier_pair+sinanju_gloss_red+g_baaa40"
-      }
+      },
+      "glb_sha256": "7b808c7d25250489be98872a90b8d84bf9b8370da3158c52cbb42be2e94d6e3e",
+      "glb_size_bytes": 177588
     },
     {
       "part_id": "llm_gen_dorsal_pack_086_413e18",
@@ -88547,19 +88587,19 @@
         "bounding_box_aabb_mm": {
           "min": [
             -16.721,
-            -34.891,
-            -15.995
+            -34.626,
+            -19.688
           ],
           "max": [
             -1.7,
-            22.189,
-            18.306
+            21.979,
+            24.145
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_087_0f96b9.glb",
-          "sha256_hash": "ace41fb67165c7fc55b05b1c75e1231531982adba7cc103124ae7099df2d0074",
-          "file_size_bytes": 146480,
+          "sha256_hash": "5231da257b1522b7a1d75d816e02612a17025bf17fbe45e8dcb23687ca063cf5",
+          "file_size_bytes": 135576,
           "compression": "meshopt"
         }
       },
@@ -88620,7 +88660,9 @@
         ],
         "topology_hash": "50b75d7f9dbb2065",
         "composition_key": "booster_wing_aero_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+destiny_phantom+g_492422"
-      }
+      },
+      "glb_sha256": "5231da257b1522b7a1d75d816e02612a17025bf17fbe45e8dcb23687ca063cf5",
+      "glb_size_bytes": 135576
     },
     {
       "part_id": "llm_gen_dorsal_pack_087_358feb",
@@ -89547,20 +89589,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.5,
-            -27.496,
-            -17.329
+            -17.713,
+            -31.583,
+            -19.206
           ],
           "max": [
             -1.7,
-            21.34,
-            18.461
+            22.226,
+            22.181
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_088_fc602c.glb",
-          "sha256_hash": "b253dd6c3fb7a1b86845b647c1e05f01deb7d4c6d3b233e67bc7c2214217bb18",
-          "file_size_bytes": 155264,
+          "sha256_hash": "c27ffbbd02493c022210139af4fa455cfb8c5a3008c66d1681eabf10445468b9",
+          "file_size_bytes": 159316,
           "compression": "meshopt"
         }
       },
@@ -89613,7 +89655,9 @@
         ],
         "topology_hash": "ec32eec0021c4ccf",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+underslung_vernier_pair+tallgeese_imperial+g_8fe339"
-      }
+      },
+      "glb_sha256": "c27ffbbd02493c022210139af4fa455cfb8c5a3008c66d1681eabf10445468b9",
+      "glb_size_bytes": 159316
     },
     {
       "part_id": "llm_gen_dorsal_pack_088_ba2d29",
@@ -90547,20 +90591,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.716,
+            -16.661,
             -39.283,
-            -13.321
+            -17.06
           ],
           "max": [
             -1.7,
-            11.846,
-            14.07
+            18.324,
+            17.404
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_089_cab124.glb",
-          "sha256_hash": "4a358426a6ccefba8a0177059cfaf52ef889448643629bd5235b65c6897357b5",
-          "file_size_bytes": 137884,
+          "sha256_hash": "3fe19c607a7397813fc528cc8c0730a400760c3c3a4fac73a80ec82bff503aff",
+          "file_size_bytes": 106036,
           "compression": "meshopt"
         }
       },
@@ -90610,7 +90654,9 @@
         ],
         "topology_hash": "8ecbd9e22aecfe20",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+side_missile_microbay+underslung_vernier_pair+tallgeese_imperial+acc_gold+g_a0824c@s1.0500"
-      }
+      },
+      "glb_sha256": "3fe19c607a7397813fc528cc8c0730a400760c3c3a4fac73a80ec82bff503aff",
+      "glb_size_bytes": 106036
     },
     {
       "part_id": "llm_gen_dorsal_pack_089_992402",
@@ -91547,20 +91593,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.336,
-            -21.699,
-            -12.311
+            -17.199,
+            -23.842,
+            -16.03
           ],
           "max": [
             -1.7,
-            15.364,
-            14.231
+            15.743,
+            19.155
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_090_07e92f.glb",
-          "sha256_hash": "0c078eb55057ed092e9a88457d2e3b0e2b0c4a230433296889a2ae717ad5bbd0",
-          "file_size_bytes": 155444,
+          "sha256_hash": "4bbf5cdbda5684b670b96f1012ebee9c5e891513d2b09c7f7d241cebc613c663",
+          "file_size_bytes": 188660,
           "compression": "meshopt"
         }
       },
@@ -91614,7 +91660,9 @@
         ],
         "topology_hash": "bd51e33b5fd2fcd8",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+top_ram_spikes+kampfer_midnight+g_6b0ea8"
-      }
+      },
+      "glb_sha256": "4bbf5cdbda5684b670b96f1012ebee9c5e891513d2b09c7f7d241cebc613c663",
+      "glb_size_bytes": 188660
     },
     {
       "part_id": "llm_gen_dorsal_pack_090_c1ee41",
@@ -92549,20 +92597,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.426,
-            -35.844,
-            -12.753
+            -16.447,
+            -35.06,
+            -15.488
           ],
           "max": [
             -1.7,
-            17.602,
-            14.687
+            17.522,
+            16.642
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_091_e8684f.glb",
-          "sha256_hash": "1e7665d9e43c091a37cd6bdc5d9b020b289a0d087ae96749feb66573719020fe",
-          "file_size_bytes": 182404,
+          "sha256_hash": "5fbf3b663fef865276f14597afd2fbc59303c80c9e51fd057204133fbf667ac0",
+          "file_size_bytes": 206576,
           "compression": "meshopt"
         }
       },
@@ -92619,7 +92667,9 @@
         ],
         "topology_hash": "fd0adc750a14cf9e",
         "composition_key": "twin_pincer_claw_shield+side_missile_microbay+underslung_vernier_pair+zeon_olive_ace+g_34bf44"
-      }
+      },
+      "glb_sha256": "5fbf3b663fef865276f14597afd2fbc59303c80c9e51fd057204133fbf667ac0",
+      "glb_size_bytes": 206576
     },
     {
       "part_id": "llm_gen_dorsal_pack_091_79913c",
@@ -93553,20 +93603,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.81,
-            -26.325,
-            -19.23
+            -17.876,
+            -27.383,
+            -19.872
           ],
           "max": [
             -1.7,
-            22.325,
-            19.173
+            23.383,
+            19.815
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_092_4aea88.glb",
-          "sha256_hash": "fe881fde448d67018cdf42ca75993cbeaabab5c63353dd0c65fd25728e7b6a82",
-          "file_size_bytes": 143436,
+          "sha256_hash": "08726c5d42e98f4d28f43dea304afcf5e22759dba3f366feb8bf3e3c224d80de",
+          "file_size_bytes": 135292,
           "compression": "meshopt"
         }
       },
@@ -93619,7 +93669,9 @@
         ],
         "topology_hash": "2e752cc66813c279",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+underslung_vernier_pair+wing_zero_pearl+g_d0d098"
-      }
+      },
+      "glb_sha256": "08726c5d42e98f4d28f43dea304afcf5e22759dba3f366feb8bf3e3c224d80de",
+      "glb_size_bytes": 135292
     },
     {
       "part_id": "llm_gen_dorsal_pack_092_0c4cbd",
@@ -94560,20 +94612,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.894,
-            -25.384,
-            -15.845
+            -17.091,
+            -29.141,
+            -17.562
           ],
           "max": [
             -1.7,
-            19.413,
-            16.991
+            20.222,
+            20.399
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_093_b1a70d.glb",
-          "sha256_hash": "98143ef4b3e68ef789c09e8f918d0dc949e82aec1db2cbcddecdd5fd18256414",
-          "file_size_bytes": 184100,
+          "sha256_hash": "71c330ac8c81f42ba0bdffecc0b4dc8866e27bb8f6bca79f907c3f0cb382ef9c",
+          "file_size_bytes": 188496,
           "compression": "meshopt"
         }
       },
@@ -94626,7 +94678,9 @@
         ],
         "topology_hash": "cd1aec4f4cf90853",
         "composition_key": "heavy_tower_bunker_shield+side_missile_microbay+underslung_vernier_pair+char_crimson+g_0fc3ad"
-      }
+      },
+      "glb_sha256": "71c330ac8c81f42ba0bdffecc0b4dc8866e27bb8f6bca79f907c3f0cb382ef9c",
+      "glb_size_bytes": 188496
     },
     {
       "part_id": "llm_gen_dorsal_pack_093_a1471a",
@@ -95560,18 +95614,18 @@
           "min": [
             -16.075,
             -35.388,
-            -12.178
+            -15.199
           ],
           "max": [
             -1.7,
-            10.83,
-            13.091
+            16.195,
+            15.644
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_094_c34792.glb",
-          "sha256_hash": "af4b83c7022c60dee5f5dd2c3e2b1078072b74b6c2fb0a6ba277e49c8a327741",
-          "file_size_bytes": 125860,
+          "sha256_hash": "7b435dfe4630d12c73923d19cc5035161a6333ac018762d60d412efd8ddef621",
+          "file_size_bytes": 106172,
           "compression": "meshopt"
         }
       },
@@ -95623,7 +95677,9 @@
         ],
         "topology_hash": "26ff054c22fe4885",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+unicorn_destroy+g_418499"
-      }
+      },
+      "glb_sha256": "7b435dfe4630d12c73923d19cc5035161a6333ac018762d60d412efd8ddef621",
+      "glb_size_bytes": 106172
     },
     {
       "part_id": "llm_gen_dorsal_pack_094_b2818b",
@@ -96558,20 +96614,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.124,
-            -24.213,
-            -13.966
+            -18.097,
+            -26.631,
+            -18.166
           ],
           "max": [
             -1.7,
-            17.58,
-            15.964
+            18.0,
+            21.524
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_095_9f8fdf.glb",
-          "sha256_hash": "5fabf9e04d8924f6afcce2622847cb9f10abf7c4545d76fad78692842f07fc50",
-          "file_size_bytes": 183228,
+          "sha256_hash": "fa8a8b0c4552ad63511ca812ed3b9e917d3beb221b3e5675524e39ca7d1b5d4f",
+          "file_size_bytes": 215672,
           "compression": "meshopt"
         }
       },
@@ -96627,7 +96683,9 @@
         ],
         "topology_hash": "58a24a8395ea9fd0",
         "composition_key": "spiked_knuckle_breacher_buckler+side_missile_microbay+top_ram_spikes+hyaku_shiki_gold+g_192509"
-      }
+      },
+      "glb_sha256": "fa8a8b0c4552ad63511ca812ed3b9e917d3beb221b3e5675524e39ca7d1b5d4f",
+      "glb_size_bytes": 215672
     },
     {
       "part_id": "llm_gen_dorsal_pack_095_87deda",
@@ -97565,20 +97623,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.185,
-            -40.152,
-            -14.464
+            -17.153,
+            -39.28,
+            -17.556
           ],
           "max": [
             -1.7,
-            20.104,
-            16.485
+            20.007,
+            18.69
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_096_214d64.glb",
-          "sha256_hash": "bc3d3d7870c151a3e0a9aa3ea7837850b747ea3dff2f18b4046b0ea507b8a204",
-          "file_size_bytes": 171044,
+          "sha256_hash": "292b6e8d25ca9445348c674192b5e7214ec0f26e415661a311513938ca45a075",
+          "file_size_bytes": 177692,
           "compression": "meshopt"
         }
       },
@@ -97633,7 +97691,9 @@
         ],
         "topology_hash": "1e50a4ade44dea5f",
         "composition_key": "twin_pincer_claw_shield+center_ifield_emitter+side_missile_microbay+sazabi_verka+g_c66dea"
-      }
+      },
+      "glb_sha256": "292b6e8d25ca9445348c674192b5e7214ec0f26e415661a311513938ca45a075",
+      "glb_size_bytes": 177692
     },
     {
       "part_id": "llm_gen_dorsal_pack_096_edb92a",
@@ -98573,20 +98633,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.162,
-            -24.317,
-            -17.585
+            -17.24,
+            -25.287,
+            -18.178
           ],
           "max": [
             -1.7,
-            20.317,
-            17.641
+            21.287,
+            18.233
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_097_917f73.glb",
-          "sha256_hash": "1fedb4bb60bba75d667af859906e4facadef2b72c850a677d9ddaa058dac7ef4",
-          "file_size_bytes": 171776,
+          "sha256_hash": "b6c280835398b604173104aa4729cdcd211e6db2f1c3793cdca774e0feea22ac",
+          "file_size_bytes": 164492,
           "compression": "meshopt"
         }
       },
@@ -98642,7 +98702,9 @@
         ],
         "topology_hash": "ae3c373dbbb4cc45",
         "composition_key": "ifield_hex_plasma_shield+side_missile_microbay+underslung_vernier_pair+barbatos_iron+g_146007"
-      }
+      },
+      "glb_sha256": "b6c280835398b604173104aa4729cdcd211e6db2f1c3793cdca774e0feea22ac",
+      "glb_size_bytes": 164492
     },
     {
       "part_id": "llm_gen_dorsal_pack_097_0c1b71",
@@ -99575,20 +99637,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.894,
-            -25.384,
-            -15.845
+            -17.091,
+            -29.141,
+            -17.562
           ],
           "max": [
             -1.7,
-            19.413,
-            16.991
+            20.222,
+            20.399
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_098_6bf4da.glb",
-          "sha256_hash": "8ba8d4c5d1c18a78e9fca64ed429715935d92ebd2241e8a8d0c07b3b513eca38",
-          "file_size_bytes": 176652,
+          "sha256_hash": "5e1596f693e22694008ce89d9d950916d5771e5ef0241250cfdf4cda2e10b732",
+          "file_size_bytes": 161000,
           "compression": "meshopt"
         }
       },
@@ -99647,7 +99709,9 @@
         ],
         "topology_hash": "4fe068fb9054b2ee",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+banshee_obsidian+g_ca5c51"
-      }
+      },
+      "glb_sha256": "5e1596f693e22694008ce89d9d950916d5771e5ef0241250cfdf4cda2e10b732",
+      "glb_size_bytes": 161000
     },
     {
       "part_id": "llm_gen_dorsal_pack_098_d26265",
@@ -100584,20 +100648,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.778,
+            -16.775,
             -39.638,
-            -13.454
+            -17.229
           ],
           "max": [
             -1.7,
-            11.846,
-            14.068
+            18.517,
+            17.564
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_099_ee1fa1.glb",
-          "sha256_hash": "8f086aa0e7ba83cb46b246505847f9df5e8152cd6f95696c18ff227688575271",
-          "file_size_bytes": 154064,
+          "sha256_hash": "2a0b81ecea4c4106061c1845274517cc8b3f34ba4607a7c182ab8bb7314adcfb",
+          "file_size_bytes": 134652,
           "compression": "meshopt"
         }
       },
@@ -100655,7 +100719,9 @@
         ],
         "topology_hash": "4a4ae0085bfba3cf",
         "composition_key": "rotary_beam_disc_buckler+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+gouf_cobalt+g_706207"
-      }
+      },
+      "glb_sha256": "2a0b81ecea4c4106061c1845274517cc8b3f34ba4607a7c182ab8bb7314adcfb",
+      "glb_size_bytes": 134652
     },
     {
       "part_id": "llm_gen_dorsal_pack_099_f99c32",
@@ -101593,20 +101659,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.73,
-            -22.956,
-            -13.139
+            -17.648,
+            -25.237,
+            -17.098
           ],
           "max": [
             -1.7,
-            16.472,
-            15.097
+            16.872,
+            20.339
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_100_41875e.glb",
-          "sha256_hash": "c3ee89d5b3b47d4c9be161cfb84eac327c8e00d650f10ca85507f2184deb550d",
-          "file_size_bytes": 150152,
+          "sha256_hash": "2d30e9bc539640468be4364d04429d3534c2f08d2c07e1841fc68a23f3d98074",
+          "file_size_bytes": 188280,
           "compression": "meshopt"
         }
       },
@@ -101659,7 +101725,9 @@
         ],
         "topology_hash": "1181dd4999e45e8f",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+underslung_vernier_pair+destiny_phantom+g_ce40bd"
-      }
+      },
+      "glb_sha256": "2d30e9bc539640468be4364d04429d3534c2f08d2c07e1841fc68a23f3d98074",
+      "glb_size_bytes": 188280
     },
     {
       "part_id": "llm_gen_dorsal_pack_100_387b44",
@@ -102584,20 +102652,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.788,
-            -37.998,
-            -13.609
+            -16.8,
+            -37.17,
+            -16.522
           ],
           "max": [
             -1.7,
-            18.853,
-            15.586
+            18.764,
+            17.666
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_101_e56631.glb",
-          "sha256_hash": "4d37c5c64298af9b5a673e1dd4f0f9f16dc15d18733dbf76c91bcbd25f212645",
-          "file_size_bytes": 174296,
+          "sha256_hash": "726eb3c059cddf59aca9e2d0cae5c29b88217f965cf6b6e798803dca0a43ce4e",
+          "file_size_bytes": 178512,
           "compression": "meshopt"
         }
       },
@@ -102653,7 +102721,9 @@
         ],
         "topology_hash": "f41e976f3e867e4a",
         "composition_key": "twin_pincer_claw_shield+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+unicorn_awakened_gn+g_a73148"
-      }
+      },
+      "glb_sha256": "726eb3c059cddf59aca9e2d0cae5c29b88217f965cf6b6e798803dca0a43ce4e",
+      "glb_size_bytes": 178512
     },
     {
       "part_id": "llm_gen_dorsal_pack_101_ff2281",
@@ -103600,20 +103670,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.591,
-            -25.656,
-            -18.681
+            -17.664,
+            -26.684,
+            -19.307
           ],
           "max": [
             -1.7,
-            21.656,
-            18.662
+            22.684,
+            19.288
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_102_522581.glb",
-          "sha256_hash": "fd5af3190946db6135454850e0e4e0070cb4b8bcf8fec4d00da7b10e2a2487da",
-          "file_size_bytes": 160600,
+          "sha256_hash": "3cc3a91198620096201c0f6a9b5851774826ffa7c159c72be823cd25992d504b",
+          "file_size_bytes": 135840,
           "compression": "meshopt"
         }
       },
@@ -103668,7 +103738,9 @@
         ],
         "topology_hash": "6d5d5bdad9a3b503",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+side_missile_microbay+sinanju_gloss_red+g_ebfeaf"
-      }
+      },
+      "glb_sha256": "3cc3a91198620096201c0f6a9b5851774826ffa7c159c72be823cd25992d504b",
+      "glb_size_bytes": 135840
     },
     {
       "part_id": "llm_gen_dorsal_pack_102_10c81e",
@@ -104611,20 +104683,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.5,
-            -27.496,
-            -17.329
+            -17.713,
+            -31.583,
+            -19.206
           ],
           "max": [
             -1.7,
-            21.34,
-            18.461
+            22.226,
+            22.181
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_103_42d95d.glb",
-          "sha256_hash": "db4097ed97f1971f58aab1950bdf72d661f7942a89924fc9600aef117638cdc3",
-          "file_size_bytes": 203952,
+          "sha256_hash": "ea7343e0e30fbf76602cefbfa4f5cc025405b948b6da9f96f7d47bc107a912be",
+          "file_size_bytes": 187972,
           "compression": "meshopt"
         }
       },
@@ -104676,7 +104748,9 @@
         ],
         "topology_hash": "a8e27e68b7ae81fe",
         "composition_key": "heavy_tower_bunker_shield+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+exia_gn_cyan+g_3212a4"
-      }
+      },
+      "glb_sha256": "ea7343e0e30fbf76602cefbfa4f5cc025405b948b6da9f96f7d47bc107a912be",
+      "glb_size_bytes": 187972
     },
     {
       "part_id": "llm_gen_dorsal_pack_103_0392d3",
@@ -105620,20 +105694,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.965,
+            -16.963,
             -40.7,
-            -13.475
+            -17.737
           ],
           "max": [
             -1.7,
-            11.846,
-            14.061
+            19.098,
+            18.045
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_104_d3acf5.glb",
-          "sha256_hash": "359375fcd8547f9703c0c760e48163036c858f7e3423db566a89c8b21ee83e37",
-          "file_size_bytes": 142896,
+          "sha256_hash": "47d024336a6516662fbd9ee85c451099d493dbec50bb0d32b600f30bac3c3f48",
+          "file_size_bytes": 106052,
           "compression": "meshopt"
         }
       },
@@ -105686,7 +105760,9 @@
         ],
         "topology_hash": "32e9871df951dc58",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+side_missile_microbay+top_ram_spikes+titans_mk2+g_4134db"
-      }
+      },
+      "glb_sha256": "47d024336a6516662fbd9ee85c451099d493dbec50bb0d32b600f30bac3c3f48",
+      "glb_size_bytes": 106052
     },
     {
       "part_id": "llm_gen_dorsal_pack_104_4b65d7",
@@ -106628,20 +106704,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.124,
-            -24.213,
-            -13.966
+            -18.097,
+            -26.631,
+            -18.166
           ],
           "max": [
             -1.7,
-            17.58,
-            15.964
+            18.0,
+            21.524
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_105_a723da.glb",
-          "sha256_hash": "87b5bc51010e9b4db3d8535b86894566957341176b92e82bc6c524d5fad0015a",
-          "file_size_bytes": 167048,
+          "sha256_hash": "61da8cc0e5fd5326d0dc6cf44b315ebe7717d41a35bbf30d5b2d4cb889c6a432",
+          "file_size_bytes": 187072,
           "compression": "meshopt"
         }
       },
@@ -106695,7 +106771,9 @@
         ],
         "topology_hash": "d46f4fa54a337198",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+side_missile_microbay+wing_zero_pearl+g_628a12"
-      }
+      },
+      "glb_sha256": "61da8cc0e5fd5326d0dc6cf44b315ebe7717d41a35bbf30d5b2d4cb889c6a432",
+      "glb_size_bytes": 187072
     },
     {
       "part_id": "llm_gen_dorsal_pack_105_df27e9",
@@ -107633,20 +107711,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.426,
-            -35.844,
-            -12.753
+            -16.447,
+            -35.06,
+            -15.488
           ],
           "max": [
             -1.7,
-            17.602,
-            14.687
+            17.522,
+            16.642
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_106_8958e1.glb",
-          "sha256_hash": "8bc098c2b0f6e581e899f13cc35915cd4efac22f177495ffee09eaaa97df1f65",
-          "file_size_bytes": 203312,
+          "sha256_hash": "e24756b2c88b4406cba733ed37504e65571ed3c67272433369d9f20e7332e541",
+          "file_size_bytes": 207448,
           "compression": "meshopt"
         }
       },
@@ -107703,7 +107781,9 @@
         ],
         "topology_hash": "2ad4d553add7b2ad",
         "composition_key": "twin_pincer_claw_shield+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+kampfer_midnight+g_f6c2b5"
-      }
+      },
+      "glb_sha256": "e24756b2c88b4406cba733ed37504e65571ed3c67272433369d9f20e7332e541",
+      "glb_size_bytes": 207448
     },
     {
       "part_id": "llm_gen_dorsal_pack_106_d77965",
@@ -108640,20 +108720,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.742,
-            -22.978,
-            -16.491
+            -16.816,
+            -23.89,
+            -17.048
           ],
           "max": [
             -1.7,
-            18.978,
-            16.621
+            19.89,
+            17.178
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_107_9835ae.glb",
-          "sha256_hash": "60fd6015ed86117f855848342e0465f141442821a1734b8a4a515d9dc3bfb849",
-          "file_size_bytes": 163448,
+          "sha256_hash": "91023f0b63a500e9295ab3e0771e46364221e6d870bccc537ff256b62a8337c9",
+          "file_size_bytes": 135988,
           "compression": "meshopt"
         }
       },
@@ -108712,7 +108792,9 @@
         ],
         "topology_hash": "270ddbfb976611db",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+zeon_olive_ace+g_6b943b"
-      }
+      },
+      "glb_sha256": "91023f0b63a500e9295ab3e0771e46364221e6d870bccc537ff256b62a8337c9",
+      "glb_size_bytes": 135988
     },
     {
       "part_id": "llm_gen_dorsal_pack_107_a8a2ff",
@@ -109652,20 +109734,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.298,
-            -26.792,
-            -16.834
+            -17.506,
+            -30.769,
+            -18.658
           ],
           "max": [
             -1.7,
-            20.698,
-            17.971
+            21.558,
+            21.587
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_108_35a4f9.glb",
-          "sha256_hash": "92353ad04e39bfeb27bb3718426dac74a068d5b5ffaa5b3afc58b235079b4d2a",
-          "file_size_bytes": 193436,
+          "sha256_hash": "aef179fbe1b66f4952b09ba8693f802560400fd4ae987cde1909e3c4665d0baa",
+          "file_size_bytes": 159952,
           "compression": "meshopt"
         }
       },
@@ -109720,7 +109802,9 @@
         ],
         "topology_hash": "9c17a23a4bfe22bd",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+unicorn_destroy+g_c07cf3"
-      }
+      },
+      "glb_sha256": "aef179fbe1b66f4952b09ba8693f802560400fd4ae987cde1909e3c4665d0baa",
+      "glb_size_bytes": 159952
     },
     {
       "part_id": "llm_gen_dorsal_pack_108_4d66ed",
@@ -110648,20 +110732,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.404,
+            -16.352,
             -37.513,
-            -12.997
+            -16.214
           ],
           "max": [
             -1.7,
-            11.648,
-            13.885
+            17.356,
+            16.604
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_109_e79e89.glb",
-          "sha256_hash": "2d9f6e60712b41efce46317b73e070b18d4f229c7c1227c06d8bbf32be876311",
-          "file_size_bytes": 158556,
+          "sha256_hash": "1e2438f0f5d8832058fd8216ac8264a710530aeba81aa957ed3e980cd832267c",
+          "file_size_bytes": 106636,
           "compression": "meshopt"
         }
       },
@@ -110722,7 +110806,9 @@
         ],
         "topology_hash": "1f03edb374cd956c",
         "composition_key": "rotary_beam_disc_buckler+center_ifield_emitter+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+char_crimson+g_33ae55"
-      }
+      },
+      "glb_sha256": "1e2438f0f5d8832058fd8216ac8264a710530aeba81aa957ed3e980cd832267c",
+      "glb_size_bytes": 106636
     },
     {
       "part_id": "llm_gen_dorsal_pack_109_6fed82",
@@ -111661,20 +111747,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.124,
-            -24.213,
-            -13.966
+            -18.097,
+            -26.631,
+            -18.166
           ],
           "max": [
             -1.7,
-            17.58,
-            15.964
+            18.0,
+            21.524
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_110_b998b1.glb",
-          "sha256_hash": "634743824f471e18c8aef2113e9507ca7b5633662bf34eca7914d99dfe530b24",
-          "file_size_bytes": 169608,
+          "sha256_hash": "5ddfc11fc576ad39f3aa79067ab8d4267edc644e009a3e4f649f14d576035c9d",
+          "file_size_bytes": 187064,
           "compression": "meshopt"
         }
       },
@@ -111728,7 +111814,9 @@
         ],
         "topology_hash": "a77d9ae85d6259c1",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+top_ram_spikes+underslung_vernier_pair+barbatos_iron+g_de5c02"
-      }
+      },
+      "glb_sha256": "5ddfc11fc576ad39f3aa79067ab8d4267edc644e009a3e4f649f14d576035c9d",
+      "glb_size_bytes": 187064
     },
     {
       "part_id": "llm_gen_dorsal_pack_110_c0b0e7",
@@ -112666,20 +112754,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.383,
-            -41.229,
-            -14.892
+            -17.329,
+            -40.335,
+            -18.073
           ],
           "max": [
             -1.7,
-            20.73,
-            16.935
+            20.629,
+            19.202
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_111_22095c.glb",
-          "sha256_hash": "9d75e64012f838bd45f31da51f475cccf7415e93a9ba0e3599a3f6cef8a9c8c4",
-          "file_size_bytes": 191608,
+          "sha256_hash": "9ad9723b3dd3ff23e10cb2cf87a6b1163c9b8a5bff4a3f3b88d6366ad352e0c8",
+          "file_size_bytes": 177984,
           "compression": "meshopt"
         }
       },
@@ -112732,7 +112820,9 @@
         ],
         "topology_hash": "b1a9098497062a29",
         "composition_key": "twin_pincer_claw_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+strike_freedom_royal+g_adf4b7"
-      }
+      },
+      "glb_sha256": "9ad9723b3dd3ff23e10cb2cf87a6b1163c9b8a5bff4a3f3b88d6366ad352e0c8",
+      "glb_size_bytes": 177984
     },
     {
       "part_id": "llm_gen_dorsal_pack_111_c2eb19",
@@ -113677,20 +113767,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.162,
-            -24.317,
-            -17.585
+            -17.24,
+            -25.287,
+            -18.178
           ],
           "max": [
             -1.7,
-            20.317,
-            17.641
+            21.287,
+            18.233
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_112_73f6be.glb",
-          "sha256_hash": "e1d0316c2fdee5e84cde575e6bb82517e4673cc1b4758a3158f35c1fa512d735",
-          "file_size_bytes": 192440,
+          "sha256_hash": "c361bb612cbd1f20c53cbed3a3f2174bf12026b5c10e178f6e0eeb31b6e3f24f",
+          "file_size_bytes": 165128,
           "compression": "meshopt"
         }
       },
@@ -113741,7 +113831,9 @@
         ],
         "topology_hash": "4fdfb4921ef0bb39",
         "composition_key": "ifield_hex_plasma_shield+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+unicorn_awakened_gn+g_cd9a51"
-      }
+      },
+      "glb_sha256": "c361bb612cbd1f20c53cbed3a3f2174bf12026b5c10e178f6e0eeb31b6e3f24f",
+      "glb_size_bytes": 165128
     },
     {
       "part_id": "llm_gen_dorsal_pack_112_b1b805",
@@ -114685,20 +114777,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.5,
-            -27.496,
-            -17.329
+            -17.713,
+            -31.583,
+            -19.206
           ],
           "max": [
             -1.7,
-            21.34,
-            18.461
+            22.226,
+            22.181
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_113_9b3110.glb",
-          "sha256_hash": "c627741218932498a528e609e080eea82d6c91c98dc2a172b60720b51bcaf768",
-          "file_size_bytes": 188328,
+          "sha256_hash": "8fed587675530c4c63e7db9dc73a9b9323d4050084db771e4f5bb923ef9213f9",
+          "file_size_bytes": 159876,
           "compression": "meshopt"
         }
       },
@@ -114751,7 +114843,9 @@
         ],
         "topology_hash": "be54020dbcdbfdf6",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+side_missile_microbay+underslung_vernier_pair+nu_vanguard+g_7c5ea7"
-      }
+      },
+      "glb_sha256": "8fed587675530c4c63e7db9dc73a9b9323d4050084db771e4f5bb923ef9213f9",
+      "glb_size_bytes": 159876
     },
     {
       "part_id": "llm_gen_dorsal_pack_113_72700b",
@@ -115704,20 +115798,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -16.336,
-            -21.699,
-            -12.311
+            -17.199,
+            -23.842,
+            -16.03
           ],
           "max": [
             -1.7,
-            15.364,
-            14.231
+            15.743,
+            19.155
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_114_3b477f.glb",
-          "sha256_hash": "f3a341f767cbdba724c11d01d4f74e96ec06048791ed34bb3395cb41b0f5c9ca",
-          "file_size_bytes": 198880,
+          "sha256_hash": "2021ebf7648e96613c44d5957bcd798543b9cb7e024367899bedf09187969275",
+          "file_size_bytes": 216764,
           "compression": "meshopt"
         }
       },
@@ -115772,7 +115866,9 @@
         ],
         "topology_hash": "f7b39ad99726ec20",
         "composition_key": "spiked_knuckle_breacher_buckler+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+sazabi_verka+g_13c480"
-      }
+      },
+      "glb_sha256": "2021ebf7648e96613c44d5957bcd798543b9cb7e024367899bedf09187969275",
+      "glb_size_bytes": 216764
     },
     {
       "part_id": "llm_gen_dorsal_pack_114_12da09",
@@ -116707,20 +116803,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.383,
-            -41.229,
-            -14.892
+            -17.329,
+            -40.335,
+            -18.073
           ],
           "max": [
             -1.7,
-            20.73,
-            16.935
+            20.629,
+            19.202
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_115_6da4d7.glb",
-          "sha256_hash": "cbf07ee437c09135af860d06c2efdc45b0946daaf9b68538a195e0ba868e0522",
-          "file_size_bytes": 185736,
+          "sha256_hash": "6daa7f56c7c88cba01582ee8dd55a56a007282b34d9a4d1414d00e49222de8e3",
+          "file_size_bytes": 177132,
           "compression": "meshopt"
         }
       },
@@ -116778,7 +116874,9 @@
         ],
         "topology_hash": "605f9a264f6ab144",
         "composition_key": "twin_pincer_claw_shield+center_ifield_emitter+side_missile_microbay+underslung_vernier_pair+destiny_phantom+g_a3dd5a"
-      }
+      },
+      "glb_sha256": "6daa7f56c7c88cba01582ee8dd55a56a007282b34d9a4d1414d00e49222de8e3",
+      "glb_size_bytes": 177132
     },
     {
       "part_id": "llm_gen_dorsal_pack_115_8330ab",
@@ -117710,20 +117808,20 @@
         "units": "millimeters",
         "bounding_box_aabb_mm": {
           "min": [
-            -17.591,
-            -25.656,
-            -18.681
+            -17.664,
+            -26.684,
+            -19.307
           ],
           "max": [
             -1.7,
-            21.656,
-            18.662
+            22.684,
+            19.288
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_116_944a22.glb",
-          "sha256_hash": "12ec446ef5f4946429463e1108eed2596867bb98edb5acf06c0f56d808a116e3",
-          "file_size_bytes": 181568,
+          "sha256_hash": "16847c744c96a9f5de989d8a109f4ba679b4e90b20c2ca4b0d3487ee45ff49dc",
+          "file_size_bytes": 136804,
           "compression": "meshopt"
         }
       },
@@ -117776,7 +117874,9 @@
         ],
         "topology_hash": "a04eeef7724a63a3",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+kampfer_midnight+g_e35221"
-      }
+      },
+      "glb_sha256": "16847c744c96a9f5de989d8a109f4ba679b4e90b20c2ca4b0d3487ee45ff49dc",
+      "glb_size_bytes": 136804
     },
     {
       "part_id": "llm_gen_dorsal_pack_116_7120ae",
@@ -118736,14 +118836,14 @@
           ],
           "max": [
             -1.7,
-            22.269,
+            22.226,
             22.181
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_117_716192.glb",
-          "sha256_hash": "4265c51b670df0fb5f5b6525b3f3b5c2197012a050fd62225c36e2f30c69c7fe",
-          "file_size_bytes": 214720,
+          "sha256_hash": "3e8cfe29aff6dcb72cc45d2a76095a450f052d70365904d187fd75289c1678ea",
+          "file_size_bytes": 159348,
           "compression": "meshopt"
         }
       },
@@ -118804,7 +118904,9 @@
         ],
         "topology_hash": "5150a14e6d9395c1",
         "composition_key": "heavy_tower_bunker_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+hyaku_shiki_gold+g_02bcf9"
-      }
+      },
+      "glb_sha256": "3e8cfe29aff6dcb72cc45d2a76095a450f052d70365904d187fd75289c1678ea",
+      "glb_size_bytes": 159348
     },
     {
       "part_id": "llm_gen_dorsal_pack_117_edd9b9",
@@ -119760,14 +119862,14 @@
           ],
           "max": [
             -1.7,
-            18.034,
+            18.0,
             21.524
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_118_9678b3.glb",
-          "sha256_hash": "86c81e7fbc33316e245b44551b816a1e2e448457dda4a81b9cd1aff3286bb334",
-          "file_size_bytes": 222260,
+          "sha256_hash": "fdf04de35cebe6beb16f6b7c4c3d8e44a868653b977488009813f0f395985a2a",
+          "file_size_bytes": 187044,
           "compression": "meshopt"
         }
       },
@@ -119825,7 +119927,9 @@
         ],
         "topology_hash": "7ffde426bba8da30",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+side_missile_microbay+underslung_vernier_pair+tallgeese_imperial+g_123c4d"
-      }
+      },
+      "glb_sha256": "fdf04de35cebe6beb16f6b7c4c3d8e44a868653b977488009813f0f395985a2a",
+      "glb_size_bytes": 187044
     },
     {
       "part_id": "llm_gen_dorsal_pack_118_5b4f9c",
@@ -120784,14 +120888,14 @@
           ],
           "max": [
             -1.7,
-            20.046,
+            20.007,
             18.69
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_119_47b726.glb",
-          "sha256_hash": "4815dcd762d803822f6ed899b84eeb543a54bc02cd20b93e2ae87d95364b15b2",
-          "file_size_bytes": 232712,
+          "sha256_hash": "c6c3d5db15b6abb16fa16b155903e2e02d3401e98c912876ad2e87bea8ebc97f",
+          "file_size_bytes": 177412,
           "compression": "meshopt"
         }
       },
@@ -120851,7 +120955,9 @@
         ],
         "topology_hash": "355dc0292ff1fdc2",
         "composition_key": "twin_pincer_claw_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+tallgeese_imperial+g_7403e9"
-      }
+      },
+      "glb_sha256": "c6c3d5db15b6abb16fa16b155903e2e02d3401e98c912876ad2e87bea8ebc97f",
+      "glb_size_bytes": 177412
     },
     {
       "part_id": "llm_gen_dorsal_pack_119_d1f99f",
@@ -121809,8 +121915,8 @@
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_120_8374c8.glb",
-          "sha256_hash": "8d023bcd6c3082bf099c0cda9fa8bead6419a5e0e6cda32088a9d9a09ac9a4d7",
-          "file_size_bytes": 203856,
+          "sha256_hash": "9733f8221cfd80c53dcff407622067250c534214bc66bef39f0c772cdd008ea6",
+          "file_size_bytes": 136012,
           "compression": "meshopt"
         }
       },
@@ -121863,7 +121969,9 @@
         ],
         "topology_hash": "4ac31df2cee59a13",
         "composition_key": "ifield_hex_plasma_shield+center_ifield_emitter+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+destiny_phantom+g_b27f6b"
-      }
+      },
+      "glb_sha256": "9733f8221cfd80c53dcff407622067250c534214bc66bef39f0c772cdd008ea6",
+      "glb_size_bytes": 136012
     },
     {
       "part_id": "llm_gen_dorsal_pack_120_5ce119",
@@ -122805,14 +122913,14 @@
           ],
           "max": [
             -1.7,
-            18.034,
+            18.0,
             21.524
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_121_f41fb4.glb",
-          "sha256_hash": "df7e96aec67212cc7b06fad3e66c62d2a530cd4bd55bd5abff6c0972d5a382f7",
-          "file_size_bytes": 243460,
+          "sha256_hash": "42d1ada989c607b84d8dfec5119fb2a52a81239da33f7a9ebdf74fe0cd5295b8",
+          "file_size_bytes": 188196,
           "compression": "meshopt"
         }
       },
@@ -122864,7 +122972,9 @@
         ],
         "topology_hash": "e777180000bca79a",
         "composition_key": "spiked_knuckle_breacher_buckler+center_ifield_emitter+side_missile_microbay+top_ram_spikes+underslung_vernier_pair+sazabi_verka+g_9f08a2"
-      }
+      },
+      "glb_sha256": "42d1ada989c607b84d8dfec5119fb2a52a81239da33f7a9ebdf74fe0cd5295b8",
+      "glb_size_bytes": 188196
     },
     {
       "part_id": "llm_gen_dorsal_pack_121_b3d8b8",
@@ -123819,14 +123929,14 @@
           ],
           "max": [
             -1.7,
-            18.518,
+            18.483,
             16.178
           ]
         },
         "asset_reference": {
           "relative_url": "models/parts/llm_gen_aux_shield_122_ef308a.glb",
-          "sha256_hash": "e8517377fae408e80fececa66547815a53ca76659c3dd9411d7185c159b66bb2",
-          "file_size_bytes": 151976,
+          "sha256_hash": "73c476c486851b975d5716bacf4788df8a31e7f27fe65365f95c253a1b88cf72",
+          "file_size_bytes": 164288,
           "compression": "meshopt"
         }
       },
@@ -123881,7 +123991,9 @@
         ],
         "topology_hash": "8f05a82514ddb1fc",
         "composition_key": "scissor_beam_mantle_shield+top_ram_spikes+gouf_cobalt+g_f22054"
-      }
+      },
+      "glb_sha256": "73c476c486851b975d5716bacf4788df8a31e7f27fe65365f95c253a1b88cf72",
+      "glb_size_bytes": 164288
     },
     {
       "part_id": "llm_gen_dorsal_pack_122_2d4fc1",
