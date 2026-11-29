@@ -90,7 +90,7 @@
       ]
     }
   ],
-  "last_synthesized_utc": "2026-11-29T01:02:13Z",
+  "last_synthesized_utc": "2026-11-29T08:11:28Z",
   "manifest_tier": "public_cdn_sanitized",
   "modular_parts": [
     {
@@ -660,9 +660,9 @@
         "reactor_power_draw_kw": 310,
         "vernier_thrust_kgf": 0
       },
-      "glb_sha256": "a00c495357e9d2d77335c008718309702df45f29b2ad14ca8c04cced5d163657",
-      "glb_size_bytes": 107284,
-      "subsystem_count": 12
+      "glb_sha256": "41f585b31336b9012c49c63687f67c0a95575343ed5ebe7614e54d07df8e3f74",
+      "glb_size_bytes": 309200,
+      "subsystem_count": 32
     },
     {
       "part_id": "armor_tower_shield_fed",
@@ -1409,7 +1409,10 @@
         "reactor_power_draw_kw": 180,
         "vernier_thrust_kgf": 0
       },
-      "weapon_grip_type": "firearm_pistol_grip"
+      "weapon_grip_type": "firearm_pistol_grip",
+      "glb_sha256": "747ec970d567a377080e0fa8b82b94e1b905c8c9769dfba3da2fa4c683b24d49",
+      "glb_size_bytes": 268308,
+      "subsystem_count": 30
     },
     {
       "part_id": "llm_weapon_beam_naginata",
@@ -3732,9 +3735,9 @@
         "topology_hash": "89c21b2f3e228da3",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+titans_mk2"
       },
-      "glb_sha256": "44f56d8dfef6a14e9ba850e690b8f9d9ad9942f82028a4fe7a78aef73d48350a",
-      "glb_size_bytes": 114768,
-      "subsystem_count": 13
+      "glb_sha256": "789f51d8cfb14f464222768ae8eaa5dddebc95d7899e8f09bab7ffadbc42d7a3",
+      "glb_size_bytes": 243056,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_003_aaae34",
@@ -6757,9 +6760,9 @@
         "topology_hash": "e4d6772701d2a900",
         "composition_key": "tri_barrel_rotary_autocannon+side_drum_capacitor+full_armor_tactical"
       },
-      "glb_sha256": "2ded86ae0a236e34a22ccb8cf3e5036af3bc1a9743b5e2cca1fda9147a97eeb2",
-      "glb_size_bytes": 110568,
-      "subsystem_count": 13
+      "glb_sha256": "8c641ed6e6b6d03a275e97a352704ce2c7b0410fd0e8e97bdbb2dbf0c40d613f",
+      "glb_size_bytes": 330340,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_009_c58a88",
@@ -7765,9 +7768,9 @@
         "topology_hash": "7ca584173f131b8f",
         "composition_key": "anti_ship_sniper_railgun+none+nu_vanguard"
       },
-      "glb_sha256": "6ea53fba8e87947c7ccdb2d8821837f6bf6044fb72131b8ca72d1a7e723585bc",
-      "glb_size_bytes": 106244,
-      "subsystem_count": 12
+      "glb_sha256": "7957dd031dcf3fafc5b913ce21c27bc62c4a7c22dd4ea0326344e71c1f1c69c4",
+      "glb_size_bytes": 231756,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_006_cb84af",
@@ -10774,9 +10777,9 @@
         "topology_hash": "434b703cade7b059",
         "composition_key": "anti_ship_sniper_railgun+underbarrel_grenade_launcher+char_crimson"
       },
-      "glb_sha256": "cdf8a48ae050de43e54be6a7502c47e3e585fb6407f15442bc5c63a92c99799e",
-      "glb_size_bytes": 116688,
-      "subsystem_count": 13
+      "glb_sha256": "0662e01cd25b33632386a61b017c7c2eccd08d4d836862a8a29b027a2c82fb8d",
+      "glb_size_bytes": 242036,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_010_6a04ef",
@@ -11778,9 +11781,9 @@
         "topology_hash": "33115e3ec629f08a",
         "composition_key": "tri_barrel_rotary_autocannon+none+nu_vanguard"
       },
-      "glb_sha256": "61f3b5b6db3713e6e109bf070f1710ee1e04edc3ee136c42bfaafcd15836de36",
-      "glb_size_bytes": 106732,
-      "subsystem_count": 12
+      "glb_sha256": "e39916b84d746a792a5d89e4e5000b99b71a8365217be297d32ab61918d4b497",
+      "glb_size_bytes": 326456,
+      "subsystem_count": 35
     },
     {
       "part_id": "llm_gen_aux_shield_012_a8f401",
@@ -14778,9 +14781,9 @@
         "topology_hash": "a9efb30a5c8dd939",
         "composition_key": "anti_ship_sniper_railgun+side_drum_capacitor+full_armor_tactical"
       },
-      "glb_sha256": "6a60a2756cea221b761402985da0b792aa96db1f07a08609ce15ce04f8025fbd",
-      "glb_size_bytes": 110108,
-      "subsystem_count": 13
+      "glb_sha256": "a895379b074bbcd809587bcd8bc3b1a161047ac790bb7bd3421a454d489845e3",
+      "glb_size_bytes": 235724,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_017_42a123",
@@ -17807,9 +17810,9 @@
         "topology_hash": "de557becd05f8f46",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+federation_rx"
       },
-      "glb_sha256": "b84301bac4859d626412ef49afd2ee1e5101108738766ca7fbf96a4d801802a7",
-      "glb_size_bytes": 117360,
-      "subsystem_count": 13
+      "glb_sha256": "bde34f81e7e76d6c8ceb7abf9504b7628242478653656c66258ddd37bc717d73",
+      "glb_size_bytes": 337372,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_019_eeb76e",
@@ -19828,9 +19831,9 @@
         "topology_hash": "46929f6cc7f1a184",
         "composition_key": "tri_barrel_rotary_autocannon+side_drum_capacitor+underbarrel_grenade_launcher+nu_vanguard+acc_gold@s1.0500"
       },
-      "glb_sha256": "13406604fa957478e0fcf9779b8e4060cc3d7d526d8bb6d8eccbca1985492f22",
-      "glb_size_bytes": 110696,
-      "subsystem_count": 13
+      "glb_sha256": "3b4aa83a09e0b101df21ce0c8e3376af78687aadcaafc6bdb1601e771dcf2fcb",
+      "glb_size_bytes": 330756,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_031_63667f",
@@ -21850,9 +21853,9 @@
         "topology_hash": "71d6ed73b1ac0f24",
         "composition_key": "tri_barrel_rotary_autocannon+underbarrel_grenade_launcher+char_crimson"
       },
-      "glb_sha256": "fa96cf9231383bcf0bfdb897e07c1c0998e3c00ad20504ec8bafaace87a85aba",
-      "glb_size_bytes": 117124,
-      "subsystem_count": 13
+      "glb_sha256": "ede80c09e9b653ebe4e2636dbabfeffc797c2a3c9587b5e669a52cf454c2ee6e",
+      "glb_size_bytes": 336876,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_034_6ca05e",
@@ -23872,9 +23875,9 @@
         "topology_hash": "89776ac5f0e94956",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+side_drum_capacitor+zeon_olive_ace+acc_gunmetal@s1.0300"
       },
-      "glb_sha256": "621175c17003402581aa7bd593ba07577b6c650d5541a06a748f74bbdb653455",
-      "glb_size_bytes": 117396,
-      "subsystem_count": 13
+      "glb_sha256": "0876087876fd8a5df0597a840c2614284eb1b401591edce41c6d3aaccd321e2d",
+      "glb_size_bytes": 337100,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_036_2c8354",
@@ -25905,9 +25908,9 @@
         "topology_hash": "5fbd81ea2daeabf5",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+side_drum_capacitor+underbarrel_grenade_launcher+nu_vanguard+acc_gold@s1.0500"
       },
-      "glb_sha256": "d26e129f1e5888160619efeac9f02cc2622df27fe97cd70988e1c940eaa3eec1",
-      "glb_size_bytes": 117296,
-      "subsystem_count": 13
+      "glb_sha256": "841cf88fb324b724c955c776462e0e193f4477502b7cad09dbd72599a2c99499",
+      "glb_size_bytes": 337340,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_039_528a3e",
@@ -27920,9 +27923,9 @@
         "topology_hash": "8e07f119eef74092",
         "composition_key": "heavy_beam_magnum_cannon+side_drum_capacitor+underbarrel_grenade_launcher+kampfer_midnight+acc_gold+g_19d746@s1.0500"
       },
-      "glb_sha256": "2c1b27d6e0a70b5d01437a1b229653ed7b509cd9b5cff2e77df80d9c160e9fd0",
-      "glb_size_bytes": 85260,
-      "subsystem_count": 12
+      "glb_sha256": "803fa28de5fdbdb3137f58988d7aad6adbf0636420e78e1132912de105a2813b",
+      "glb_size_bytes": 273012,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_040_ff0d04",
@@ -29948,9 +29951,9 @@
         "topology_hash": "00a37992d710a5ec",
         "composition_key": "twin_beam_shotgun_scatter+side_drum_capacitor+underbarrel_grenade_launcher+gouf_cobalt+acc_cobalt+g_ee4ddd@s1.0200"
       },
-      "glb_sha256": "75aa23ca666267986c8ee34c39972e8c85d03fe41e98216dedff2a4a31061e19",
-      "glb_size_bytes": 77308,
-      "subsystem_count": 12
+      "glb_sha256": "875d0cc7ea39295360ea2e4fe1e6180ecacfddee5ecca4eab12d0f36c7660323",
+      "glb_size_bytes": 226940,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_042_dda00a",
@@ -33630,9 +33633,9 @@
         "topology_hash": "33be07737b8f030a",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+hyaku_shiki_gold+g_716358"
       },
-      "glb_sha256": "853b5e49b7ea940d5b9a8b86e7ccd196384ffdc19f5ddb7eb90a01208b8c95fc",
-      "glb_size_bytes": 92872,
-      "subsystem_count": 12
+      "glb_sha256": "4112d14cde6c73d8d7c75878a2a87f8de6f06c3039f05605ba82e9836208350f",
+      "glb_size_bytes": 280980,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_head_sensor_033_2d1d74",
@@ -34258,9 +34261,9 @@
         "topology_hash": "31e6a9f1ee5a3731",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+underbarrel_grenade_launcher+banshee_obsidian+g_7284d0"
       },
-      "glb_sha256": "191b791c5122c5f843aa0457d1adce0a4b370fdec6a7e86744ab562241cd12a7",
-      "glb_size_bytes": 130260,
-      "subsystem_count": 15
+      "glb_sha256": "24e2acb2ea323ee5ab3f9213d23e7b8bba1a70af20bbd2813cbb255a9b6c6d4b",
+      "glb_size_bytes": 241828,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_dorsal_pack_033_e0203a",
@@ -35140,9 +35143,9 @@
         "topology_hash": "f019938d5391da57",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+wing_zero_pearl+g_363b9c"
       },
-      "glb_sha256": "72112707e289423a8b2c63bec27d9412818257ceceee8c4986831b5aa3c9ea5a",
-      "glb_size_bytes": 84084,
-      "subsystem_count": 12
+      "glb_sha256": "513fffbfc3edd1b96134ad478a5d3e9e9291d4a9e938645d527d4a490eabf7fe",
+      "glb_size_bytes": 233684,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_dorsal_pack_034_3546b9",
@@ -37026,9 +37029,9 @@
         "topology_hash": "e1f1a83d0baa7eb3",
         "composition_key": "heavy_beam_magnum_cannon+underbarrel_grenade_launcher+barbatos_iron+g_0ca4eb"
       },
-      "glb_sha256": "7e095265d1a32e566d29718aa0f5fe1892a14be6a8f8484282a063d6323cfa7e",
-      "glb_size_bytes": 93028,
-      "subsystem_count": 12
+      "glb_sha256": "5fb0350fd67c0bb965ae01f799d25479068ae6360050f714e292f976f1b26004",
+      "glb_size_bytes": 281124,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_036_66bb51",
@@ -39048,9 +39051,9 @@
         "topology_hash": "c48f3d24a0e2a94c",
         "composition_key": "twin_beam_shotgun_scatter+underbarrel_grenade_launcher+sazabi_verka+g_f5c23c"
       },
-      "glb_sha256": "312ef1c05783292c16a2ad58dbcb8d64e580a871128238cc5929a1785f2aef0d",
-      "glb_size_bytes": 87804,
-      "subsystem_count": 12
+      "glb_sha256": "9db0ea9bb5aad58a45ff9c9b12911fe6ae6d984ef5db3cd48128f61bdf2fa0b5",
+      "glb_size_bytes": 233224,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_038_6e18af",
@@ -41084,9 +41087,9 @@
         "topology_hash": "3aa4daae68f2aeb0",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+side_drum_capacitor+underbarrel_grenade_launcher+wing_zero_pearl+g_6730bd@s1.0300"
       },
-      "glb_sha256": "d0e606225b771b25cb41e8c9b1753a635a42df7db4daa457a85e8dbb27efd9b5",
-      "glb_size_bytes": 91900,
-      "subsystem_count": 12
+      "glb_sha256": "c1ae202b0aeab24f8369c90e7fe2936e782cbf5db8fda71e3152aa0e86c017df",
+      "glb_size_bytes": 279756,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_040_ce06ee",
@@ -43102,9 +43105,9 @@
         "topology_hash": "77ce9733291cd8d7",
         "composition_key": "twin_beam_shotgun_scatter+side_drum_capacitor+unicorn_awakened_gn+g_7e284e"
       },
-      "glb_sha256": "4f599b4e7ad4a63972f1fc17c927e96377c4b6f962e80788d69805eecb59b4fd",
-      "glb_size_bytes": 77400,
-      "subsystem_count": 12
+      "glb_sha256": "07660bcd14beb02ec4b8fe83397be5e9dc82316f38a9d436e482e43c20f29355",
+      "glb_size_bytes": 226604,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_042_589366",
@@ -45121,9 +45124,9 @@
         "topology_hash": "d89be9a5548e0f37",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+side_drum_capacitor+zeon_olive_ace+acc_olive+g_6a75ee@s1.0200"
       },
-      "glb_sha256": "3443b953816769baee70ccd2276e74002fe77c20e01727b32433bde2ef7514ae",
-      "glb_size_bytes": 91964,
-      "subsystem_count": 12
+      "glb_sha256": "651207c606af04fd7ead8f2c97de7f335058a4092572815fca8c4e5d93143212",
+      "glb_size_bytes": 279716,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_044_e2ebd9",
@@ -47143,9 +47146,9 @@
         "topology_hash": "d9a37e6486e16fe6",
         "composition_key": "twin_beam_shotgun_scatter+none+hyaku_shiki_gold+g_7ad130"
       },
-      "glb_sha256": "8ce36012bc93dd630445ec73bde3ccd657ad7feb5a592a114ecb6551bacedb49",
-      "glb_size_bytes": 72700,
-      "subsystem_count": 11
+      "glb_sha256": "baa60b661504936450fce138031299e802abfed7443bca6726f54f81debf56a0",
+      "glb_size_bytes": 222312,
+      "subsystem_count": 26
     },
     {
       "part_id": "llm_gen_aux_shield_046_fe5eb1",
@@ -49165,9 +49168,9 @@
         "topology_hash": "c3200529e4eb0067",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+underbarrel_grenade_launcher+gouf_cobalt+g_b34e92"
       },
-      "glb_sha256": "91753f975704ba4a70cd58c721e32aacd0c9dc6ed64f641860c6c9ab7521c715",
-      "glb_size_bytes": 130972,
-      "subsystem_count": 15
+      "glb_sha256": "9b9f11c83d0b98ffb54e8862a468d11c9c2eaae9e8df9264eb63fbeffb9c1d9e",
+      "glb_size_bytes": 242512,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_048_115aaf",
@@ -51171,9 +51174,9 @@
         "topology_hash": "a003380fd83c4b7d",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+side_drum_capacitor+federation_rx+g_ce038e@s1.0000"
       },
-      "glb_sha256": "567b0b663ffe9f1459cf809c60c0e896a30f9e8c995842b7e50c3d3e9be1e989",
-      "glb_size_bytes": 93132,
-      "subsystem_count": 12
+      "glb_sha256": "239871ddf1487581a8d2bb1ba23b1bf6f6a19b8a9a1f90eafb472d40ce4c6183",
+      "glb_size_bytes": 281392,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_050_a7ca9a",
@@ -53198,9 +53201,9 @@
         "topology_hash": "143c27e016fe572a",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+underbarrel_grenade_launcher+barbatos_iron+g_a4421e"
       },
-      "glb_sha256": "875854aafe242bc2146f4538f9c2c953ff18248d4db2fc76b62811d6f6c23c7b",
-      "glb_size_bytes": 82384,
-      "subsystem_count": 12
+      "glb_sha256": "74e4928373c97cf57b5480614260157135c69f06c409cbb9d6d88bc4514b5178",
+      "glb_size_bytes": 232416,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_052_20890c",
@@ -55215,9 +55218,9 @@
         "topology_hash": "375a86ed6b82ea91",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+underbarrel_grenade_launcher+sinanju_gloss_red+g_e241fc"
       },
-      "glb_sha256": "bde6dcec3282c987e5ade83ab8abbb3a77f06dca132f1b9b0e1e3952d89db074",
-      "glb_size_bytes": 131828,
-      "subsystem_count": 15
+      "glb_sha256": "019090153d5d7032f965b488e518da22ee159aa1a2baf348dd0575a43be68769",
+      "glb_size_bytes": 243384,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_054_a6c6a7",
@@ -57247,9 +57250,9 @@
         "topology_hash": "a12a7ca8b23b61fc",
         "composition_key": "heavy_beam_magnum_cannon+none+destiny_phantom+g_39df8f"
       },
-      "glb_sha256": "ea1c4f8d8e1877543107f467ba9a3292fa643195b6a0b38ea97745fe8d57acd8",
-      "glb_size_bytes": 82212,
-      "subsystem_count": 11
+      "glb_sha256": "6bacbc02f125fd3b09c482883f746d803519d472c0868ffdadf5b2ff859696f6",
+      "glb_size_bytes": 270108,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_056_441414",
@@ -59281,9 +59284,9 @@
         "topology_hash": "a2e815d42495410b",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+underbarrel_grenade_launcher+federation_rx+acc_optic+g_ad918b@s1.0200"
       },
-      "glb_sha256": "f789b7b3706e5760d3108a4a74a3f6a9a9d9f945ab52d86b79a046707efa2c46",
-      "glb_size_bytes": 97616,
-      "subsystem_count": 13
+      "glb_sha256": "acb45cc14f84b36c526eb029916e30a27d5fa30a9101c91e659736b45138d4fb",
+      "glb_size_bytes": 242960,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_058_8ab3bb",
@@ -61295,9 +61298,9 @@
         "topology_hash": "17285363dff5af2f",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+underbarrel_grenade_launcher+hyaku_shiki_gold+g_caf3ba"
       },
-      "glb_sha256": "7150b51b234f01891e4962c296f7eb72e890d4208dddbfde4a1f21f93e0ec302",
-      "glb_size_bytes": 142272,
-      "subsystem_count": 16
+      "glb_sha256": "6d9e205965be63380f1670e8de0799fbad316cd14df2a5e31d50d6ce0dd05981",
+      "glb_size_bytes": 252832,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_060_bbecd1",
@@ -63323,9 +63326,9 @@
         "topology_hash": "e0ee8a41e971cc2a",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+underbarrel_grenade_launcher+banshee_obsidian+g_271905"
       },
-      "glb_sha256": "ae20c710c25021d5aab00be1fd685942096e9ff1187ed3f4299c52fd6b39e23b",
-      "glb_size_bytes": 141540,
-      "subsystem_count": 16
+      "glb_sha256": "8be1030e6c14410a65957220029f4faad88d4823f4657be90de2b4841d90c82e",
+      "glb_size_bytes": 346252,
+      "subsystem_count": 37
     },
     {
       "part_id": "llm_gen_aux_shield_062_c262e1",
@@ -65381,9 +65384,9 @@
         "topology_hash": "636587563b929ff2",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+underbarrel_grenade_launcher+strike_freedom_royal+g_c5bb7d"
       },
-      "glb_sha256": "145241e7549e3c78349c63c440b5853024060ae3d7c2a8a9515757beb795093c",
-      "glb_size_bytes": 103056,
-      "subsystem_count": 13
+      "glb_sha256": "ee61a62636490fc6d7a89077021874289b2e9402b568742044d034dc5e322eda",
+      "glb_size_bytes": 291016,
+      "subsystem_count": 30
     },
     {
       "part_id": "llm_gen_aux_shield_064_9d6e41",
@@ -67433,9 +67436,9 @@
         "topology_hash": "994333f815e13011",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+side_drum_capacitor+federation_rx+acc_optic+g_20199c@s1.0200"
       },
-      "glb_sha256": "f3cec7c4f3ad66aba722151f0c345bf1594e93385b12fa741232b1d04e0f26a0",
-      "glb_size_bytes": 132800,
-      "subsystem_count": 16
+      "glb_sha256": "894f33c73ac08229e5704a5d8b0952b8d3b08545ce8ee0bf00d94f0859b13c2e",
+      "glb_size_bytes": 245344,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_066_d421ac",
@@ -69470,7 +69473,10 @@
         ],
         "topology_hash": "90a22e5bb038af0c",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+side_drum_capacitor+exia_gn_cyan+g_404713"
-      }
+      },
+      "glb_sha256": "73eefff235589e9cfe6ba3bbfd9600c7b137a07da745405b5191c863f2330149",
+      "glb_size_bytes": 237824,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_068_3bfde0",
@@ -70466,7 +70472,10 @@
         ],
         "topology_hash": "b6648b2e220609d3",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+side_drum_capacitor+sinanju_gloss_red+g_1ecbd8"
-      }
+      },
+      "glb_sha256": "bfcae3bca1ae4ee9b547bf0134c1bc1fb9b41973587733d56cba943ec65d2f9a",
+      "glb_size_bytes": 340556,
+      "subsystem_count": 37
     },
     {
       "part_id": "llm_gen_aux_shield_069_55d7b4",
@@ -71464,7 +71473,10 @@
         ],
         "topology_hash": "12ec384e2a582dae",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+side_drum_capacitor+unicorn_awakened_gn+g_85bf0c"
-      }
+      },
+      "glb_sha256": "1591c9c2251c2fbb1b302f5173749eb6a6d4b04c69523fb6783efba84e2aed5c",
+      "glb_size_bytes": 283656,
+      "subsystem_count": 30
     },
     {
       "part_id": "llm_gen_aux_shield_070_53554f",
@@ -72449,7 +72461,10 @@
         ],
         "topology_hash": "b33162dae56cdc24",
         "composition_key": "anti_ship_sniper_railgun+side_drum_capacitor+underbarrel_grenade_launcher+destiny_phantom+g_b90f0e"
-      }
+      },
+      "glb_sha256": "f9248a889b879be6bc07bece4bdb136d789d9e7f4411a3cfbe77314ac94eee3e",
+      "glb_size_bytes": 245756,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_071_82aaea",
@@ -73451,7 +73466,10 @@
         ],
         "topology_hash": "522cb62117edaebb",
         "composition_key": "twin_beam_shotgun_scatter+side_drum_capacitor+underbarrel_grenade_launcher+tallgeese_imperial+g_a3c317"
-      }
+      },
+      "glb_sha256": "b814862ab786bb49a6c83e31150b80b2e3bae04f4f9fa026fd439d99afa2e9f2",
+      "glb_size_bytes": 236284,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_072_4aa21d",
@@ -74440,7 +74458,10 @@
         ],
         "topology_hash": "e14df28c87843d22",
         "composition_key": "tri_barrel_rotary_autocannon+side_drum_capacitor+underbarrel_grenade_launcher+kampfer_midnight+g_260975"
-      }
+      },
+      "glb_sha256": "99437ca9a6e720ddca235ec440acbc73b8980d2239d94bad1787937392e54c5c",
+      "glb_size_bytes": 341900,
+      "subsystem_count": 37
     },
     {
       "part_id": "llm_gen_aux_shield_073_68b4fd",
@@ -75436,7 +75457,10 @@
         ],
         "topology_hash": "53982f30d2941151",
         "composition_key": "heavy_beam_magnum_cannon+side_drum_capacitor+underbarrel_grenade_launcher+unicorn_destroy+g_8d939a"
-      }
+      },
+      "glb_sha256": "7141dc5e8ede454a0a072af4673989a01bf16f12f2f9538feda61733615dbd10",
+      "glb_size_bytes": 283872,
+      "subsystem_count": 30
     },
     {
       "part_id": "llm_gen_aux_shield_074_b502cc",
@@ -76428,7 +76452,10 @@
         ],
         "topology_hash": "0c4ec4203f77ca32",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+side_drum_capacitor+underbarrel_grenade_launcher+zeon_olive_ace+g_9ac13e"
-      }
+      },
+      "glb_sha256": "2ec0980242452bf7ed480d4dccec72d14bd3820201abb46be8a6e0178eb2adb8",
+      "glb_size_bytes": 255932,
+      "subsystem_count": 30
     },
     {
       "part_id": "llm_gen_aux_shield_075_196a51",
@@ -77413,7 +77440,10 @@
         ],
         "topology_hash": "a451c8a4560bf68a",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+side_drum_capacitor+underbarrel_grenade_launcher+full_armor_tactical+g_0bbfd6"
-      }
+      },
+      "glb_sha256": "60460fdee7f409ccb0c65c79197fb567f0e809139ce9143c8d74dc429ae26f1f",
+      "glb_size_bytes": 246428,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_076_b14ff2",
@@ -78410,7 +78440,10 @@
         ],
         "topology_hash": "6b1bfb2b6360341a",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+side_drum_capacitor+underbarrel_grenade_launcher+hyaku_shiki_gold+g_f03c4d"
-      }
+      },
+      "glb_sha256": "f1505b40cb1260c59983225675197c68d2feaedd284a42adbd29d0a7397914e3",
+      "glb_size_bytes": 351728,
+      "subsystem_count": 38
     },
     {
       "part_id": "llm_gen_aux_shield_077_788974",
@@ -79411,7 +79444,10 @@
         ],
         "topology_hash": "61d1406c5db9f484",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+side_drum_capacitor+underbarrel_grenade_launcher+nu_vanguard+g_779cc1"
-      }
+      },
+      "glb_sha256": "839250eff680c1078b25b9369fe67308a2a773ebcee49a8bb971de8c0398b72d",
+      "glb_size_bytes": 294796,
+      "subsystem_count": 31
     },
     {
       "part_id": "llm_gen_aux_shield_078_a3ae5a",
@@ -91406,7 +91442,10 @@
         ],
         "topology_hash": "64745c7552dbecd0",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+kampfer_midnight+g_ae53a1"
-      }
+      },
+      "glb_sha256": "8a3c15927c7304bd5118b52946b18df3d9509f27b5103950fcffdcdeab28414e",
+      "glb_size_bytes": 234464,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_090_07e92f",
@@ -93405,7 +93444,10 @@
         ],
         "topology_hash": "373a9b5c237cb53b",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+full_armor_tactical+g_fa2c67"
-      }
+      },
+      "glb_sha256": "c2f0976a21fbd219b05c6ac1f327b0620939b647ebabc27797142b7ccc517315",
+      "glb_size_bytes": 241444,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_092_4aea88",
@@ -95403,7 +95445,10 @@
         ],
         "topology_hash": "5febadef78c46d31",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+hyaku_shiki_gold+g_a2a41d"
-      }
+      },
+      "glb_sha256": "d1b741fdcb4cfb27f1c0d8cdfcb3d67a2c602e75fcdd2f877073762a81bf78b6",
+      "glb_size_bytes": 336248,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_094_c34792",
@@ -97403,7 +97448,10 @@
         ],
         "topology_hash": "19ef111d967806d1",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+gouf_cobalt+g_cf1111"
-      }
+      },
+      "glb_sha256": "e8efa987b860b036883f46f04d1ab3c263864228946346367c093583f080c339",
+      "glb_size_bytes": 279448,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_096_214d64",
@@ -99406,7 +99454,10 @@
         ],
         "topology_hash": "30561d60ab5cabd5",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+wing_zero_pearl+g_85cc08"
-      }
+      },
+      "glb_sha256": "1e27831e3852c33fc089b9cb088f27fcf51249147d91513e6da20dafb8b32118",
+      "glb_size_bytes": 233756,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_098_6bf4da",
@@ -101417,7 +101468,10 @@
         ],
         "topology_hash": "f093ec0efa0799f1",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+barbatos_iron+g_cf63de"
-      }
+      },
+      "glb_sha256": "980a7eb24164575f954b340a3e93bc8d9930f8723a363693738d87cb8b273cd9",
+      "glb_size_bytes": 242452,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_100_41875e",
@@ -103417,7 +103471,10 @@
         ],
         "topology_hash": "ea8f735d9443bbd5",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+exia_gn_cyan+g_bb2b1f"
-      }
+      },
+      "glb_sha256": "fbe7b3af91978a4f4e95ec58461146972c236ef5185bc2962c197efe49b1a939",
+      "glb_size_bytes": 338240,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_102_522581",
@@ -105430,7 +105487,10 @@
         ],
         "topology_hash": "71646a827553d917",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+unicorn_awakened_gn+g_6ba010"
-      }
+      },
+      "glb_sha256": "76e80184f0f97dfe52022f1fb783f14bff8e000df302885f1e6e80bf97df4839",
+      "glb_size_bytes": 280096,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_104_d3acf5",
@@ -107436,7 +107496,10 @@
         ],
         "topology_hash": "0f651504c13cbda6",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+tallgeese_imperial+g_511173"
-      }
+      },
+      "glb_sha256": "731718df16a2481892e3cab8c0904b0e0772d34ce29f31c5645a63cf2be00e3e",
+      "glb_size_bytes": 232608,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_106_8958e1",
@@ -109448,7 +109511,10 @@
         ],
         "topology_hash": "c58309740adecf8e",
         "composition_key": "anti_ship_sniper_railgun+underbarrel_grenade_launcher+titans_mk2+g_dc6562"
-      }
+      },
+      "glb_sha256": "876cd2bb65b4e47609bb624a87bb16df6943e9767adb0839a91ffa98d8c7868a",
+      "glb_size_bytes": 241384,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_108_35a4f9",
@@ -111450,7 +111516,10 @@
         ],
         "topology_hash": "370fb9bd3c78e403",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+unicorn_destroy+g_8f0a22"
-      }
+      },
+      "glb_sha256": "3c052ef7505ef43e21e6dbb2c340751bab0529630f509a0c2c83233707a5d778",
+      "glb_size_bytes": 337280,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_110_b998b1",
@@ -113459,7 +113528,10 @@
         ],
         "topology_hash": "0b4983e4cfda73cc",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+nu_vanguard+g_4a7e7d"
-      }
+      },
+      "glb_sha256": "05976e79b2801e826d41da06e348fa51e6d1315b22b99106b4cab8e8378f1f5c",
+      "glb_size_bytes": 281156,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_112_73f6be",
@@ -115479,7 +115551,10 @@
         ],
         "topology_hash": "d1a545968977a27e",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+zeon_olive_ace+g_da3f84"
-      }
+      },
+      "glb_sha256": "e0898df3f3df13d4bbe8b9c7157333830607dd56753d4f29a8b141731c93ddf2",
+      "glb_size_bytes": 233188,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_114_3b477f",
@@ -117478,7 +117553,10 @@
         ],
         "topology_hash": "2bef1fb1ba23f161",
         "composition_key": "anti_ship_sniper_railgun+extended_sniper_scope+banshee_obsidian+g_09e5a4"
-      }
+      },
+      "glb_sha256": "e9a3550cd7ac2355341ba191605e59c75c337d38d40e58eba30311bb0a903822",
+      "glb_size_bytes": 243896,
+      "subsystem_count": 28
     },
     {
       "part_id": "llm_gen_aux_shield_116_944a22",
@@ -119515,7 +119593,10 @@
         ],
         "topology_hash": "2065c3ad80a1fd0a",
         "composition_key": "tri_barrel_rotary_autocannon+extended_sniper_scope+strike_freedom_royal+g_b82e63"
-      }
+      },
+      "glb_sha256": "36c461b6d726b3c605ec6a6b7eafb4c390b399745c40b860d86fd86d64afa880",
+      "glb_size_bytes": 336768,
+      "subsystem_count": 36
     },
     {
       "part_id": "llm_gen_aux_shield_118_9678b3",
@@ -121551,7 +121632,10 @@
         ],
         "topology_hash": "4dd13150ee390043",
         "composition_key": "heavy_beam_magnum_cannon+extended_sniper_scope+sazabi_verka+g_8cc2e4"
-      }
+      },
+      "glb_sha256": "aaf2f50a2070248f5502c574f5e886cf470ae0e515f9eca975ffa3443e74f15c",
+      "glb_size_bytes": 279480,
+      "subsystem_count": 29
     },
     {
       "part_id": "llm_gen_aux_shield_120_8374c8",
@@ -123560,7 +123644,10 @@
         ],
         "topology_hash": "aeb95adad8e54f40",
         "composition_key": "twin_beam_shotgun_scatter+extended_sniper_scope+sinanju_gloss_red+g_e69515"
-      }
+      },
+      "glb_sha256": "afb589a1c38b47eb6a59ee0da12a4dc464107f9b82e55f84050083fae730b5ec",
+      "glb_size_bytes": 232324,
+      "subsystem_count": 27
     },
     {
       "part_id": "llm_gen_aux_shield_122_ef308a",
