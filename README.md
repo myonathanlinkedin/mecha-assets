@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-01 17:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1024`
+> **Last Synchronized:** `2026-12-01 19:26 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1014`
 
 ---
 
@@ -21,33 +21,33 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1024 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1014 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
-| `GXM-MPK-AERO-01` | **Type-A Atmospheric Superiority Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,200 kg | `3e03f136c397…` | [`mission_pack_type_a_aero.glb`](models/parts/mission_pack_type_a_aero.glb) |
-| `GXM-MPK-SPAC-02` | **Type-S High-Mobility Space Interceptor Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 6,800 kg | `44c989f586ba…` | [`mission_pack_type_s_space.glb`](models/parts/mission_pack_type_s_space.glb) |
-| `GXM-MPK-ARTY-03` | **Type-H Heavy Bombardment Artillery Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 9,500 kg | `1ccedbe08ad2…` | [`mission_pack_type_h_artillery.glb`](models/parts/mission_pack_type_h_artillery.glb) |
-| `GXM-MPK-EWRN-04` | **Type-E Electronic Reconnaissance & Radome Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 3,400 kg | `6afafdd215f2…` | [`mission_pack_type_e_recon.glb`](models/parts/mission_pack_type_e_recon.glb) |
-| `GXM-MPK-CQCP-05` | **Type-C Close-Quarters Combat Breacher Pack** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 5,100 kg | `b40f36626122…` | [`mission_pack_type_c_cqc.glb`](models/parts/mission_pack_type_c_cqc.glb) |
-| `GXM-WPN-BRIF-06` | **RX-78 Ver.Ka Long-Barrel Beam Rifle (E-Pac)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 920 kg | `a00c495357e9…` | [`weapon_beam_rifle_rx.glb`](models/parts/weapon_beam_rifle_rx.glb) |
-| `GXM-ARM-SHLD-07` | **Gundarium Hexagonal Federation Composite Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 2,150 kg | `5e4a909c04fc…` | [`armor_tower_shield_fed.glb`](models/parts/armor_tower_shield_fed.glb) |
-| `GXM-PRV-FINB-08` | **Twin Wing-Binder Psycho-Fin Vernier Array** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,950 kg | `9d785b0b688a…` | [`propulsion_vernier_wing_pod.glb`](models/parts/propulsion_vernier_wing_pod.glb) |
-| `GXM-HED-CIWS-09` | **60mm Cranial Vulcan Pod & Psycho-Sensor Crest** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 680 kg | `c1df8c05dd7e…` | [`head_vulcan_crest_pod.glb`](models/parts/head_vulcan_crest_pod.glb) |
-| `GXM-ARM-CHOB-10` | **FA-78 Chobham Reactive Breastplate & Callidus Emitter** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 3,150 kg | `1ad01792ba76…` | [`chest_chobham_reactive_armor.glb`](models/parts/chest_chobham_reactive_armor.glb) |
-| `GXM-WPN-SHPD-11` | **Twin 6-Tube Micro-Missile & Vernier Shoulder Pods (L+R)** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 3,350 kg | `5467fc7c7d3a…` | [`shoulder_missile_pauldron_pods.glb`](models/parts/shoulder_missile_pauldron_pods.glb) |
-| `GXM-ARM-WSB-12` | **FA-78 Side-Skirt Armored Thruster Binders & E-Pac Racks (L+R)** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 2,400 kg | `779731dd5d8d…` | [`waist_xiphias_hip_railguns.glb`](models/parts/waist_xiphias_hip_railguns.glb) |
-| `GXM-PRV-CLFP-13` | **FA-78 Dual Calf Missile & Supersonic Booster Pods (L+R)** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 3,650 kg | `dc1680b44aa6…` | [`leg_calf_vernier_missile_pods.glb`](models/parts/leg_calf_vernier_missile_pods.glb) |
-| `GXM-WPN-BSBR-14` | **RX-78 Iconic High-Output Beam Saber (Laser Sword)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 680 kg | `bf337a008df9…` | [`weapon_beam_saber_rx.glb`](models/parts/weapon_beam_saber_rx.glb) |
-| `GXM-LLM-BAZ-15` | **Hyper Bazooka Mk.II Auxiliary Hyper-Launcher** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 3,450 kg | `6ad4c30baa27…` | [`llm_weapon_hyper_bazooka.glb`](models/parts/llm_weapon_hyper_bazooka.glb) |
-| `GXM-LLM-NAG-16` | **RX-78 Beam Naginata Auxiliary Weapon Pack** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,380 kg | `0745aff2efc6…` | [`llm_weapon_beam_naginata.glb`](models/parts/llm_weapon_beam_naginata.glb) |
-| `GXM-LLM-GAT-17` | **Twin-Gatling Shield Aux-Unit HP-07** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 3,950 kg | `b805e21bd324…` | [`llm_shield_twin_gatling.glb`](models/parts/llm_shield_twin_gatling.glb) |
-| `GXM-LLM-RLC-18` | **HP-03A Shoulder Rail Cannon Mk.II** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 3,900 kg | `40a713f23eb1…` | [`llm_shoulder_rail_cannons.glb`](models/parts/llm_shoulder_rail_cannons.glb) |
-| `GXM-LLM-OBV-19` | **RX-78-2 Overboost Leg Vernier Kit – HP-24 Calf Thruster** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 3,450 kg | `df52e6f3f0ca…` | [`llm_leg_overboost_verniers.glb`](models/parts/llm_leg_overboost_verniers.glb) |
-| `GXM-LLM-CMD-21` | **Commander Twin Blade Crest - Head Sensor Module** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 640 kg | `7085abeb7d44…` | [`llm_head_commander_crest.glb`](models/parts/llm_head_commander_crest.glb) |
-| `GXM-LLM-PLS-21` | **RX-78-9 Reactive Collar Plastron Mk.II** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 3,400 kg | `cb01bc3ef599…` | [`llm_chest_reactive_plastron.glb`](models/parts/llm_chest_reactive_plastron.glb) |
-| `GXM-LLM-WST-23` | **RX-78-3 Waist Plasma Rail Skirt Mk.II** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 2,550 kg | `7b8a32fa6944…` | [`llm_waist_plasma_skirts.glb`](models/parts/llm_waist_plasma_skirts.glb) |
-| `GXM-LLM-FNL-23` | **HP-00 Dorsal Heavy Funnel Container Mk.II** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,850 kg | `ef112eec437d…` | [`llm_dorsal_funnel_containers.glb`](models/parts/llm_dorsal_funnel_containers.glb) |
+| `GXM-MPK-AERO-01` | **Type-A Atmospheric Superiority Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,200 kg | `29b72f2606e6…` | [`mission_pack_type_a_aero.glb`](models/parts/mission_pack_type_a_aero.glb) |
+| `GXM-MPK-SPAC-02` | **Type-S High-Mobility Space Interceptor Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 6,800 kg | `52d442724b30…` | [`mission_pack_type_s_space.glb`](models/parts/mission_pack_type_s_space.glb) |
+| `GXM-MPK-ARTY-03` | **Type-H Heavy Bombardment Artillery Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 9,500 kg | `03d579e2e16f…` | [`mission_pack_type_h_artillery.glb`](models/parts/mission_pack_type_h_artillery.glb) |
+| `GXM-MPK-EWRN-04` | **Type-E Electronic Reconnaissance & Radome Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 3,400 kg | `f6ae1016fcec…` | [`mission_pack_type_e_recon.glb`](models/parts/mission_pack_type_e_recon.glb) |
+| `GXM-MPK-CQCP-05` | **Type-C Close-Quarters Combat Breacher Pack** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 5,100 kg | `67859ad65664…` | [`mission_pack_type_c_cqc.glb`](models/parts/mission_pack_type_c_cqc.glb) |
+| `GXM-WPN-BRIF-06` | **RX-78 Ver.Ka Long-Barrel Beam Rifle (E-Pac)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 920 kg | `8bfb4912ec68…` | [`weapon_beam_rifle_rx.glb`](models/parts/weapon_beam_rifle_rx.glb) |
+| `GXM-ARM-SHLD-07` | **Gundarium Hexagonal Federation Composite Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 2,150 kg | `d555944caec9…` | [`armor_tower_shield_fed.glb`](models/parts/armor_tower_shield_fed.glb) |
+| `GXM-PRV-FINB-08` | **Twin Wing-Binder Psycho-Fin Vernier Array** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,950 kg | `7747d6d3e2d1…` | [`propulsion_vernier_wing_pod.glb`](models/parts/propulsion_vernier_wing_pod.glb) |
+| `GXM-HED-CIWS-09` | **60mm Cranial Vulcan Pod & Psycho-Sensor Crest** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 680 kg | `e91043908cb8…` | [`head_vulcan_crest_pod.glb`](models/parts/head_vulcan_crest_pod.glb) |
+| `GXM-ARM-CHOB-10` | **FA-78 Chobham Reactive Breastplate & Callidus Emitter** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 3,150 kg | `ebb52548dc26…` | [`chest_chobham_reactive_armor.glb`](models/parts/chest_chobham_reactive_armor.glb) |
+| `GXM-WPN-SHPD-11` | **Twin 6-Tube Micro-Missile & Vernier Shoulder Pods (L+R)** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 3,350 kg | `01340afb1b4d…` | [`shoulder_missile_pauldron_pods.glb`](models/parts/shoulder_missile_pauldron_pods.glb) |
+| `GXM-ARM-WSB-12` | **FA-78 Side-Skirt Armored Thruster Binders & E-Pac Racks (L+R)** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 2,400 kg | `295deb072387…` | [`waist_xiphias_hip_railguns.glb`](models/parts/waist_xiphias_hip_railguns.glb) |
+| `GXM-PRV-CLFP-13` | **FA-78 Dual Calf Missile & Supersonic Booster Pods (L+R)** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 3,650 kg | `8d3cb0c43db5…` | [`leg_calf_vernier_missile_pods.glb`](models/parts/leg_calf_vernier_missile_pods.glb) |
+| `GXM-WPN-BSBR-14` | **RX-78 Iconic High-Output Beam Saber (Laser Sword)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 680 kg | `c8aaf00a6a4a…` | [`weapon_beam_saber_rx.glb`](models/parts/weapon_beam_saber_rx.glb) |
+| `GXM-LLM-BAZ-15` | **Hyper Bazooka Mk.II Auxiliary Hyper-Launcher** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 3,450 kg | `3974e0d53072…` | [`llm_weapon_hyper_bazooka.glb`](models/parts/llm_weapon_hyper_bazooka.glb) |
+| `GXM-LLM-NAG-16` | **RX-78 Beam Naginata Auxiliary Weapon Pack** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,380 kg | `983c873e2a4e…` | [`llm_weapon_beam_naginata.glb`](models/parts/llm_weapon_beam_naginata.glb) |
+| `GXM-LLM-GAT-17` | **Twin-Gatling Shield Aux-Unit HP-07** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 3,950 kg | `57324fcd09ce…` | [`llm_shield_twin_gatling.glb`](models/parts/llm_shield_twin_gatling.glb) |
+| `GXM-LLM-RLC-18` | **HP-03A Shoulder Rail Cannon Mk.II** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 3,900 kg | `1736b9678250…` | [`llm_shoulder_rail_cannons.glb`](models/parts/llm_shoulder_rail_cannons.glb) |
+| `GXM-LLM-OBV-19` | **RX-78-2 Overboost Leg Vernier Kit – HP-24 Calf Thruster** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 3,450 kg | `2088c8cc8169…` | [`llm_leg_overboost_verniers.glb`](models/parts/llm_leg_overboost_verniers.glb) |
+| `GXM-LLM-CMD-21` | **Commander Twin Blade Crest - Head Sensor Module** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 640 kg | `388c6533c4b5…` | [`llm_head_commander_crest.glb`](models/parts/llm_head_commander_crest.glb) |
+| `GXM-LLM-PLS-21` | **RX-78-9 Reactive Collar Plastron Mk.II** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 3,400 kg | `e3020244b1ba…` | [`llm_chest_reactive_plastron.glb`](models/parts/llm_chest_reactive_plastron.glb) |
+| `GXM-LLM-WST-23` | **RX-78-3 Waist Plasma Rail Skirt Mk.II** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 2,550 kg | `e5ac2b3cc6f6…` | [`llm_waist_plasma_skirts.glb`](models/parts/llm_waist_plasma_skirts.glb) |
+| `GXM-LLM-FNL-23` | **HP-00 Dorsal Heavy Funnel Container Mk.II** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,850 kg | `9ba8c128cd74…` | [`llm_dorsal_funnel_containers.glb`](models/parts/llm_dorsal_funnel_containers.glb) |
 | `GXM-GEN-HED-031` | **Ez-8 Asymmetric Monocle Sensor Head** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 950 kg | `5c8a654e85d8…` | [`llm_gen_head_sensor_003_b3c692.glb`](models/parts/llm_gen_head_sensor_003_b3c692.glb) |
 | `GXM-GEN-CHS-025` | **GN-005 Gundam Virtue V-Crest Chest Plastron** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 950 kg | `5591c2abb09b…` | [`llm_gen_chest_armor_002_712be8.glb`](models/parts/llm_gen_chest_armor_002_712be8.glb) |
 | `GXM-GEN-SHL-026` | **RX-93-ν2 Hi-ν Gundam Heavyarms Custom HP-03 Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,200 kg | `3f204b0eae36…` | [`llm_gen_shoulder_pods_002_0efcae.glb`](models/parts/llm_gen_shoulder_pods_002_0efcae.glb) |
@@ -1039,13 +1039,3 @@ mecha-assets/
 | `GXM-GEN-WPN-1012` | **RX-78-02 Side-7 Hyper Bazooka Lance Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,850 kg | `36c6f8acdac1…` | [`llm_gen_aux_weapon_125_0fb10a.glb`](models/parts/llm_gen_aux_weapon_125_0fb10a.glb) |
 | `GXM-GEN-SHD-1013` | **ZGMF-X20A Hyper-Deuterion Pincer Guard** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `42f455d21932…` | [`llm_gen_aux_shield_125_39710b.glb`](models/parts/llm_gen_aux_shield_125_39710b.glb) |
 | `GXM-GEN-DPK-1014` | **Destiny Gundam Twin‑Rail Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,300 kg | `b9e4f0c56823…` | [`llm_gen_dorsal_pack_125_0955ee.glb`](models/parts/llm_gen_dorsal_pack_125_0955ee.glb) |
-| `GXM-GEN-HED-1015` | **MSN-04 Sazabi Commander Crown Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 950 kg | `ae13cea1f6b8…` | [`llm_gen_head_sensor_126_38a6d3.glb`](models/parts/llm_gen_head_sensor_126_38a6d3.glb) |
-| `GXM-GEN-CHS-1016` | **GAT-X105 Aile Strike Chest Cowl** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,200 kg | `57041685062f…` | [`llm_gen_chest_armor_126_f8b2b4.glb`](models/parts/llm_gen_chest_armor_126_f8b2b4.glb) |
-| `GXM-GEN-SHL-1017` | **GAT-X103 Buster Gundam Rear Fire Support Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 850 kg | `b41ef142f6fc…` | [`llm_gen_shoulder_pods_126_1016f8.glb`](models/parts/llm_gen_shoulder_pods_126_1016f8.glb) |
-| `GXM-GEN-WST-1018` | **MSZ-006 Zeta Gundam Hip Rail Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,500 kg | `897db24543fc…` | [`llm_gen_waist_ordnance_126_0ee641.glb`](models/parts/llm_gen_waist_ordnance_126_0ee641.glb) |
-| `GXM-GEN-LEG-1019` | **RX-78-02 Hathaway Eclipse Vector Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 820 kg | `541c2e1a0979…` | [`llm_gen_leg_thrusters_126_a61f09.glb`](models/parts/llm_gen_leg_thrusters_126_a61f09.glb) |
-| `GXM-GEN-WPN-1020` | **RX-78-02 Auxiliary Beam Magnum Ultimate Kit** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 3,600 kg | `ef751efd6410…` | [`llm_gen_aux_weapon_126_777193.glb`](models/parts/llm_gen_aux_weapon_126_777193.glb) |
-| `GXM-GEN-SHD-1021` | **XVX-016 Aerial EMT Hex Aero-Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 840 kg | `f6f4715c5d30…` | [`llm_gen_aux_shield_126_0f009d.glb`](models/parts/llm_gen_aux_shield_126_0f009d.glb) |
-| `GXM-GEN-DPK-1022` | **ZGMF-X13A Providence Dreadnought Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,800 kg | `a2c7f61ed0b6…` | [`llm_gen_dorsal_pack_126_b84f18.glb`](models/parts/llm_gen_dorsal_pack_126_b84f18.glb) |
-| `GXM-GEN-HED-1023` | **RX-105 Ξ Gundam Minovsky Head Sensor Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `1098ac32ff7b…` | [`llm_gen_head_sensor_127_255179.glb`](models/parts/llm_gen_head_sensor_127_255179.glb) |
-| `GXM-GEN-CHS-1024` | **F91 Gundam F91 Formula Project Turbine Cuirass** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 850 kg | `490b72349a2e…` | [`llm_gen_chest_armor_127_60c4cc.glb`](models/parts/llm_gen_chest_armor_127_60c4cc.glb) |
