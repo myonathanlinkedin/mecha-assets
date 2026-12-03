@@ -1,5 +1,6 @@
 {
-  "schema_version": "procedural_units.v1",
+  "schemaVersion": "1.1",
+  "policy": "pure_single_family_only",
   "units": [
     {
       "id": "unit_vx02_paladin",
@@ -13,15 +14,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.8 m (234 Smooth CAD Nodes)",
-      "massKg": 26800,
-      "reactorKw": 3820,
-      "baseThrust": 64200,
+      "heightStr": "18.8 m (232 Smooth CAD Nodes)",
+      "massKg": 26700,
+      "reactorKw": 3800,
+      "baseThrust": 63900,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbUrl": "./assets/mecha/models/units/unit_vx02_paladin.glb?v=b8ba52e9",
-      "sha256": "b8ba52e979139a2c39a98147de0ec85d054afac4c47be4d303b3c5b883af8b45",
-      "fileSizeBytes": 2570724,
+      "glbPath": "models/units/unit_vx02_paladin.glb?v=ec0f0496",
+      "glbUrl": "./assets/mecha/models/units/unit_vx02_paladin.glb?v=ec0f0496",
+      "sha256": "ec0f04967e6102e64bcfc3506e2cf2786b8efa7b6ba4c1b87b96992247de035c",
+      "fileSizeBytes": 2568920,
       "desc": "Pure Vanguard-lineage 18.8m Orbital Assault Commander Frame inheriting VX-01's 23-bone articulated inner skeleton with a Quad V-Fin commander crown, forward-swept midnight-navy pectoral prow, dual-tier layered knight pauldrons, extended long-coat front skirts, high-mobility calf vernier cowls, quad-vernier commander backpack, bullpup beam rifle, and faceted kite tower shield.",
       "packColors": {
         "primary": 13095388,
@@ -169,7 +171,6 @@
             "backpack_core_housing_secondary",
             "backpack_center_radiator_primary",
             "backpack_center_vent_gold",
-            "backpack_pod_primary_r",
             "backpack_wing_secondary_r",
             "backpack_gimbal_inner_dark_r",
             "backpack_gimbal_inner_gold_r",
@@ -179,9 +180,7 @@
             "backpack_gimbal_outer_gold_r",
             "backpack_thruster_bell_outer_r",
             "backpack_thruster_glow_outer_r",
-            "backpack_saber_socket_dark_r",
             "backpack_saber_hilt_primary_r",
-            "backpack_pod_primary_l",
             "backpack_wing_secondary_l",
             "backpack_gimbal_inner_dark_l",
             "backpack_gimbal_inner_gold_l",
@@ -191,8 +190,9 @@
             "backpack_gimbal_outer_gold_l",
             "backpack_thruster_bell_outer_l",
             "backpack_thruster_glow_outer_l",
-            "backpack_saber_socket_dark_l",
-            "backpack_saber_hilt_primary_l"
+            "backpack_saber_hilt_primary_l",
+            "backpack_pods_primary",
+            "backpack_saber_sockets_dark"
           ],
           "native_lower_propellant": [],
           "native_right_weapon": [
@@ -372,7 +372,7 @@
         ],
         "hp": 24700,
         "firepower": 1.008,
-        "speed": 0.995,
+        "speed": 0.996,
         "blockMitigation": 0.552,
         "evadeChance": 0.137,
         "critBonus": 0.055,
@@ -385,9 +385,393 @@
         "stockWeaponType": "beam_rifle",
         "stockMelee": false,
         "stockHasShield": true,
-        "powerBudget": 0.9827
+        "powerBudget": 0.9829
+      }
+    },
+    {
+      "id": "unit_vx03_valkyrie",
+      "serialCode": "VX-03",
+      "name": "VX-03 VALKYRIE BLADE",
+      "shortName": "VALKYRIE",
+      "baseFamily": "vanguard_rx",
+      "lineagePolicy": "pure_single_family_only",
+      "faction": "hero",
+      "isZeonEnemy": false,
+      "isProceduralUnit": true,
+      "isLocalExperiment": false,
+      "hasNativeHandsEmpty": false,
+      "heightStr": "18.6 m (231 Smooth CAD Nodes)",
+      "massKg": 26200,
+      "reactorKw": 3710,
+      "baseThrust": 61800,
+      "dorsalZ": -11.66,
+      "defaultStance": "Sentinel",
+      "glbPath": "models/units/unit_vx03_valkyrie.glb?v=3b1ec3cc",
+      "glbUrl": "./assets/mecha/models/units/unit_vx03_valkyrie.glb?v=3b1ec3cc",
+      "sha256": "3b1ec3ccde21d3a3c88cd8a55cc18ae4ffee25ee28dde273388f2a512da266cd",
+      "fileSizeBytes": 2620992,
+      "desc": "Pure Vanguard-lineage 18.6m High-Altitude Wing-Binder Anti-Ship Greatsword Interceptor synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_blade_antenna_valkyrie, vx_split_intake_striker, vx_swept_wing_pauldron, vx_aero_wing_stabilizer, vx_anti_ship_greatsword, vx_winged_aero_buckler).",
+      "packColors": {
+        "primary": 13489888,
+        "secondary": 1920728,
+        "accent": 14753096,
+        "gold": 15381256,
+        "frame": 2371650,
+        "optic": 3718648
       },
-      "glbPath": "models/units/unit_vx02_paladin.glb?v=b8ba52e9"
+      "rigManifest": {
+        "rSign": -1.0,
+        "normalization_scale": 0.9257,
+        "raw_height_mm": 196.12,
+        "has_bell_skirt": false,
+        "mono_eye": null,
+        "joint_pivots_mm": {
+          "pelvis": [
+            0.0,
+            113.4,
+            0.0
+          ],
+          "abdomen": [
+            0.0,
+            115.05,
+            -0.21
+          ],
+          "torso": [
+            0.0,
+            145.59,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            165.91,
+            -0.5
+          ],
+          "head": [
+            0.0,
+            170.46,
+            -0.48
+          ],
+          "clavicleR": [
+            -18.32,
+            157.05,
+            0.0
+          ],
+          "clavicleL": [
+            18.32,
+            157.05,
+            0.0
+          ],
+          "armR": [
+            -21.27,
+            153.95,
+            0.0
+          ],
+          "armL": [
+            21.27,
+            153.95,
+            0.0
+          ],
+          "forearmR": [
+            -30.7,
+            127.49,
+            -0.0
+          ],
+          "forearmL": [
+            30.7,
+            127.49,
+            -0.0
+          ],
+          "handR": [
+            -32.35,
+            99.52,
+            5.71
+          ],
+          "handL": [
+            32.35,
+            99.52,
+            5.71
+          ],
+          "skirtFrontR": [
+            -13.92,
+            123.64,
+            12.2
+          ],
+          "skirtFrontL": [
+            13.92,
+            123.64,
+            12.2
+          ],
+          "skirtSideR": [
+            -20.13,
+            123.04,
+            0.0
+          ],
+          "skirtSideL": [
+            20.13,
+            123.04,
+            0.0
+          ],
+          "skirtRearR": [
+            -13.92,
+            123.64,
+            -12.2
+          ],
+          "skirtRearL": [
+            13.92,
+            123.64,
+            -12.2
+          ],
+          "legR": [
+            -13.2,
+            108.23,
+            0.0
+          ],
+          "legL": [
+            13.2,
+            108.23,
+            0.0
+          ],
+          "shinR": [
+            -20.39,
+            66.42,
+            0.41
+          ],
+          "shinL": [
+            20.39,
+            66.42,
+            0.41
+          ],
+          "footR": [
+            -26.99,
+            17.98,
+            -0.61
+          ],
+          "footL": [
+            26.99,
+            17.98,
+            -0.61
+          ]
+        },
+        "detach_groups": {
+          "native_backpack": [
+            "backpack_core_housing_secondary",
+            "backpack_center_radiator_primary",
+            "backpack_center_vent_gold",
+            "backpack_wing_secondary_r",
+            "backpack_gimbal_inner_dark_r",
+            "backpack_gimbal_inner_gold_r",
+            "backpack_thruster_bell_inner_r",
+            "backpack_thruster_glow_inner_r",
+            "backpack_gimbal_outer_dark_r",
+            "backpack_gimbal_outer_gold_r",
+            "backpack_thruster_bell_outer_r",
+            "backpack_thruster_glow_outer_r",
+            "backpack_saber_hilt_primary_r",
+            "backpack_wing_secondary_l",
+            "backpack_gimbal_inner_dark_l",
+            "backpack_gimbal_inner_gold_l",
+            "backpack_thruster_bell_inner_l",
+            "backpack_thruster_glow_inner_l",
+            "backpack_gimbal_outer_dark_l",
+            "backpack_gimbal_outer_gold_l",
+            "backpack_thruster_bell_outer_l",
+            "backpack_thruster_glow_outer_l",
+            "backpack_saber_hilt_primary_l",
+            "backpack_pods_primary",
+            "backpack_saber_sockets_dark"
+          ],
+          "native_lower_propellant": [],
+          "native_right_weapon": [
+            "vx_stock_greatsword_grip_dark",
+            "vx_stock_greatsword_dark",
+            "vx_stock_greatsword_secondary",
+            "vx_stock_greatsword_optic"
+          ],
+          "native_left_hold": [
+            "vx_stock_shield_frame_primary",
+            "vx_stock_shield_core_secondary",
+            "vx_stock_shield_emblem_gold",
+            "vx_stock_shield_stripe_accent",
+            "vx_stock_shield_mount_dark"
+          ],
+          "native_chest_vents": [
+            "chest_vent_duct_r",
+            "chest_vent_louvers_gold_r",
+            "chest_vent_duct_l",
+            "chest_vent_louvers_gold_l"
+          ],
+          "native_shoulder_shield": [],
+          "chest_hatch_doors": [
+            "chest_cockpit_hatch_primary",
+            "chest_cockpit_hatch_accent"
+          ],
+          "backpack_saber_hilts": {
+            "l": "backpack_saber_hilt_primary_r",
+            "r": "backpack_saber_hilt_primary_l"
+          }
+        },
+        "socket_calibration": {
+          "head_sensor": {
+            "worldPos": [
+              0.0,
+              177.47,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.199,
+            "headEarOuterX": 10.31
+          },
+          "chest_armor": {
+            "worldPos": [
+              0.0,
+              154.11,
+              18.96
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.167,
+            "upperBevelDeg": 42.0
+          },
+          "dorsal_pack": {
+            "worldPos": [
+              0.0,
+              154.11,
+              -11.66
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.392,
+            "waistTopY": 124.04,
+            "minBellClearanceMm": 1.8
+          },
+          "shoulder_pods": {
+            "worldPos": [
+              0.0,
+              158.44,
+              0.0
+            ],
+            "scale": 1.349,
+            "rightAnchor": {
+              "outOffset": 2.4,
+              "y": 167.98,
+              "z": 0.0
+            },
+            "leftAnchor": {
+              "outOffset": 2.4,
+              "y": 167.98,
+              "z": 0.0
+            },
+            "shoulderDome": {
+              "tpX": 37.98,
+              "tpY": 161.46,
+              "tpZ": 0.0,
+              "rX": 14.36,
+              "rY": 12.09,
+              "rZ": 11.73
+            },
+            "minInnerAbsX": 31.58,
+            "hornExclusionBoxes": []
+          },
+          "aux_weapon": {
+            "worldPos": [
+              -32.21,
+              95.49,
+              7.16
+            ],
+            "rot": [
+              0.76,
+              0.0,
+              0.0
+            ],
+            "scale": 1.145
+          },
+          "aux_shield": {
+            "worldPos": [
+              36.47,
+              113.04,
+              4.83
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.456
+          },
+          "waist_ordnance": {
+            "worldPos": [
+              0.0,
+              124.68,
+              2.78
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.349
+          },
+          "leg_thrusters": {
+            "worldPos": [
+              0.0,
+              39.5,
+              -1.0
+            ],
+            "scale": 1.327,
+            "wallX": 43.6,
+            "wallZ": -4.07,
+            "flareDeg": 14.0,
+            "yawDeg": 2.5
+          }
+        },
+        "manifest_version": "unit_rig_manifest.v1"
+      },
+      "combatProfile": {
+        "name": "VX-03 VALKYRIE BLADE",
+        "shortName": "VALKYRIE",
+        "accent": "#38bdf8",
+        "beamColor": [
+          0.22,
+          0.741,
+          0.973
+        ],
+        "saberColor": [
+          0.882,
+          0.18,
+          0.38
+        ],
+        "shieldColor": [
+          0.22,
+          0.741,
+          0.973
+        ],
+        "hp": 24600,
+        "firepower": 1.008,
+        "speed": 0.996,
+        "blockMitigation": 0.552,
+        "evadeChance": 0.139,
+        "critBonus": 0.055,
+        "staggerMax": 152,
+        "hitboxRadius": 28,
+        "preferredRange": [
+          150,
+          340
+        ],
+        "stockWeaponType": "melee",
+        "stockMelee": true,
+        "stockHasShield": true,
+        "powerBudget": 0.9824
+      }
     }
   ]
 }
