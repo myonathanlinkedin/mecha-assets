@@ -1,0 +1,393 @@
+{
+  "schema_version": "procedural_units.v1",
+  "units": [
+    {
+      "id": "unit_vx02_paladin",
+      "serialCode": "VX-02",
+      "name": "VX-02 AEGIS PALADIN",
+      "shortName": "PALADIN",
+      "baseFamily": "vanguard_rx",
+      "lineagePolicy": "pure_single_family_only",
+      "faction": "hero",
+      "isZeonEnemy": false,
+      "isProceduralUnit": true,
+      "isLocalExperiment": false,
+      "hasNativeHandsEmpty": false,
+      "heightStr": "18.8 m (234 Smooth CAD Nodes)",
+      "massKg": 26800,
+      "reactorKw": 3820,
+      "baseThrust": 64200,
+      "dorsalZ": -11.78,
+      "defaultStance": "Sentinel",
+      "glbUrl": "./assets/mecha/models/units/unit_vx02_paladin.glb?v=b8ba52e9",
+      "sha256": "b8ba52e979139a2c39a98147de0ec85d054afac4c47be4d303b3c5b883af8b45",
+      "fileSizeBytes": 2570724,
+      "desc": "Pure Vanguard-lineage 18.8m Orbital Assault Commander Frame inheriting VX-01's 23-bone articulated inner skeleton with a Quad V-Fin commander crown, forward-swept midnight-navy pectoral prow, dual-tier layered knight pauldrons, extended long-coat front skirts, high-mobility calf vernier cowls, quad-vernier commander backpack, bullpup beam rifle, and faceted kite tower shield.",
+      "packColors": {
+        "primary": 13095388,
+        "secondary": 1647674,
+        "accent": 12131356,
+        "gold": 14261014,
+        "frame": 2436926,
+        "optic": 1111496
+      },
+      "rigManifest": {
+        "rSign": -1.0,
+        "normalization_scale": 0.9366,
+        "raw_height_mm": 193.83,
+        "has_bell_skirt": false,
+        "mono_eye": null,
+        "joint_pivots_mm": {
+          "pelvis": [
+            0.0,
+            114.57,
+            0.0
+          ],
+          "abdomen": [
+            0.0,
+            116.24,
+            -0.21
+          ],
+          "torso": [
+            0.0,
+            143.89,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            167.62,
+            -0.5
+          ],
+          "head": [
+            0.0,
+            172.22,
+            -0.48
+          ],
+          "clavicleR": [
+            -18.51,
+            158.68,
+            0.0
+          ],
+          "clavicleL": [
+            18.51,
+            158.68,
+            0.0
+          ],
+          "armR": [
+            -21.49,
+            155.55,
+            0.0
+          ],
+          "armL": [
+            21.49,
+            155.55,
+            0.0
+          ],
+          "forearmR": [
+            -31.02,
+            128.81,
+            -0.0
+          ],
+          "forearmL": [
+            31.02,
+            128.81,
+            -0.0
+          ],
+          "handR": [
+            -32.69,
+            100.55,
+            5.77
+          ],
+          "handL": [
+            32.69,
+            100.55,
+            5.77
+          ],
+          "skirtFrontR": [
+            -13.75,
+            124.92,
+            12.06
+          ],
+          "skirtFrontL": [
+            13.75,
+            124.92,
+            12.06
+          ],
+          "skirtSideR": [
+            -19.89,
+            124.32,
+            0.0
+          ],
+          "skirtSideL": [
+            19.89,
+            124.32,
+            0.0
+          ],
+          "skirtRearR": [
+            -13.75,
+            124.92,
+            -12.06
+          ],
+          "skirtRearL": [
+            13.75,
+            124.92,
+            -12.06
+          ],
+          "legR": [
+            -13.33,
+            109.35,
+            0.0
+          ],
+          "legL": [
+            13.33,
+            109.35,
+            0.0
+          ],
+          "shinR": [
+            -20.6,
+            67.1,
+            0.42
+          ],
+          "shinL": [
+            20.6,
+            67.1,
+            0.42
+          ],
+          "footR": [
+            -27.27,
+            18.17,
+            -0.62
+          ],
+          "footL": [
+            27.27,
+            18.17,
+            -0.62
+          ]
+        },
+        "detach_groups": {
+          "native_backpack": [
+            "backpack_core_housing_secondary",
+            "backpack_center_radiator_primary",
+            "backpack_center_vent_gold",
+            "backpack_pod_primary_r",
+            "backpack_wing_secondary_r",
+            "backpack_gimbal_inner_dark_r",
+            "backpack_gimbal_inner_gold_r",
+            "backpack_thruster_bell_inner_r",
+            "backpack_thruster_glow_inner_r",
+            "backpack_gimbal_outer_dark_r",
+            "backpack_gimbal_outer_gold_r",
+            "backpack_thruster_bell_outer_r",
+            "backpack_thruster_glow_outer_r",
+            "backpack_saber_socket_dark_r",
+            "backpack_saber_hilt_primary_r",
+            "backpack_pod_primary_l",
+            "backpack_wing_secondary_l",
+            "backpack_gimbal_inner_dark_l",
+            "backpack_gimbal_inner_gold_l",
+            "backpack_thruster_bell_inner_l",
+            "backpack_thruster_glow_inner_l",
+            "backpack_gimbal_outer_dark_l",
+            "backpack_gimbal_outer_gold_l",
+            "backpack_thruster_bell_outer_l",
+            "backpack_thruster_glow_outer_l",
+            "backpack_saber_socket_dark_l",
+            "backpack_saber_hilt_primary_l"
+          ],
+          "native_lower_propellant": [],
+          "native_right_weapon": [
+            "vx02_stock_rifle_grip_dark",
+            "vx02_stock_rifle_dark",
+            "vx02_stock_rifle_barrel_muzzle_dark",
+            "vx02_stock_rifle_primary",
+            "vx02_stock_rifle_optic"
+          ],
+          "native_left_hold": [
+            "vx02_stock_shield_frame_primary",
+            "vx02_stock_shield_core_secondary",
+            "vx02_stock_shield_emblem_gold",
+            "vx02_stock_shield_stripe_accent",
+            "vx02_stock_shield_mount_dark"
+          ],
+          "native_chest_vents": [
+            "chest_vent_duct_r",
+            "chest_vent_louvers_gold_r",
+            "chest_vent_duct_l",
+            "chest_vent_louvers_gold_l"
+          ],
+          "native_shoulder_shield": [],
+          "chest_hatch_doors": [
+            "chest_cockpit_hatch_primary",
+            "chest_cockpit_hatch_accent"
+          ],
+          "backpack_saber_hilts": {
+            "l": "backpack_saber_hilt_primary_r",
+            "r": "backpack_saber_hilt_primary_l"
+          }
+        },
+        "socket_calibration": {
+          "head_sensor": {
+            "worldPos": [
+              0.0,
+              179.31,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.185,
+            "headEarOuterX": 10.41
+          },
+          "chest_armor": {
+            "worldPos": [
+              0.0,
+              155.7,
+              18.42
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.153,
+            "upperBevelDeg": 42.0
+          },
+          "dorsal_pack": {
+            "worldPos": [
+              0.0,
+              155.7,
+              -11.78
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.375,
+            "waistTopY": 125.32,
+            "minBellClearanceMm": 1.8
+          },
+          "shoulder_pods": {
+            "worldPos": [
+              0.0,
+              156.59,
+              0.0
+            ],
+            "scale": 1.333,
+            "rightAnchor": {
+              "outOffset": 2.4,
+              "y": 165.88,
+              "z": 0.0
+            },
+            "leftAnchor": {
+              "outOffset": 2.4,
+              "y": 165.88,
+              "z": 0.0
+            },
+            "shoulderDome": {
+              "tpX": 36.81,
+              "tpY": 160.94,
+              "tpZ": 0.0,
+              "rX": 12.95,
+              "rY": 10.44,
+              "rZ": 11.85
+            },
+            "minInnerAbsX": 31.35,
+            "hornExclusionBoxes": []
+          },
+          "aux_weapon": {
+            "worldPos": [
+              -32.55,
+              96.48,
+              7.24
+            ],
+            "rot": [
+              0.76,
+              0.0,
+              0.0
+            ],
+            "scale": 1.132
+          },
+          "aux_shield": {
+            "worldPos": [
+              37.13,
+              114.21,
+              4.85
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.439
+          },
+          "waist_ordnance": {
+            "worldPos": [
+              0.0,
+              125.96,
+              2.75
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.333
+          },
+          "leg_thrusters": {
+            "worldPos": [
+              0.0,
+              40.05,
+              -1.0
+            ],
+            "scale": 1.312,
+            "wallX": 34.53,
+            "wallZ": -1.9,
+            "flareDeg": 3.7,
+            "yawDeg": 2.5
+          }
+        },
+        "manifest_version": "unit_rig_manifest.v1"
+      },
+      "combatProfile": {
+        "name": "VX-02 AEGIS PALADIN",
+        "shortName": "PALADIN",
+        "accent": "#10f5c8",
+        "beamColor": [
+          0.063,
+          0.961,
+          0.784
+        ],
+        "saberColor": [
+          0.725,
+          0.18,
+          0.38
+        ],
+        "shieldColor": [
+          0.063,
+          0.961,
+          0.784
+        ],
+        "hp": 24700,
+        "firepower": 1.008,
+        "speed": 0.995,
+        "blockMitigation": 0.552,
+        "evadeChance": 0.137,
+        "critBonus": 0.055,
+        "staggerMax": 152,
+        "hitboxRadius": 28,
+        "preferredRange": [
+          220,
+          480
+        ],
+        "stockWeaponType": "beam_rifle",
+        "stockMelee": false,
+        "stockHasShield": true,
+        "powerBudget": 0.9827
+      },
+      "glbPath": "models/units/unit_vx02_paladin.glb?v=b8ba52e9"
+    }
+  ]
+}
