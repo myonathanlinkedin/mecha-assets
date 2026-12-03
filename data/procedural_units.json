@@ -406,10 +406,10 @@
       "baseThrust": 61800,
       "dorsalZ": -11.66,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx03_valkyrie.glb?v=2f5815e1",
-      "glbUrl": "./assets/mecha/models/units/unit_vx03_valkyrie.glb?v=2f5815e1",
-      "sha256": "2f5815e1085ae3350c3a7e39f22a3a024961926dacb896579e36b3dc36cceac0",
-      "fileSizeBytes": 2606764,
+      "glbPath": "models/units/unit_vx03_valkyrie.glb?v=249b6db3",
+      "glbUrl": "./assets/mecha/models/units/unit_vx03_valkyrie.glb?v=249b6db3",
+      "sha256": "249b6db38ccbb3e7d719942b8beac7efe0e9584a8e1e7d6f1877a0a2ab1e58b2",
+      "fileSizeBytes": 2606616,
       "desc": "Pure Vanguard-lineage 18.6m High-Altitude Wing-Binder Anti-Ship Greatsword Interceptor synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_blade_antenna_valkyrie, vx_split_intake_striker, vx_swept_wing_pauldron, vx_aero_wing_stabilizer, vx_anti_ship_greatsword, vx_winged_aero_buckler).",
       "packColors": {
         "primary": 13489888,
@@ -417,7 +417,7 @@
         "accent": 14753096,
         "gold": 15381256,
         "frame": 2371650,
-        "optic": 3718648
+        "optic": 3725823
       },
       "rigManifest": {
         "rSign": -1.0,
@@ -731,11 +731,11 @@
       "combatProfile": {
         "name": "VX-03 VALKYRIE BLADE",
         "shortName": "VALKYRIE",
-        "accent": "#38bdf8",
+        "accent": "#38d9ff",
         "beamColor": [
           0.22,
-          0.741,
-          0.973
+          0.851,
+          1.0
         ],
         "saberColor": [
           0.882,
@@ -744,8 +744,8 @@
         ],
         "shieldColor": [
           0.22,
-          0.741,
-          0.973
+          0.851,
+          1.0
         ],
         "hp": 24600,
         "firepower": 1.008,
@@ -777,16 +777,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "19.4 m (229 Smooth CAD Nodes)",
+      "heightStr": "19.4 m (230 Smooth CAD Nodes)",
       "massKg": 28400,
       "reactorKw": 4070,
       "baseThrust": 70200,
       "dorsalZ": -12.14,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx04_bastion.glb?v=eab8cdf3",
-      "glbUrl": "./assets/mecha/models/units/unit_vx04_bastion.glb?v=eab8cdf3",
-      "sha256": "eab8cdf3f1ed0ea3e2f6bb344eb3babb745248c6b116e4cb0256ffffa4bcdc9a",
-      "fileSizeBytes": 2990928,
+      "glbPath": "models/units/unit_vx04_bastion.glb?v=463aefab",
+      "glbUrl": "./assets/mecha/models/units/unit_vx04_bastion.glb?v=463aefab",
+      "sha256": "463aefab1d599d79fe70e63654d9837f32638207c1021a7cd04f71c14b401196",
+      "fileSizeBytes": 2997276,
       "desc": "Pure Vanguard-lineage 19.4m Heavy Full-Armor Chobham Hyper-Bazooka Assault Frame synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_visor_sniper_gm, vx_chobham_slab_heavy, vx_high_flange_thruster, vx_heavy_rail_cannon_pack, vx_hyper_bazooka, vx_chobham_breacher_shield).",
       "packColors": {
         "primary": 13423820,
@@ -794,7 +794,7 @@
         "accent": 14239764,
         "gold": 15381256,
         "frame": 2765632,
-        "optic": 2282478
+        "optic": 16760331
       },
       "rigManifest": {
         "rSign": -1.0,
@@ -949,7 +949,8 @@
             "backpack_gimbals_dark",
             "backpack_gimbals_gold",
             "backpack_thruster_glows",
-            "backpack_rail_cannons_dark"
+            "backpack_rail_cannons_dark",
+            "backpack_cannon_muzzle_optic"
           ],
           "native_lower_propellant": [],
           "native_right_weapon": [
@@ -1112,11 +1113,11 @@
       "combatProfile": {
         "name": "VX-04 BASTION SIEGE",
         "shortName": "BASTION",
-        "accent": "#22d3ee",
+        "accent": "#ffbe0b",
         "beamColor": [
-          0.133,
-          0.827,
-          0.933
+          1.0,
+          0.745,
+          0.043
         ],
         "saberColor": [
           0.851,
@@ -1124,9 +1125,9 @@
           0.38
         ],
         "shieldColor": [
-          0.133,
-          0.827,
-          0.933
+          1.0,
+          0.745,
+          0.043
         ],
         "hp": 24800,
         "firepower": 1.006,
@@ -1158,16 +1159,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "19.0 m (226 Smooth CAD Nodes)",
+      "heightStr": "19.0 m (227 Smooth CAD Nodes)",
       "massKg": 27300,
       "reactorKw": 3890,
       "baseThrust": 66000,
       "dorsalZ": -11.9,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx05_seraph.glb?v=ea4febdf",
-      "glbUrl": "./assets/mecha/models/units/unit_vx05_seraph.glb?v=ea4febdf",
-      "sha256": "ea4febdfdbacadf9561c4ee00599851647471819d15e6f059a8c8deff26ef049",
-      "fileSizeBytes": 2695892,
+      "glbPath": "models/units/unit_vx05_seraph.glb?v=24d46e26",
+      "glbUrl": "./assets/mecha/models/units/unit_vx05_seraph.glb?v=24d46e26",
+      "sha256": "24d46e261413e5eb64fe6ce108ccef02c6b092a2ae1c3e1bc6a99ba0b21c0685",
+      "fileSizeBytes": 2701100,
       "desc": "Pure Vanguard-lineage 19.0m X-Wing Orbital Superiority Beam-Halberd & Forearm-Railgun Ace synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_awacs_crown_crest, vx_high_collar_command, vx_layered_knight_pauldron, vx_xwing_quad_fin_pack, vx_beam_halberd_axe, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 12372162,
@@ -1175,7 +1176,7 @@
         "accent": 15357964,
         "gold": 13934615,
         "frame": 2042163,
-        "optic": 3462041
+        "optic": 2293626
       },
       "rigManifest": {
         "rSign": -1.0,
@@ -1341,6 +1342,7 @@
             "vx_stock_shield_core_secondary",
             "vx_stock_shield_emblem_gold",
             "vx_stock_shield_railbarrels_dark",
+            "vx_stock_shield_rail_optic",
             "vx_stock_shield_mount_dark"
           ],
           "native_chest_vents": [
@@ -1490,11 +1492,11 @@
       "combatProfile": {
         "name": "VX-05 SERAPH HALBERD",
         "shortName": "SERAPH",
-        "accent": "#34d399",
+        "accent": "#22ff7a",
         "beamColor": [
-          0.204,
-          0.827,
-          0.6
+          0.133,
+          1.0,
+          0.478
         ],
         "saberColor": [
           0.918,
@@ -1502,9 +1504,9 @@
           0.38
         ],
         "shieldColor": [
-          0.204,
-          0.827,
-          0.6
+          0.133,
+          1.0,
+          0.478
         ],
         "hp": 24700,
         "firepower": 1.007,
