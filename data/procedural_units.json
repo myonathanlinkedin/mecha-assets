@@ -6881,16 +6881,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.2 m (164 Smooth CAD Nodes)",
+      "heightStr": "18.2 m (163 Smooth CAD Nodes)",
       "massKg": 25100,
       "reactorKw": 3540,
-      "baseThrust": 57700,
-      "dorsalZ": -16.17,
+      "baseThrust": 57600,
+      "dorsalZ": -16.16,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr13_raider_13.glb?v=6491c948",
-      "glbUrl": "./assets/mecha/models/units/unit_kr13_raider_13.glb?v=6491c948",
-      "sha256": "6491c948f46d4309eaaf8f1d0ac9fc936ca8ce8d39c0fa8f76e9e31c3db6ff1c",
-      "fileSizeBytes": 2028984,
+      "glbPath": "models/units/unit_kr13_raider_13.glb?v=9cb36133",
+      "glbUrl": "./assets/mecha/models/units/unit_kr13_raider_13.glb?v=9cb36133",
+      "sha256": "9cb361339cd4980ed11ec57982b90691af9cc11b72961eabe8d34d7011808ad1",
+      "fileSizeBytes": 2020656,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.2m Autonomous KR-06 IRONCLAD (Pure Zaku Lineage) Procedural Variant (KR-13) synthesized deterministically in Python (zk_commander_blade_fin, zk_twin_spike_domes, zk_compact_twin_bell, zk_drum_mg_120mm, zk_spiked_knuckle_shield).",
       "packColors": {
         "primary": 12757628,
@@ -6902,141 +6902,141 @@
       },
       "rigManifest": {
         "rSign": -1.0,
-        "normalization_scale": 0.9029,
-        "raw_height_mm": 201.08,
+        "normalization_scale": 0.9034,
+        "raw_height_mm": 200.96,
         "has_bell_skirt": true,
         "mono_eye": {
           "centerMm": [
             0.0,
-            172.05,
-            10.49
+            171.95,
+            10.48
           ],
           "sweepDeg": 24.0
         },
         "joint_pivots_mm": {
           "pelvis": [
             0.0,
-            101.29,
+            101.23,
             0.22
           ],
           "abdomen": [
             0.0,
-            116.86,
+            116.79,
             -0.2
           ],
           "torso": [
             0.0,
-            149.27,
+            149.18,
             0.0
           ],
           "neck": [
             0.0,
-            161.5,
+            161.4,
             -0.53
           ],
           "head": [
             0.0,
-            158.92,
+            158.82,
             -0.4
           ],
           "clavicleR": [
-            -26.38,
-            152.21,
+            -26.37,
+            152.12,
             -0.42
           ],
           "clavicleL": [
-            26.38,
-            152.21,
+            26.37,
+            152.12,
             -0.42
           ],
           "armR": [
-            -26.38,
-            152.21,
+            -26.37,
+            152.12,
             -0.42
           ],
           "armL": [
-            26.38,
-            152.21,
+            26.37,
+            152.12,
             -0.42
           ],
           "forearmR": [
-            -34.41,
-            122.71,
+            -34.39,
+            122.63,
             1.52
           ],
           "forearmL": [
-            34.41,
-            122.71,
+            34.39,
+            122.63,
             1.52
           ],
           "handR": [
-            -38.74,
-            98.69,
-            8.3
+            -38.72,
+            98.63,
+            8.29
           ],
           "handL": [
-            38.74,
-            98.69,
-            8.3
+            38.72,
+            98.63,
+            8.29
           ],
           "skirtFrontR": [
-            -14.27,
-            132.87,
-            12.51
+            -14.26,
+            132.79,
+            12.5
           ],
           "skirtFrontL": [
-            14.27,
-            132.87,
-            12.51
+            14.26,
+            132.79,
+            12.5
           ],
           "skirtSideR": [
-            -20.63,
-            132.27,
+            -20.62,
+            132.19,
             0.0
           ],
           "skirtSideL": [
-            20.63,
-            132.27,
+            20.62,
+            132.19,
             0.0
           ],
           "skirtRearR": [
-            -14.27,
-            132.87,
-            -12.51
+            -14.26,
+            132.79,
+            -12.5
           ],
           "skirtRearL": [
-            14.27,
-            132.87,
-            -12.51
+            14.26,
+            132.79,
+            -12.5
           ],
           "legR": [
-            -15.84,
-            99.71,
+            -15.83,
+            99.65,
             0.44
           ],
           "legL": [
-            15.84,
-            99.71,
+            15.83,
+            99.65,
             0.44
           ],
           "shinR": [
-            -19.94,
-            63.86,
+            -19.93,
+            63.82,
             0.51
           ],
           "shinL": [
-            19.94,
-            63.86,
+            19.93,
+            63.82,
             0.51
           ],
           "footR": [
-            -25.59,
-            16.58,
+            -25.58,
+            16.57,
             -0.25
           ],
           "footL": [
-            25.59,
-            16.58,
+            25.58,
+            16.57,
             -0.25
           ]
         },
@@ -7081,7 +7081,7 @@
           "head_sensor": {
             "worldPos": [
               0.0,
-              178.69,
+              178.58,
               0.0
             ],
             "rot": [
@@ -7095,8 +7095,8 @@
           "chest_armor": {
             "worldPos": [
               0.0,
-              151.44,
-              9.89
+              151.35,
+              9.88
             ],
             "rot": [
               0.0,
@@ -7109,52 +7109,52 @@
           "dorsal_pack": {
             "worldPos": [
               0.0,
-              151.44,
-              -16.17
+              151.35,
+              -16.16
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.427,
-            "waistTopY": 133.27,
+            "scale": 1.426,
+            "waistTopY": 133.19,
             "minBellClearanceMm": 1.8
           },
           "shoulder_pods": {
             "worldPos": [
               0.0,
-              162.44,
+              162.34,
               0.0
             ],
-            "scale": 1.383,
+            "scale": 1.382,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 169.48,
+              "y": 169.38,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 169.48,
+              "y": 169.38,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 33.03,
-              "tpY": 157.67,
+              "tpX": 33.01,
+              "tpY": 157.58,
               "tpZ": 0.0,
-              "rX": 21.41,
-              "rY": 17.52,
-              "rZ": 22.48
+              "rX": 21.4,
+              "rY": 17.5,
+              "rZ": 22.47
             },
-            "solidWallX": 51.1,
-            "minInnerAbsX": 34.02,
+            "solidWallX": 51.07,
+            "minInnerAbsX": 34.0,
             "hornExclusionBoxes": []
           },
           "aux_weapon": {
             "worldPos": [
-              -39.28,
-              94.11,
-              10.0
+              -39.25,
+              94.05,
+              9.99
             ],
             "rot": [
               0.76,
@@ -7165,8 +7165,8 @@
           },
           "aux_shield": {
             "worldPos": [
-              43.39,
-              110.66,
+              43.36,
+              110.6,
               5.34
             ],
             "rot": [
@@ -7174,12 +7174,12 @@
               0.0,
               0.0
             ],
-            "scale": 1.493
+            "scale": 1.492
           },
           "waist_ordnance": {
             "worldPos": [
               0.0,
-              133.93,
+              133.85,
               2.85
             ],
             "rot": [
@@ -7187,16 +7187,16 @@
               0.0,
               0.0
             ],
-            "scale": 1.383
+            "scale": 1.382
           },
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              36.86,
+              36.84,
               -1.0
             ],
-            "scale": 1.361,
-            "wallX": 35.99,
+            "scale": 1.36,
+            "wallX": 35.97,
             "wallZ": -4.17,
             "flareDeg": 1.5,
             "yawDeg": 2.5
@@ -7229,7 +7229,7 @@
         "blockMitigation": 0.551,
         "evadeChance": 0.143,
         "critBonus": 0.055,
-        "staggerMax": 151,
+        "staggerMax": 150,
         "hitboxRadius": 27,
         "preferredRange": [
           220,
@@ -9522,16 +9522,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.7 m (164 Smooth CAD Nodes)",
-      "massKg": 26400,
-      "reactorKw": 3750,
-      "baseThrust": 62700,
-      "dorsalZ": -16.44,
+      "heightStr": "18.7 m (163 Smooth CAD Nodes)",
+      "massKg": 26500,
+      "reactorKw": 3760,
+      "baseThrust": 62800,
+      "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr14_saber_14.glb?v=57e3eaf0",
-      "glbUrl": "./assets/mecha/models/units/unit_tr14_saber_14.glb?v=57e3eaf0",
-      "sha256": "57e3eaf0997294f737ca11d6d446ad8a824a3b2a78300c4ccae4112352e2a5f8",
-      "fileSizeBytes": 1975616,
+      "glbPath": "models/units/unit_tr14_saber_14.glb?v=22c1f408",
+      "glbUrl": "./assets/mecha/models/units/unit_tr14_saber_14.glb?v=22c1f408",
+      "sha256": "22c1f40870738b2af6e3efd517cf9168f543b81671e692f98b0cf81fe4ec7ade",
+      "fileSizeBytes": 1966004,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.7m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-14) synthesized deterministically in Python (gf_dual_swept_antlers, gf_aero_flight_pauldrons, gf_compact_duelist_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 10463376,
@@ -9543,142 +9543,142 @@
       },
       "rigManifest": {
         "rSign": -1.0,
-        "normalization_scale": 0.8999,
-        "raw_height_mm": 201.74,
+        "normalization_scale": 0.9344,
+        "raw_height_mm": 194.3,
         "has_bell_skirt": true,
         "mono_eye": {
           "centerMm": [
             0.0,
-            175.71,
-            11.19
+            169.23,
+            10.78
           ],
           "sweepDeg": 24.0
         },
         "joint_pivots_mm": {
           "pelvis": [
             0.0,
-            103.95,
+            100.12,
             0.22
           ],
           "abdomen": [
             0.0,
-            119.93,
-            -0.21
+            115.5,
+            -0.2
           ],
           "torso": [
             0.0,
-            149.77,
+            144.24,
             0.0
           ],
           "neck": [
             0.0,
-            165.74,
-            -0.56
+            159.63,
+            -0.54
           ],
           "head": [
             0.0,
-            163.1,
-            -0.42
+            157.08,
+            -0.4
           ],
           "clavicleR": [
-            -24.0,
-            156.21,
-            -0.44
+            -23.11,
+            150.45,
+            -0.43
           ],
           "clavicleL": [
-            24.0,
-            156.21,
-            -0.44
+            23.11,
+            150.45,
+            -0.43
           ],
           "armR": [
-            -24.0,
-            156.21,
-            -0.44
+            -23.11,
+            150.45,
+            -0.43
           ],
           "armL": [
-            24.0,
-            156.21,
-            -0.44
+            23.11,
+            150.45,
+            -0.43
           ],
           "forearmR": [
-            -35.84,
-            125.97,
-            1.56
+            -34.51,
+            121.33,
+            1.5
           ],
           "forearmL": [
-            35.84,
-            125.97,
-            1.56
+            34.51,
+            121.33,
+            1.5
           ],
           "handR": [
-            -40.28,
-            101.33,
-            8.51
+            -38.79,
+            97.59,
+            8.2
           ],
           "handL": [
-            40.28,
-            101.33,
-            8.51
+            38.79,
+            97.59,
+            8.2
           ],
           "skirtFrontR": [
-            -14.32,
-            135.28,
-            12.55
+            -13.79,
+            130.28,
+            12.09
           ],
           "skirtFrontL": [
-            14.32,
-            135.28,
-            12.55
+            13.79,
+            130.28,
+            12.09
           ],
           "skirtSideR": [
-            -20.7,
-            134.68,
+            -19.94,
+            129.68,
             0.0
           ],
           "skirtSideL": [
-            20.7,
-            134.68,
+            19.94,
+            129.68,
             0.0
           ],
           "skirtRearR": [
-            -14.32,
-            135.28,
-            -12.55
+            -13.79,
+            130.28,
+            -12.09
           ],
           "skirtRearL": [
-            14.32,
-            135.28,
-            -12.55
+            13.79,
+            130.28,
+            -12.09
           ],
           "legR": [
-            -16.26,
-            102.33,
-            0.45
+            -15.66,
+            98.56,
+            0.43
           ],
           "legL": [
-            16.26,
-            102.33,
-            0.45
+            15.66,
+            98.56,
+            0.43
           ],
           "shinR": [
-            -20.47,
-            65.54,
-            0.52
+            -19.71,
+            63.12,
+            0.5
           ],
           "shinL": [
-            20.47,
-            65.54,
-            0.52
+            19.71,
+            63.12,
+            0.5
           ],
           "footR": [
-            -26.43,
-            14.83,
-            0.52
+            -25.45,
+            14.28,
+            0.5
           ],
           "footL": [
-            26.43,
-            14.83,
-            0.52
+            25.45,
+            14.28,
+            0.5
           ]
         },
         "detach_groups": {
@@ -9731,7 +9731,7 @@
           "head_sensor": {
             "worldPos": [
               0.0,
-              182.32,
+              175.6,
               0.0
             ],
             "rot": [
@@ -9739,115 +9739,115 @@
               0.0,
               0.0
             ],
-            "scale": 1.233,
-            "headEarOuterX": 11.88
+            "scale": 1.188,
+            "headEarOuterX": 11.44
           },
           "chest_armor": {
             "worldPos": [
               0.0,
-              151.71,
-              21.21
+              146.12,
+              20.42
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.2,
+            "scale": 1.156,
             "upperBevelDeg": 42.0
           },
           "dorsal_pack": {
             "worldPos": [
               0.0,
-              151.71,
-              -16.44
+              146.12,
+              -15.85
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.432,
-            "waistTopY": 135.68,
+            "scale": 1.379,
+            "waistTopY": 130.68,
             "minBellClearanceMm": 1.8
           },
           "shoulder_pods": {
             "worldPos": [
               0.0,
-              162.98,
+              156.97,
               0.0
             ],
-            "scale": 1.388,
+            "scale": 1.336,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 178.35,
+              "y": 171.77,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 178.35,
+              "y": 171.77,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 33.62,
-              "tpY": 161.89,
+              "tpX": 32.38,
+              "tpY": 155.92,
               "tpZ": 0.0,
-              "rX": 22.95,
-              "rY": 22.19,
-              "rZ": 24.21
+              "rX": 22.1,
+              "rY": 21.37,
+              "rZ": 23.32
             },
-            "solidWallX": 53.55,
-            "minInnerAbsX": 34.29,
+            "solidWallX": 51.58,
+            "minInnerAbsX": 33.03,
             "hornExclusionBoxes": []
           },
           "aux_weapon": {
             "worldPos": [
-              -40.76,
-              96.74,
-              10.72
+              -39.25,
+              93.17,
+              10.32
             ],
             "rot": [
               0.76,
               0.0,
               0.0
             ],
-            "scale": 1.178
+            "scale": 1.135
           },
           "aux_shield": {
             "worldPos": [
-              45.57,
-              113.6,
-              5.4
+              43.83,
+              109.41,
+              5.27
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.498
+            "scale": 1.442
           },
           "waist_ordnance": {
             "worldPos": [
               0.0,
-              136.34,
-              2.86
+              131.31,
+              2.76
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.388
+            "scale": 1.336
           },
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              35.87,
+              34.55,
               -1.0
             ],
-            "scale": 1.366,
-            "wallX": 42.19,
-            "wallZ": -1.98,
+            "scale": 1.315,
+            "wallX": 40.63,
+            "wallZ": -1.91,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -9875,7 +9875,7 @@
         ],
         "hp": 24700,
         "firepower": 1.008,
-        "speed": 0.997,
+        "speed": 0.996,
         "blockMitigation": 0.552,
         "evadeChance": 0.138,
         "critBonus": 0.055,
@@ -9888,7 +9888,7 @@
         "stockWeaponType": "melee",
         "stockMelee": true,
         "stockHasShield": true,
-        "powerBudget": 0.9835
+        "powerBudget": 0.9833
       }
     },
     {
