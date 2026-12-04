@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-04 17:05 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1044`
+> **Last Synchronized:** `2026-12-04 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1054`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1044 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1054 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1069,3 +1069,13 @@ mecha-assets/
 | `GXM-GEN-WST-1042` | **MS-09 Dom Hovercraft Waist Ambac & Grenade Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 4,200 kg | `e41e704daa40…` | [`llm_gen_waist_ordnance_129_e0977c.glb`](models/parts/llm_gen_waist_ordnance_129_e0977c.glb) |
 | `GXM-GEN-LEG-1043` | **RX-78-02 HP‑24 Nu Vanguard Hover Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 820 kg | `ea5c072f7633…` | [`llm_gen_leg_thrusters_129_f48562.glb`](models/parts/llm_gen_leg_thrusters_129_f48562.glb) |
 | `GXM-GEN-WPN-1044` | **RX-78-02 Side-7 Hyper Bazooka Mace Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 4,200 kg | `d540f605aadf…` | [`llm_gen_aux_weapon_129_1b517f.glb`](models/parts/llm_gen_aux_weapon_129_1b517f.glb) |
+| `GXM-GEN-SHD-1045` | **YMS-15 Gyan Mine-Bunker Shield Mk.II** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,200 kg | `f1dc3ebbcb39…` | [`llm_gen_aux_shield_129_ab5cf2.glb`](models/parts/llm_gen_aux_shield_129_ab5cf2.glb) |
+| `GXM-GEN-DPK-1046` | **RX-93-ν2 Hi-ν Fin Funnel Aero-Binder Array** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `b66e0a05f13e…` | [`llm_gen_dorsal_pack_129_0ad98f.glb`](models/parts/llm_gen_dorsal_pack_129_0ad98f.glb) |
+| `GXM-GEN-HED-1047` | **RMS-119 EWAC Zack Extended Recon Radome Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 950 kg | `4086699d316a…` | [`llm_gen_head_sensor_130_4def02.glb`](models/parts/llm_gen_head_sensor_130_4def02.glb) |
+| `GXM-GEN-CHS-1048` | **MS-09 Dom Heavy Chest Mega-Emitter** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,200 kg | `1215b84bb653…` | [`llm_gen_chest_armor_130_91d37a.glb`](models/parts/llm_gen_chest_armor_130_91d37a.glb) |
+| `GXM-GEN-SHL-1049` | **Duel Vanguard Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 780 kg | `f65f41098f1e…` | [`llm_gen_shoulder_pods_130_96c12e.glb`](models/parts/llm_gen_shoulder_pods_130_96c12e.glb) |
+| `GXM-GEN-WST-1050` | **PMX-003 The-O Spatial Recognition Hip Aero Rig** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,850 kg | `787acd9e3e8c…` | [`llm_gen_waist_ordnance_130_b0bd26.glb`](models/parts/llm_gen_waist_ordnance_130_b0bd26.glb) |
+| `GXM-GEN-LEG-1051` | **RX-78-02 Hathaway High‑Mobility Hover Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,150 kg | `3e00e0e32fc6…` | [`llm_gen_leg_thrusters_130_cf8e7a.glb`](models/parts/llm_gen_leg_thrusters_130_cf8e7a.glb) |
+| `GXM-GEN-WPN-1052` | **RX-78-02 Side-7 Hyper Bazooka Scatter Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,850 kg | `7b1c413904f0…` | [`llm_gen_aux_weapon_130_8c42f0.glb`](models/parts/llm_gen_aux_weapon_130_8c42f0.glb) |
+| `GXM-GEN-SHD-1053` | **OZ-00MS Tallgeese HP-07 Heavy Bunker Shield Mk.I** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,800 kg | `5a60a1db6da5…` | [`llm_gen_aux_shield_130_bb3b57.glb`](models/parts/llm_gen_aux_shield_130_bb3b57.glb) |
+| `GXM-GEN-DPK-1054` | **LM314V21 Victory 2 Core-Block Swivel Booster** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `f2c8ba3193ee…` | [`llm_gen_dorsal_pack_130_057c35.glb`](models/parts/llm_gen_dorsal_pack_130_057c35.glb) |
