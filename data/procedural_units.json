@@ -4616,16 +4616,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.2 m (165 Smooth CAD Nodes)",
+      "heightStr": "18.2 m (164 Smooth CAD Nodes)",
       "massKg": 25100,
       "reactorKw": 3540,
       "baseThrust": 57600,
       "dorsalZ": -16.16,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr07_comet.glb?v=50d666ee",
-      "glbUrl": "./assets/mecha/models/units/unit_kr07_comet.glb?v=613a6a2c",
-      "sha256": "613a6a2cc62935c17e10e9b9c3f393a012031f571e5ec26939dedab3460779f2",
-      "fileSizeBytes": 2101028,
+      "glbPath": "models/units/unit_kr07_comet.glb?v=ad008bea",
+      "glbUrl": "./assets/mecha/models/units/unit_kr07_comet.glb?v=ad008bea",
+      "sha256": "ad008bea990cba417664cbe72336a13575040425304de6e35845a5f5292d8a0a",
+      "fileSizeBytes": 2083668,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.2m High-Mobility Commander R-Type Zaku with 280mm Giant Bazooka & Quad-Tank Booster Pack synthesized deterministically in Python (zk_commander_blade_fin, zk_asym_spike_l_shield_r, zk_high_mob_quad_tank, zk_giant_bazooka_280mm, zk_crescent_heat_hawk).",
       "packColors": {
         "primary": 13200235,
@@ -4983,9 +4983,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9841
-      },
-      "glbSha256": "50d666eec3a88686508340f0de652a506a2ea6a3613dc86ee4d815b385cb9140",
-      "glbSizeBytes": 2092420
+      }
     },
     {
       "id": "unit_kr08_dune",
@@ -4999,16 +4997,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.6 m (164 Smooth CAD Nodes)",
+      "heightStr": "18.6 m (163 Smooth CAD Nodes)",
       "massKg": 26200,
       "reactorKw": 3710,
       "baseThrust": 61800,
       "dorsalZ": -16.5,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr08_dune.glb?v=67771eb9",
-      "glbUrl": "./assets/mecha/models/units/unit_kr08_dune.glb?v=abd09324",
-      "sha256": "abd09324f517ae00ca552bedc8cf280af4722e8ddd48ca1416e94bd994d8357b",
-      "fileSizeBytes": 1989060,
+      "glbPath": "models/units/unit_kr08_dune.glb?v=4af70b1a",
+      "glbUrl": "./assets/mecha/models/units/unit_kr08_dune.glb?v=4af70b1a",
+      "sha256": "4af70b1ad7612fcff395ee3cbfb465463d2d103cbd7b60c482a71ceb3ffeff73",
+      "fileSizeBytes": 1991356,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.6m Heavy Artillery Desert Zaku with Twin Spike Domes, Over-Shoulder Siege Cannons & Anti-Ship Rifle synthesized deterministically in Python (zk_recon_tri_sensor, zk_twin_spike_domes, zk_siege_cannon_fuel_pack, zk_long_anti_ship_rifle, zk_heavy_twin_heat_axe).",
       "packColors": {
         "primary": 12757628,
@@ -5360,9 +5358,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9824
-      },
-      "glbSha256": "67771eb925caf5bb2fd4a3a5dc6602418958cfbed353bb12aa24ff174b9a9156",
-      "glbSizeBytes": 2000116
+      }
     },
     {
       "id": "unit_kr09_tristar",
@@ -5376,16 +5372,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.4 m (156 Smooth CAD Nodes)",
+      "heightStr": "18.4 m (155 Smooth CAD Nodes)",
       "massKg": 25600,
       "reactorKw": 3630,
       "baseThrust": 59700,
       "dorsalZ": -16.33,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr09_tristar.glb?v=782e3849",
-      "glbUrl": "./assets/mecha/models/units/unit_kr09_tristar.glb?v=d4c52f1c",
-      "sha256": "d4c52f1c2ca1cf09f4e936768db17a935d9d28bdef72217dd1833fc38ee9aec6",
-      "fileSizeBytes": 1955136,
+      "glbPath": "models/units/unit_kr09_tristar.glb?v=ec1bbae0",
+      "glbUrl": "./assets/mecha/models/units/unit_kr09_tristar.glb?v=ec1bbae0",
+      "sha256": "ec1bbae0b3a7e30ae7879e11cd678f685b3ba18cc87d3ef5e8d4f9eee3e6854b",
+      "fileSizeBytes": 1939064,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.4m High-Mobility Tri-Star Space Raider with Twin Shoulder Shields, Compact Booster & MMP-80 Bullpup MG synthesized deterministically in Python (zk_dome_snout_infantry, zk_heavy_raider_twin_shields, zk_compact_twin_bell, zk_mmp80_bullpup_mg, zk_spiked_knuckle_shield).",
       "packColors": {
         "primary": 6838914,
@@ -5739,9 +5735,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9834
-      },
-      "glbSha256": "782e3849adc19f950a0fd9841bc1b396844b661f0e03bf45a75afbe8eb6f0828",
-      "glbSizeBytes": 1947820
+      }
     },
     {
       "id": "unit_kr10_wolf",
@@ -5755,16 +5749,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "17.5 m (159 Smooth CAD Nodes)",
+      "heightStr": "17.5 m (158 Smooth CAD Nodes)",
       "massKg": 23100,
       "reactorKw": 3230,
       "baseThrust": 50200,
       "dorsalZ": -15.56,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr10_wolf.glb?v=a37bcc93",
-      "glbUrl": "./assets/mecha/models/units/unit_kr10_wolf.glb?v=76dc41d5",
-      "sha256": "76dc41d54021c37bb29c3316ec7a24d7689a99b116dca73f8d1729b4c133008e",
-      "fileSizeBytes": 1983780,
+      "glbPath": "models/units/unit_kr10_wolf.glb?v=e4c14e85",
+      "glbUrl": "./assets/mecha/models/units/unit_kr10_wolf.glb?v=e4c14e85",
+      "sha256": "e4c14e85f95313e88afed28ae5e1f3fcfd9bf1bdb5534867665bcb037114af34",
+      "fileSizeBytes": 1986944,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 17.5m Shin Matsunaga High-Mobility R-1A Ace with Twin Shoulder Shields, Siege Cannon Fuel Pack & 280mm Bazooka synthesized deterministically in Python (zk_commander_blade_fin, zk_heavy_raider_twin_shields, zk_radome_wing_pack, zk_giant_bazooka_280mm, zk_heavy_twin_heat_axe).",
       "packColors": {
         "primary": 13750472,
@@ -6119,9 +6113,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9847
-      },
-      "glbSha256": "a37bcc93d6a4b1b0c89439b6b1a857837e38bba2ccc00cc0cded5371aa7cf7ab",
-      "glbSizeBytes": 1995700
+      }
     },
     {
       "id": "unit_kr11_wolf_11",
@@ -6135,16 +6127,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.0 m (157 Smooth CAD Nodes)",
-      "massKg": 24600,
-      "reactorKw": 3460,
-      "baseThrust": 55700,
-      "dorsalZ": -16.0,
+      "heightStr": "18.0 m (156 Smooth CAD Nodes)",
+      "massKg": 24500,
+      "reactorKw": 3450,
+      "baseThrust": 55500,
+      "dorsalZ": -15.99,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr11_wolf_11.glb?v=a2d17121",
-      "glbUrl": "./assets/mecha/models/units/unit_kr11_wolf_11.glb?v=e66ee237",
-      "sha256": "e66ee2372499726a6b0eaa64dfb3a87d2d40a2cf7081694fec8f82a6222ab789",
-      "fileSizeBytes": 1880848,
+      "glbPath": "models/units/unit_kr11_wolf_11.glb?v=7f3e7549",
+      "glbUrl": "./assets/mecha/models/units/unit_kr11_wolf_11.glb?v=7f3e7549",
+      "sha256": "7f3e7549b8d3c5116186d9d19e9d84fe59a8f174db4e33c9ff1788b42b317c75",
+      "fileSizeBytes": 1888320,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.0m Autonomous KR-06 IRONCLAD (Pure Zaku Lineage) Procedural Variant (KR-11) synthesized deterministically in Python (zk_commander_blade_fin, zk_twin_spike_domes, zk_radome_wing_pack, zk_giant_bazooka_280mm, zk_crescent_heat_hawk).",
       "packColors": {
         "primary": 13200235,
@@ -6156,141 +6148,141 @@
       },
       "rigManifest": {
         "rSign": -1.0,
-        "normalization_scale": 0.9125,
-        "raw_height_mm": 198.97,
+        "normalization_scale": 0.9135,
+        "raw_height_mm": 198.75,
         "has_bell_skirt": true,
         "mono_eye": {
           "centerMm": [
             0.0,
-            170.25,
-            10.38
+            170.06,
+            10.36
           ],
           "sweepDeg": 24.0
         },
         "joint_pivots_mm": {
           "pelvis": [
             0.0,
-            100.23,
+            100.12,
             0.22
           ],
           "abdomen": [
             0.0,
-            115.63,
+            115.5,
             -0.2
           ],
           "torso": [
             0.0,
-            147.71,
+            147.54,
             0.0
           ],
           "neck": [
             0.0,
-            159.81,
-            -0.53
+            159.63,
+            -0.52
           ],
           "head": [
             0.0,
-            157.25,
+            157.08,
             -0.4
           ],
           "clavicleR": [
-            -26.1,
-            150.62,
+            -26.08,
+            150.45,
             -0.42
           ],
           "clavicleL": [
-            26.1,
-            150.62,
+            26.08,
+            150.45,
             -0.42
           ],
           "armR": [
-            -26.1,
-            150.62,
+            -26.08,
+            150.45,
             -0.42
           ],
           "armL": [
-            26.1,
-            150.62,
+            26.08,
+            150.45,
             -0.42
           ],
           "forearmR": [
-            -34.05,
-            121.42,
+            -34.02,
+            121.29,
             1.5
           ],
           "forearmL": [
-            34.05,
-            121.42,
+            34.02,
+            121.29,
             1.5
           ],
           "handR": [
-            -38.33,
-            97.66,
-            8.21
+            -38.29,
+            97.55,
+            8.2
           ],
           "handL": [
-            38.33,
-            97.66,
-            8.21
+            38.29,
+            97.55,
+            8.2
           ],
           "skirtFrontR": [
-            -14.12,
-            131.47,
-            12.38
+            -14.1,
+            131.33,
+            12.37
           ],
           "skirtFrontL": [
-            14.12,
-            131.47,
-            12.38
+            14.1,
+            131.33,
+            12.37
           ],
           "skirtSideR": [
-            -20.42,
-            130.87,
+            -20.4,
+            130.73,
             0.0
           ],
           "skirtSideL": [
-            20.42,
-            130.87,
+            20.4,
+            130.73,
             0.0
           ],
           "skirtRearR": [
-            -14.12,
-            131.47,
-            -12.38
+            -14.1,
+            131.33,
+            -12.37
           ],
           "skirtRearL": [
-            14.12,
-            131.47,
-            -12.38
+            14.1,
+            131.33,
+            -12.37
           ],
           "legR": [
-            -15.68,
-            98.67,
+            -15.66,
+            98.56,
             0.43
           ],
           "legL": [
-            15.68,
-            98.67,
+            15.66,
+            98.56,
             0.43
           ],
           "shinR": [
-            -19.73,
-            63.19,
+            -19.71,
+            63.12,
             0.5
           ],
           "shinL": [
-            19.73,
-            63.19,
+            19.71,
+            63.12,
             0.5
           ],
           "footR": [
-            -25.32,
-            16.41,
+            -25.3,
+            16.39,
             -0.25
           ],
           "footL": [
-            25.32,
-            16.41,
+            25.3,
+            16.39,
             -0.25
           ]
         },
@@ -6336,7 +6328,7 @@
           "head_sensor": {
             "worldPos": [
               0.0,
-              176.82,
+              176.62,
               0.0
             ],
             "rot": [
@@ -6344,97 +6336,97 @@
               0.0,
               0.0
             ],
-            "scale": 1.216,
-            "headEarOuterX": 10.75
+            "scale": 1.215,
+            "headEarOuterX": 10.74
           },
           "chest_armor": {
             "worldPos": [
               0.0,
-              149.85,
-              9.78
+              149.69,
+              9.77
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.184,
+            "scale": 1.183,
             "upperBevelDeg": 42.0
           },
           "dorsal_pack": {
             "worldPos": [
               0.0,
-              149.85,
-              -16.0
+              149.69,
+              -15.99
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.412,
-            "waistTopY": 131.87,
+            "scale": 1.41,
+            "waistTopY": 131.73,
             "minBellClearanceMm": 1.8
           },
           "shoulder_pods": {
             "worldPos": [
               0.0,
-              160.74,
+              160.56,
               0.0
             ],
-            "scale": 1.368,
+            "scale": 1.367,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 167.7,
+              "y": 167.52,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 167.7,
+              "y": 167.52,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 32.69,
-              "tpY": 156.02,
+              "tpX": 32.65,
+              "tpY": 155.85,
               "tpZ": 0.0,
-              "rX": 21.19,
-              "rY": 17.33,
-              "rZ": 22.24
+              "rX": 21.16,
+              "rY": 17.31,
+              "rZ": 22.22
             },
-            "solidWallX": 50.57,
-            "minInnerAbsX": 33.66,
+            "solidWallX": 50.51,
+            "minInnerAbsX": 33.63,
             "hornExclusionBoxes": []
           },
           "aux_weapon": {
             "worldPos": [
-              -38.87,
-              93.12,
-              9.89
+              -38.82,
+              93.02,
+              9.88
             ],
             "rot": [
               0.76,
               0.0,
               0.0
             ],
-            "scale": 1.162
+            "scale": 1.161
           },
           "aux_shield": {
             "worldPos": [
-              42.91,
-              109.5,
-              5.31
+              42.87,
+              109.38,
+              5.3
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.477
+            "scale": 1.475
           },
           "waist_ordnance": {
             "worldPos": [
               0.0,
-              132.52,
+              132.38,
               2.82
             ],
             "rot": [
@@ -6442,17 +6434,17 @@
               0.0,
               0.0
             ],
-            "scale": 1.368
+            "scale": 1.367
           },
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              36.47,
+              36.43,
               -1.0
             ],
-            "scale": 1.347,
-            "wallX": 35.61,
-            "wallZ": -4.13,
+            "scale": 1.345,
+            "wallX": 35.57,
+            "wallZ": -4.12,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -6494,9 +6486,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9837
-      },
-      "glbSha256": "a2d171211583d5d8bcc70274c3edaad3cdda3d0ce03fb79bff16c597418b0711",
-      "glbSizeBytes": 1897076
+      }
     },
     {
       "id": "unit_kr12_lancer_12",
@@ -6510,16 +6500,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.0 m (171 Smooth CAD Nodes)",
-      "massKg": 24600,
-      "reactorKw": 3460,
-      "baseThrust": 55700,
-      "dorsalZ": -16.0,
+      "heightStr": "18.0 m (168 Smooth CAD Nodes)",
+      "massKg": 24500,
+      "reactorKw": 3450,
+      "baseThrust": 55500,
+      "dorsalZ": -15.99,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr12_lancer_12.glb?v=7f0b48ee",
-      "glbUrl": "./assets/mecha/models/units/unit_kr12_lancer_12.glb?v=e1969e3b",
-      "sha256": "e1969e3b20c41ec4d1424e213ccdbca1cec29348a277865e5d867bcccbd3def9",
-      "fileSizeBytes": 2175908,
+      "glbPath": "models/units/unit_kr12_lancer_12.glb?v=d419981f",
+      "glbUrl": "./assets/mecha/models/units/unit_kr12_lancer_12.glb?v=d419981f",
+      "sha256": "d419981f9df01453fe17fb5a07d939a3a3d7ff5921b8eb3ba21938b653433725",
+      "fileSizeBytes": 2140104,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.0m Autonomous KR-06 IRONCLAD (Pure Zaku Lineage) Procedural Variant (KR-12) synthesized deterministically in Python (zk_commander_blade_fin, zk_asym_spike_l_shield_r, zk_high_mob_quad_tank, zk_long_anti_ship_rifle, zk_crescent_heat_hawk).",
       "packColors": {
         "primary": 12757628,
@@ -6531,141 +6521,141 @@
       },
       "rigManifest": {
         "rSign": -1.0,
-        "normalization_scale": 0.9125,
-        "raw_height_mm": 198.97,
+        "normalization_scale": 0.9135,
+        "raw_height_mm": 198.75,
         "has_bell_skirt": true,
         "mono_eye": {
           "centerMm": [
             0.0,
-            170.25,
-            10.38
+            170.06,
+            10.36
           ],
           "sweepDeg": 24.0
         },
         "joint_pivots_mm": {
           "pelvis": [
             0.0,
-            100.23,
+            100.12,
             0.22
           ],
           "abdomen": [
             0.0,
-            115.63,
+            115.5,
             -0.2
           ],
           "torso": [
             0.0,
-            147.71,
+            147.54,
             0.0
           ],
           "neck": [
             0.0,
-            159.81,
-            -0.53
+            159.63,
+            -0.52
           ],
           "head": [
             0.0,
-            157.25,
+            157.08,
             -0.4
           ],
           "clavicleR": [
-            -26.1,
-            150.62,
+            -26.08,
+            150.45,
             -0.42
           ],
           "clavicleL": [
-            26.1,
-            150.62,
+            26.08,
+            150.45,
             -0.42
           ],
           "armR": [
-            -26.1,
-            150.62,
+            -26.08,
+            150.45,
             -0.42
           ],
           "armL": [
-            26.1,
-            150.62,
+            26.08,
+            150.45,
             -0.42
           ],
           "forearmR": [
-            -34.05,
-            121.42,
+            -34.02,
+            121.29,
             1.5
           ],
           "forearmL": [
-            34.05,
-            121.42,
+            34.02,
+            121.29,
             1.5
           ],
           "handR": [
-            -38.33,
-            97.66,
-            8.21
+            -38.29,
+            97.55,
+            8.2
           ],
           "handL": [
-            38.33,
-            97.66,
-            8.21
+            38.29,
+            97.55,
+            8.2
           ],
           "skirtFrontR": [
-            -14.12,
-            131.47,
-            12.38
+            -14.1,
+            131.33,
+            12.37
           ],
           "skirtFrontL": [
-            14.12,
-            131.47,
-            12.38
+            14.1,
+            131.33,
+            12.37
           ],
           "skirtSideR": [
-            -20.42,
-            130.87,
+            -20.4,
+            130.73,
             0.0
           ],
           "skirtSideL": [
-            20.42,
-            130.87,
+            20.4,
+            130.73,
             0.0
           ],
           "skirtRearR": [
-            -14.12,
-            131.47,
-            -12.38
+            -14.1,
+            131.33,
+            -12.37
           ],
           "skirtRearL": [
-            14.12,
-            131.47,
-            -12.38
+            14.1,
+            131.33,
+            -12.37
           ],
           "legR": [
-            -15.68,
-            98.67,
+            -15.66,
+            98.56,
             0.43
           ],
           "legL": [
-            15.68,
-            98.67,
+            15.66,
+            98.56,
             0.43
           ],
           "shinR": [
-            -19.73,
-            63.19,
+            -19.71,
+            63.12,
             0.5
           ],
           "shinL": [
-            19.73,
-            63.19,
+            19.71,
+            63.12,
             0.5
           ],
           "footR": [
-            -25.32,
-            16.41,
+            -25.3,
+            16.39,
             -0.25
           ],
           "footL": [
-            25.32,
-            16.41,
+            25.3,
+            16.39,
             -0.25
           ]
         },
@@ -6719,7 +6709,7 @@
           "head_sensor": {
             "worldPos": [
               0.0,
-              176.82,
+              176.62,
               0.0
             ],
             "rot": [
@@ -6727,97 +6717,97 @@
               0.0,
               0.0
             ],
-            "scale": 1.216,
-            "headEarOuterX": 10.75
+            "scale": 1.215,
+            "headEarOuterX": 10.74
           },
           "chest_armor": {
             "worldPos": [
               0.0,
-              149.85,
-              9.78
+              149.69,
+              9.77
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.184,
+            "scale": 1.183,
             "upperBevelDeg": 42.0
           },
           "dorsal_pack": {
             "worldPos": [
               0.0,
-              149.85,
-              -16.0
+              149.69,
+              -15.99
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.412,
-            "waistTopY": 131.87,
+            "scale": 1.41,
+            "waistTopY": 131.73,
             "minBellClearanceMm": 1.8
           },
           "shoulder_pods": {
             "worldPos": [
               0.0,
-              160.74,
+              160.56,
               0.0
             ],
-            "scale": 1.368,
+            "scale": 1.367,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 167.7,
+              "y": 167.52,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 167.7,
+              "y": 167.52,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 32.69,
-              "tpY": 156.02,
+              "tpX": 32.65,
+              "tpY": 155.85,
               "tpZ": 0.0,
-              "rX": 21.19,
-              "rY": 17.33,
-              "rZ": 22.24
+              "rX": 21.16,
+              "rY": 17.31,
+              "rZ": 22.22
             },
-            "solidWallX": 50.57,
-            "minInnerAbsX": 33.66,
+            "solidWallX": 50.51,
+            "minInnerAbsX": 33.63,
             "hornExclusionBoxes": []
           },
           "aux_weapon": {
             "worldPos": [
-              -38.87,
-              93.12,
-              9.89
+              -38.82,
+              93.02,
+              9.88
             ],
             "rot": [
               0.76,
               0.0,
               0.0
             ],
-            "scale": 1.162
+            "scale": 1.161
           },
           "aux_shield": {
             "worldPos": [
-              42.91,
-              109.5,
-              5.31
+              42.87,
+              109.38,
+              5.3
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.477
+            "scale": 1.475
           },
           "waist_ordnance": {
             "worldPos": [
               0.0,
-              132.52,
+              132.38,
               2.82
             ],
             "rot": [
@@ -6825,17 +6815,17 @@
               0.0,
               0.0
             ],
-            "scale": 1.368
+            "scale": 1.367
           },
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              36.47,
+              36.43,
               -1.0
             ],
-            "scale": 1.347,
-            "wallX": 35.61,
-            "wallZ": -4.13,
+            "scale": 1.345,
+            "wallX": 35.57,
+            "wallZ": -4.12,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -6877,9 +6867,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9837
-      },
-      "glbSha256": "7f0b48eeb8a30ab39766920be11015ad24ecb1d7dd21e155012578007fbc2271",
-      "glbSizeBytes": 2149360
+      }
     },
     {
       "id": "unit_kr13_raider_13",
@@ -7265,16 +7253,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.8 m (163 Smooth CAD Nodes)",
+      "heightStr": "18.8 m (162 Smooth CAD Nodes)",
       "massKg": 26700,
       "reactorKw": 3800,
       "baseThrust": 63900,
       "dorsalZ": -16.54,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr08_tempest.glb?v=f14a5c32",
-      "glbUrl": "./assets/mecha/models/units/unit_tr08_tempest.glb?v=8c1d40a7",
-      "sha256": "8c1d40a7e50b23ce72ff1bc6a513a3d0efd7da7672d43ebc49dca43ca488b3c6",
-      "fileSizeBytes": 1958116,
+      "glbPath": "models/units/unit_tr08_tempest.glb?v=d7e95b99",
+      "glbUrl": "./assets/mecha/models/units/unit_tr08_tempest.glb?v=d7e95b99",
+      "sha256": "d7e95b99f1918dff9e6f1b5786db40ab3d2acaaae2b4903cdc13d715f0925b6e",
+      "fileSizeBytes": 1970988,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.8m Gouf Flight-Type Swept-Wing Sky Ace with Molten Heat Saber & Twin-Gatling Tower Shield synthesized deterministically in Python (gf_flight_command_crest, gf_aero_flight_pauldrons, gf_swept_flight_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 8297664,
@@ -7629,9 +7617,7 @@
         "stockMelee": true,
         "stockHasShield": true,
         "powerBudget": 0.9829
-      },
-      "glbSha256": "f14a5c32332833a5ac320366c4d70366a6d1f8e04968a57debd521f78ead9b10",
-      "glbSizeBytes": 1979740
+      }
     },
     {
       "id": "unit_tr09_berserker",
@@ -7645,16 +7631,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "19.2 m (163 Smooth CAD Nodes)",
+      "heightStr": "19.2 m (162 Smooth CAD Nodes)",
       "massKg": 27900,
       "reactorKw": 3980,
       "baseThrust": 68100,
       "dorsalZ": -16.88,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr09_berserker.glb?v=b3a3da51",
-      "glbUrl": "./assets/mecha/models/units/unit_tr09_berserker.glb?v=32143b73",
-      "sha256": "32143b73678822de87b0c2936c78b5e354a9ba3b55146d53850992d04f108277",
-      "fileSizeBytes": 1957208,
+      "glbPath": "models/units/unit_tr09_berserker.glb?v=bd049bdb",
+      "glbUrl": "./assets/mecha/models/units/unit_tr09_berserker.glb?v=bd049bdb",
+      "sha256": "bd049bdbb528206927dd0329a04b9d499dd103a6cbed027aac0386a7eec5dbb0",
+      "fileSizeBytes": 1960572,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 19.2m Heavy Duelist Gouf Custom with Dual Antlers, Triple-Spike Pauldrons, Twin Heat Blade & Spiked Buckler synthesized deterministically in Python (gf_dual_swept_antlers, gf_triple_swept_spikes, gf_twin_boost_fin_pack, gf_twin_heat_blade, gf_buckler_spike_shield).",
       "packColors": {
         "primary": 11876408,
@@ -8005,9 +7991,7 @@
         "stockMelee": true,
         "stockHasShield": true,
         "powerBudget": 0.981
-      },
-      "glbSha256": "b3a3da51175cb8d6ab7f31a74080f3d192b2ebe7ad5522e0e80aac01715da7a0",
-      "glbSizeBytes": 1969324
+      }
     },
     {
       "id": "unit_tr10_gatling",
@@ -8021,16 +8005,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.0 m (166 Smooth CAD Nodes)",
+      "heightStr": "18.0 m (165 Smooth CAD Nodes)",
       "massKg": 24500,
       "reactorKw": 3450,
       "baseThrust": 55500,
       "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr10_gatling.glb?v=8df302c8",
-      "glbUrl": "./assets/mecha/models/units/unit_tr10_gatling.glb?v=bdc561dc",
-      "sha256": "bdc561dc041c3b615095aed30c9cd3f61fd7a9d96b02c3b121f7c44bbc379e02",
-      "fileSizeBytes": 2142184,
+      "glbPath": "models/units/unit_tr10_gatling.glb?v=5c34dc98",
+      "glbUrl": "./assets/mecha/models/units/unit_tr10_gatling.glb?v=5c34dc98",
+      "sha256": "5c34dc982d5956b3f4e9492193f6bc235d8873624b8427be9dabb13e869c17ad",
+      "fileSizeBytes": 2123928,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.0m Gouf Custom Heavy Suppressive Ace with Triple-Spike Pauldrons, 3-Barrel Gatling & Twin Ammo-Drum Pack synthesized deterministically in Python (gf_swept_blade_ace, gf_triple_swept_spikes, gf_heavy_gatling_wing_pack, gf_gatling_shield_cannon, gf_knight_tower_shield).",
       "packColors": {
         "primary": 4157112,
@@ -8389,9 +8373,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9837
-      },
-      "glbSha256": "8df302c821b78a20b2475d24e5d905fb3ba25a9cf91bceb4ec3869ed8b7cd6db",
-      "glbSizeBytes": 2132676
+      }
     },
     {
       "id": "unit_tr11_phantom",
@@ -8405,16 +8387,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.4 m (163 Smooth CAD Nodes)",
+      "heightStr": "18.4 m (162 Smooth CAD Nodes)",
       "massKg": 25600,
       "reactorKw": 3630,
       "baseThrust": 59700,
       "dorsalZ": -16.2,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr11_phantom.glb?v=d08a043b",
-      "glbUrl": "./assets/mecha/models/units/unit_tr11_phantom.glb?v=286b41c4",
-      "sha256": "286b41c4c32c284dcba82090bcf271c3ff594e38ca9f73a12a35981425f49bb2",
-      "fileSizeBytes": 2033720,
+      "glbPath": "models/units/unit_tr11_phantom.glb?v=262e6652",
+      "glbUrl": "./assets/mecha/models/units/unit_tr11_phantom.glb?v=262e6652",
+      "sha256": "262e6652b2391752c2e1ccd5f991fc735897e4e12f045aa4f995d6f21877bc8b",
+      "fileSizeBytes": 2046600,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.4m Visch Donahue Desert Reconnaissance Gouf with Twin Curved Horns, Dorsal Recon Radome & Long-Range Twin Tanks synthesized deterministically in Python (gf_swept_blade_ace, gf_twin_curved_horns, gf_compact_duelist_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 10463376,
@@ -8772,9 +8754,7 @@
         "stockMelee": true,
         "stockHasShield": true,
         "powerBudget": 0.9834
-      },
-      "glbSha256": "d08a043bd6990423af5e3e12be2d17af8e6a22c6e271fbc040d3d0861bbe5d99",
-      "glbSizeBytes": 2055352
+      }
     },
     {
       "id": "unit_tr12_falcon_12",
@@ -8788,16 +8768,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.8 m (158 Smooth CAD Nodes)",
+      "heightStr": "18.8 m (157 Smooth CAD Nodes)",
       "massKg": 26700,
       "reactorKw": 3800,
       "baseThrust": 63900,
-      "dorsalZ": -16.54,
+      "dorsalZ": -15.94,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr12_falcon_12.glb?v=0cf07b75",
-      "glbUrl": "./assets/mecha/models/units/unit_tr12_falcon_12.glb?v=890c5cb2",
-      "sha256": "890c5cb2e2941dbc9ead07b8802cd5c349e42e0a42aa0e277496afdda81ce1a2",
-      "fileSizeBytes": 1925108,
+      "glbPath": "models/units/unit_tr12_falcon_12.glb?v=79f756af",
+      "glbUrl": "./assets/mecha/models/units/unit_tr12_falcon_12.glb?v=79f756af",
+      "sha256": "79f756afc113c7b6cc4c0d476b1dda171283f5ae71f81624b35aa96a485aeccc",
+      "fileSizeBytes": 1973972,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.8m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-12) synthesized deterministically in Python (gf_swept_blade_ace, gf_twin_curved_horns, gf_twin_boost_fin_pack, gf_gatling_shield_cannon, gf_buckler_spike_shield).",
       "packColors": {
         "primary": 8297664,
@@ -8809,142 +8789,142 @@
       },
       "rigManifest": {
         "rSign": -1.0,
-        "normalization_scale": 0.8683,
-        "raw_height_mm": 209.09,
+        "normalization_scale": 0.902,
+        "raw_height_mm": 201.27,
         "has_bell_skirt": true,
         "mono_eye": {
           "centerMm": [
             0.0,
-            176.75,
-            11.26
+            170.13,
+            10.84
           ],
           "sweepDeg": 24.0
         },
         "joint_pivots_mm": {
           "pelvis": [
             0.0,
-            104.57,
-            0.23
+            100.65,
+            0.22
           ],
           "abdomen": [
             0.0,
-            120.63,
-            -0.21
+            116.12,
+            -0.2
           ],
           "torso": [
             0.0,
-            155.22,
+            149.41,
             0.0
           ],
           "neck": [
             0.0,
-            166.72,
-            -0.56
+            160.48,
+            -0.54
           ],
           "head": [
             0.0,
-            164.05,
-            -0.42
+            157.91,
+            -0.4
           ],
           "clavicleR": [
-            -24.14,
-            157.13,
-            -0.45
+            -23.23,
+            151.25,
+            -0.43
           ],
           "clavicleL": [
-            24.14,
-            157.13,
-            -0.45
+            23.23,
+            151.25,
+            -0.43
           ],
           "armR": [
-            -24.14,
-            157.13,
-            -0.45
+            -23.23,
+            151.25,
+            -0.43
           ],
           "armL": [
-            24.14,
-            157.13,
-            -0.45
+            23.23,
+            151.25,
+            -0.43
           ],
           "forearmR": [
-            -36.05,
-            126.71,
-            1.57
+            -34.7,
+            121.97,
+            1.51
           ],
           "forearmL": [
-            36.05,
-            126.71,
-            1.57
+            34.7,
+            121.97,
+            1.51
           ],
           "handR": [
-            -40.51,
-            101.92,
-            8.56
+            -39.0,
+            98.11,
+            8.24
           ],
           "handL": [
-            40.51,
-            101.92,
-            8.56
+            39.0,
+            98.11,
+            8.24
           ],
           "skirtFrontR": [
-            -14.84,
-            136.08,
-            13.01
+            -14.28,
+            130.97,
+            12.52
           ],
           "skirtFrontL": [
-            14.84,
-            136.08,
-            13.01
+            14.28,
+            130.97,
+            12.52
           ],
           "skirtSideR": [
-            -21.46,
-            135.48,
+            -20.65,
+            130.37,
             0.0
           ],
           "skirtSideL": [
-            21.46,
-            135.48,
+            20.65,
+            130.37,
             0.0
           ],
           "skirtRearR": [
-            -14.84,
-            136.08,
-            -13.01
+            -14.28,
+            130.97,
+            -12.52
           ],
           "skirtRearL": [
-            14.84,
-            136.08,
-            -13.01
+            14.28,
+            130.97,
+            -12.52
           ],
           "legR": [
-            -16.36,
-            102.94,
-            0.45
+            -15.74,
+            99.08,
+            0.43
           ],
           "legL": [
-            16.36,
-            102.94,
-            0.45
+            15.74,
+            99.08,
+            0.43
           ],
           "shinR": [
-            -20.59,
-            65.92,
-            0.52
+            -19.82,
+            63.45,
+            0.5
           ],
           "shinL": [
-            20.59,
-            65.92,
-            0.52
+            19.82,
+            63.45,
+            0.5
           ],
           "footR": [
-            -26.58,
-            14.91,
-            0.52
+            -25.59,
+            14.36,
+            0.5
           ],
           "footL": [
-            26.58,
-            14.91,
-            0.52
+            25.59,
+            14.36,
+            0.5
           ]
         },
         "detach_groups": {
@@ -8992,7 +8972,7 @@
           "head_sensor": {
             "worldPos": [
               0.0,
-              183.39,
+              176.53,
               0.0
             ],
             "rot": [
@@ -9000,115 +8980,115 @@
               0.0,
               0.0
             ],
-            "scale": 1.278,
-            "headEarOuterX": 11.95
+            "scale": 1.23,
+            "headEarOuterX": 11.5
           },
           "chest_armor": {
             "worldPos": [
               0.0,
-              152.6,
-              21.19
+              146.89,
+              20.39
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.244,
+            "scale": 1.197,
             "upperBevelDeg": 42.0
           },
           "dorsal_pack": {
             "worldPos": [
               0.0,
-              152.6,
-              -16.54
+              146.89,
+              -15.94
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.484,
-            "waistTopY": 136.48,
+            "scale": 1.428,
+            "waistTopY": 131.37,
             "minBellClearanceMm": 1.8
           },
           "shoulder_pods": {
             "worldPos": [
               0.0,
-              168.92,
+              162.59,
               0.0
             ],
-            "scale": 1.438,
+            "scale": 1.384,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 174.07,
+              "y": 167.56,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 174.07,
+              "y": 167.56,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 33.81,
-              "tpY": 160.27,
+              "tpX": 32.55,
+              "tpY": 154.27,
               "tpZ": 0.0,
-              "rX": 23.09,
-              "rY": 19.74,
-              "rZ": 24.36
+              "rX": 22.22,
+              "rY": 19.0,
+              "rZ": 23.44
             },
-            "solidWallX": 54.32,
-            "minInnerAbsX": 34.81,
+            "solidWallX": 52.28,
+            "minInnerAbsX": 33.51,
             "hornExclusionBoxes": []
           },
           "aux_weapon": {
             "worldPos": [
-              -41.0,
-              97.3,
-              10.78
+              -39.46,
+              93.66,
+              10.38
             ],
             "rot": [
               0.76,
               0.0,
               0.0
             ],
-            "scale": 1.221
+            "scale": 1.176
           },
           "aux_shield": {
             "worldPos": [
-              45.85,
-              114.27,
-              5.42
+              44.07,
+              109.99,
+              5.29
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.552
+            "scale": 1.494
           },
           "waist_ordnance": {
             "worldPos": [
               0.0,
-              137.16,
-              2.97
+              132.03,
+              2.86
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.438
+            "scale": 1.384
           },
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              36.08,
+              34.73,
               -1.0
             ],
-            "scale": 1.415,
-            "wallX": 42.43,
-            "wallZ": -2.05,
+            "scale": 1.362,
+            "wallX": 40.84,
+            "wallZ": -1.98,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -9150,9 +9130,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9829
-      },
-      "glbSha256": "0cf07b753d5e69305654aca80cb4abc43ccf3364c30170d790a972b97c7af7fa",
-      "glbSizeBytes": 1934400
+      }
     },
     {
       "id": "unit_tr13_paladin_13",
@@ -9166,16 +9144,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.7 m (166 Smooth CAD Nodes)",
-      "massKg": 26400,
-      "reactorKw": 3750,
-      "baseThrust": 62600,
-      "dorsalZ": -16.43,
+      "heightStr": "18.7 m (165 Smooth CAD Nodes)",
+      "massKg": 26500,
+      "reactorKw": 3760,
+      "baseThrust": 62800,
+      "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr13_paladin_13.glb?v=7d934798",
-      "glbUrl": "./assets/mecha/models/units/unit_tr13_paladin_13.glb?v=e722ceb2",
-      "sha256": "e722ceb21763c4b95022d9086f1c680adabf572c04fede19ffacff3215239fdb",
-      "fileSizeBytes": 2009476,
+      "glbPath": "models/units/unit_tr13_paladin_13.glb?v=86f160ca",
+      "glbUrl": "./assets/mecha/models/units/unit_tr13_paladin_13.glb?v=86f160ca",
+      "sha256": "86f160ca1173d328d5e7d5ee61d5eadef9e697919053df275eb7b81eb7c44b14",
+      "fileSizeBytes": 2011552,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.7m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-13) synthesized deterministically in Python (gf_swept_blade_ace, gf_aero_flight_pauldrons, gf_twin_boost_fin_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 11876408,
@@ -9187,142 +9165,142 @@
       },
       "rigManifest": {
         "rSign": -1.0,
-        "normalization_scale": 0.8738,
-        "raw_height_mm": 207.77,
+        "normalization_scale": 0.9068,
+        "raw_height_mm": 200.2,
         "has_bell_skirt": true,
         "mono_eye": {
           "centerMm": [
             0.0,
-            175.63,
-            11.19
+            169.23,
+            10.78
           ],
           "sweepDeg": 24.0
         },
         "joint_pivots_mm": {
           "pelvis": [
             0.0,
-            103.9,
+            100.12,
             0.22
           ],
           "abdomen": [
             0.0,
-            119.87,
-            -0.21
+            115.5,
+            -0.2
           ],
           "torso": [
             0.0,
-            154.24,
+            148.62,
             0.0
           ],
           "neck": [
             0.0,
-            165.66,
-            -0.56
+            159.63,
+            -0.54
           ],
           "head": [
             0.0,
-            163.02,
-            -0.42
+            157.08,
+            -0.4
           ],
           "clavicleR": [
-            -23.99,
-            156.14,
-            -0.44
+            -23.11,
+            150.45,
+            -0.43
           ],
           "clavicleL": [
-            23.99,
-            156.14,
-            -0.44
+            23.11,
+            150.45,
+            -0.43
           ],
           "armR": [
-            -23.99,
-            156.14,
-            -0.44
+            -23.11,
+            150.45,
+            -0.43
           ],
           "armL": [
-            23.99,
-            156.14,
-            -0.44
+            23.11,
+            150.45,
+            -0.43
           ],
           "forearmR": [
-            -35.82,
-            125.91,
-            1.56
+            -34.51,
+            121.33,
+            1.5
           ],
           "forearmL": [
-            35.82,
-            125.91,
-            1.56
+            34.51,
+            121.33,
+            1.5
           ],
           "handR": [
-            -40.26,
-            101.28,
-            8.51
+            -38.79,
+            97.59,
+            8.2
           ],
           "handL": [
-            40.26,
-            101.28,
-            8.51
+            38.79,
+            97.59,
+            8.2
           ],
           "skirtFrontR": [
-            -14.74,
-            135.22,
-            12.93
+            -14.21,
+            130.28,
+            12.46
           ],
           "skirtFrontL": [
-            14.74,
-            135.22,
-            12.93
+            14.21,
+            130.28,
+            12.46
           ],
           "skirtSideR": [
-            -21.32,
-            134.62,
+            -20.54,
+            129.68,
             0.0
           ],
           "skirtSideL": [
-            21.32,
-            134.62,
+            20.54,
+            129.68,
             0.0
           ],
           "skirtRearR": [
-            -14.74,
-            135.22,
-            -12.93
+            -14.21,
+            130.28,
+            -12.46
           ],
           "skirtRearL": [
-            14.74,
-            135.22,
-            -12.93
+            14.21,
+            130.28,
+            -12.46
           ],
           "legR": [
-            -16.25,
-            102.29,
-            0.45
+            -15.66,
+            98.56,
+            0.43
           ],
           "legL": [
-            16.25,
-            102.29,
-            0.45
+            15.66,
+            98.56,
+            0.43
           ],
           "shinR": [
-            -20.46,
-            65.51,
-            0.52
+            -19.71,
+            63.12,
+            0.5
           ],
           "shinL": [
-            20.46,
-            65.51,
-            0.52
+            19.71,
+            63.12,
+            0.5
           ],
           "footR": [
-            -26.42,
-            14.82,
-            0.52
+            -25.45,
+            14.28,
+            0.5
           ],
           "footL": [
-            26.42,
-            14.82,
-            0.52
+            25.45,
+            14.28,
+            0.5
           ]
         },
         "detach_groups": {
@@ -9372,7 +9350,7 @@
           "head_sensor": {
             "worldPos": [
               0.0,
-              182.24,
+              175.6,
               0.0
             ],
             "rot": [
@@ -9380,115 +9358,115 @@
               0.0,
               0.0
             ],
-            "scale": 1.27,
-            "headEarOuterX": 11.87
+            "scale": 1.224,
+            "headEarOuterX": 11.44
           },
           "chest_armor": {
             "worldPos": [
               0.0,
-              151.64,
-              21.05
+              146.12,
+              20.29
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.236,
+            "scale": 1.191,
             "upperBevelDeg": 42.0
           },
           "dorsal_pack": {
             "worldPos": [
               0.0,
-              151.64,
-              -16.43
+              146.12,
+              -15.85
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.474,
-            "waistTopY": 135.62,
+            "scale": 1.421,
+            "waistTopY": 130.68,
             "minBellClearanceMm": 1.8
           },
           "shoulder_pods": {
             "worldPos": [
               0.0,
-              167.85,
+              161.74,
               0.0
             ],
-            "scale": 1.429,
+            "scale": 1.377,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 173.51,
+              "y": 171.61,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 173.51,
+              "y": 171.61,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 33.6,
-              "tpY": 159.52,
+              "tpX": 32.38,
+              "tpY": 155.92,
               "tpZ": 0.0,
-              "rX": 22.94,
-              "rY": 19.88,
-              "rZ": 24.2
+              "rX": 22.1,
+              "rY": 21.37,
+              "rZ": 23.32
             },
-            "solidWallX": 53.95,
-            "minInnerAbsX": 34.59,
+            "solidWallX": 51.53,
+            "minInnerAbsX": 33.33,
             "hornExclusionBoxes": []
           },
           "aux_weapon": {
             "worldPos": [
-              -40.74,
-              96.69,
-              10.71
+              -39.25,
+              93.17,
+              10.32
             ],
             "rot": [
               0.76,
               0.0,
               0.0
             ],
-            "scale": 1.214
+            "scale": 1.169
           },
           "aux_shield": {
             "worldPos": [
-              45.55,
-              113.55,
-              5.4
+              43.83,
+              109.41,
+              5.27
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.542
+            "scale": 1.486
           },
           "waist_ordnance": {
             "worldPos": [
               0.0,
-              136.3,
-              2.95
+              131.33,
+              2.84
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.429
+            "scale": 1.377
           },
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              35.86,
+              34.55,
               -1.0
             ],
-            "scale": 1.406,
-            "wallX": 42.16,
-            "wallZ": -2.04,
+            "scale": 1.355,
+            "wallX": 40.63,
+            "wallZ": -1.97,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -9516,7 +9494,7 @@
         ],
         "hp": 24700,
         "firepower": 1.008,
-        "speed": 0.997,
+        "speed": 0.996,
         "blockMitigation": 0.552,
         "evadeChance": 0.138,
         "critBonus": 0.055,
@@ -9529,10 +9507,8 @@
         "stockWeaponType": "melee",
         "stockMelee": true,
         "stockHasShield": true,
-        "powerBudget": 0.9835
-      },
-      "glbSha256": "7d934798df96958abe64871eb01b2ada144c27d52f6055df4e280d2216caae9b",
-      "glbSizeBytes": 1986528
+        "powerBudget": 0.9833
+      }
     },
     {
       "id": "unit_tr14_saber_14",
