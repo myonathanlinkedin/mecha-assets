@@ -1172,10 +1172,10 @@
       "baseThrust": 66000,
       "dorsalZ": -11.9,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx05_seraph.glb?v=987f4c1d",
-      "glbUrl": "./assets/mecha/models/units/unit_vx05_seraph.glb?v=39c4294a",
-      "sha256": "39c4294a7c3e014cdb30fc94e2f07c9fb4b8fc9e7186f4d6adc5c4bfd05a3d63",
-      "fileSizeBytes": 2739852,
+      "glbPath": "models/units/unit_vx05_seraph.glb?v=74031e9d",
+      "glbUrl": "./assets/mecha/models/units/unit_vx05_seraph.glb?v=74031e9d",
+      "sha256": "74031e9d6cd46c9b896c2ebc9096c5a63e2c04a8ae68c999499fef42dbb5bbf5",
+      "fileSizeBytes": 2762968,
       "desc": "Pure Vanguard-lineage 19.0m X-Wing Orbital Superiority Beam-Halberd & Forearm-Railgun Ace synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_awacs_crown_crest, vx_high_collar_command, vx_layered_knight_pauldron, vx_xwing_quad_fin_pack, vx_beam_halberd_axe, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 13883359,
@@ -1248,14 +1248,14 @@
             -0.0
           ],
           "handR": [
-            -33.05,
-            101.6,
-            5.84
+            -32.97,
+            101.63,
+            5.73
           ],
           "handL": [
-            33.05,
-            101.6,
-            5.84
+            32.97,
+            101.63,
+            5.73
           ],
           "skirtFrontR": [
             -13.99,
@@ -1534,9 +1534,7 @@
         "stockMelee": true,
         "stockHasShield": false,
         "powerBudget": 0.9813
-      },
-      "glbSha256": "987f4c1d6f82470eeed7f0b28d5311dcb8f40faaa5029f9ec43a173aedcd3d5f",
-      "glbSizeBytes": 2750432
+      }
     },
     {
       "id": "unit_vx06_sentinel",
@@ -2712,10 +2710,10 @@
       "baseThrust": 57600,
       "dorsalZ": -11.42,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx09_hyperion.glb?v=92fb2d7a",
-      "glbUrl": "./assets/mecha/models/units/unit_vx09_hyperion.glb?v=7f3047b6",
-      "sha256": "7f3047b6862532233f164243fa0654e92c155fa336af7c5f94c9636d55a4ee28",
-      "fileSizeBytes": 2728888,
+      "glbPath": "models/units/unit_vx09_hyperion.glb?v=0c197d82",
+      "glbUrl": "./assets/mecha/models/units/unit_vx09_hyperion.glb?v=0c197d82",
+      "sha256": "0c197d82cb65e22bf4b805393ae4ca7dde895d3983cccebcc948b7708dd4cfbc",
+      "fileSizeBytes": 2752180,
       "desc": "Pure Vanguard-lineage 18.2m Stealth Low-Delta Drop-Binder Greatsword & Forearm-Railgun Ace synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_visor_sniper_gm, vx_split_intake_striker, vx_chamfer_block_std, vx_stealth_delta_cloak_pack, vx_anti_ship_greatsword, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 13818080,
@@ -2788,14 +2786,14 @@
             -0.0
           ],
           "handR": [
-            -31.66,
-            97.34,
-            5.59
+            -31.58,
+            97.37,
+            5.5
           ],
           "handL": [
-            31.66,
-            97.34,
-            5.59
+            31.58,
+            97.37,
+            5.5
           ],
           "skirtFrontR": [
             -13.27,
@@ -3072,9 +3070,7 @@
         "stockMelee": true,
         "stockHasShield": false,
         "powerBudget": 0.9841
-      },
-      "glbSha256": "92fb2d7adb13e43eaab34ff623264fca14b0627ad193f03ebdede22cc68df9c3",
-      "glbSizeBytes": 2739536
+      }
     },
     {
       "id": "unit_vx10_eclipse",
@@ -5003,10 +4999,10 @@
       "baseThrust": 61800,
       "dorsalZ": -16.5,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr08_dune.glb?v=4af70b1a",
-      "glbUrl": "./assets/mecha/models/units/unit_kr08_dune.glb?v=4af70b1a",
-      "sha256": "4af70b1ad7612fcff395ee3cbfb465463d2d103cbd7b60c482a71ceb3ffeff73",
-      "fileSizeBytes": 1991356,
+      "glbPath": "models/units/unit_kr08_dune.glb?v=dec2fa2e",
+      "glbUrl": "./assets/mecha/models/units/unit_kr08_dune.glb?v=dec2fa2e",
+      "sha256": "dec2fa2ebf182dfb0b33b63007769560a2325e16d1dd80a487343917a5e0af1a",
+      "fileSizeBytes": 1986992,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.6m Heavy Artillery Desert Zaku with Twin Spike Domes, Over-Shoulder Siege Cannons & Anti-Ship Rifle synthesized deterministically in Python (zk_recon_tri_sensor, zk_twin_spike_domes, zk_siege_cannon_fuel_pack, zk_long_anti_ship_rifle, zk_heavy_twin_heat_axe).",
       "packColors": {
         "primary": 12757628,
@@ -6133,10 +6129,10 @@
       "baseThrust": 55500,
       "dorsalZ": -15.99,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr11_wolf_11.glb?v=7f3e7549",
-      "glbUrl": "./assets/mecha/models/units/unit_kr11_wolf_11.glb?v=7f3e7549",
-      "sha256": "7f3e7549b8d3c5116186d9d19e9d84fe59a8f174db4e33c9ff1788b42b317c75",
-      "fileSizeBytes": 1888320,
+      "glbPath": "models/units/unit_kr11_wolf_11.glb?v=0413aa31",
+      "glbUrl": "./assets/mecha/models/units/unit_kr11_wolf_11.glb?v=0413aa31",
+      "sha256": "0413aa316ea1624bcf196e453b7345af66c17061b7c1e8f2f090f174c62ee39e",
+      "fileSizeBytes": 1883900,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.0m Autonomous KR-06 IRONCLAD (Pure Zaku Lineage) Procedural Variant (KR-11) synthesized deterministically in Python (zk_commander_blade_fin, zk_twin_spike_domes, zk_radome_wing_pack, zk_giant_bazooka_280mm, zk_crescent_heat_hawk).",
       "packColors": {
         "primary": 13200235,
@@ -6887,10 +6883,10 @@
       "baseThrust": 57600,
       "dorsalZ": -16.16,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr13_raider_13.glb?v=9cb36133",
-      "glbUrl": "./assets/mecha/models/units/unit_kr13_raider_13.glb?v=9cb36133",
-      "sha256": "9cb361339cd4980ed11ec57982b90691af9cc11b72961eabe8d34d7011808ad1",
-      "fileSizeBytes": 2020656,
+      "glbPath": "models/units/unit_kr13_raider_13.glb?v=f3f56c2e",
+      "glbUrl": "./assets/mecha/models/units/unit_kr13_raider_13.glb?v=f3f56c2e",
+      "sha256": "f3f56c2e3360da3b2014338823c96761551e02d4a7960ac46519255d2a63ddc0",
+      "fileSizeBytes": 2036884,
       "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.2m Autonomous KR-06 IRONCLAD (Pure Zaku Lineage) Procedural Variant (KR-13) synthesized deterministically in Python (zk_commander_blade_fin, zk_twin_spike_domes, zk_compact_twin_bell, zk_drum_mg_120mm, zk_spiked_knuckle_shield).",
       "packColors": {
         "primary": 12757628,
@@ -7253,16 +7249,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.8 m (162 Smooth CAD Nodes)",
+      "heightStr": "18.8 m (164 Smooth CAD Nodes)",
       "massKg": 26700,
       "reactorKw": 3800,
       "baseThrust": 63900,
       "dorsalZ": -16.54,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr08_tempest.glb?v=3e7b6de2",
-      "glbUrl": "./assets/mecha/models/units/unit_tr08_tempest.glb?v=3e7b6de2",
-      "sha256": "3e7b6de2c3e4824c7adcd44ba079abeb3a9cc017e39a94618f77dee711df54f8",
-      "fileSizeBytes": 1970988,
+      "glbPath": "models/units/unit_tr08_tempest.glb?v=79b710de",
+      "glbUrl": "./assets/mecha/models/units/unit_tr08_tempest.glb?v=79b710de",
+      "sha256": "79b710de5a482f99bb192ab9b16aa536b012f2a0542e077f3e43bda11840df1b",
+      "fileSizeBytes": 2054988,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.8m Gouf Flight-Type Swept-Wing Sky Ace with Molten Heat Saber & Twin-Gatling Tower Shield synthesized deterministically in Python (gf_flight_command_crest, gf_aero_flight_pauldrons, gf_swept_flight_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 8297664,
@@ -7508,23 +7504,23 @@
             "scale": 1.46,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 179.13,
+              "y": 180.22,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 179.13,
+              "y": 180.22,
               "z": 0.0
             },
             "shoulderDome": {
               "tpX": 33.81,
-              "tpY": 162.84,
+              "tpY": 163.38,
               "tpZ": 0.0,
               "rX": 23.09,
-              "rY": 22.32,
+              "rY": 22.86,
               "rZ": 24.36
             },
-            "solidWallX": 53.81,
+            "solidWallX": 53.72,
             "minInnerAbsX": 34.98,
             "hornExclusionBoxes": []
           },
@@ -7637,10 +7633,10 @@
       "baseThrust": 68100,
       "dorsalZ": -16.88,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr09_berserker.glb?v=8c04f5f9",
-      "glbUrl": "./assets/mecha/models/units/unit_tr09_berserker.glb?v=8c04f5f9",
-      "sha256": "8c04f5f91a104e0abb90b6390759b58c33d95caa544daf544cd1558dfa429ddd",
-      "fileSizeBytes": 2059556,
+      "glbPath": "models/units/unit_tr09_berserker.glb?v=80abdc76",
+      "glbUrl": "./assets/mecha/models/units/unit_tr09_berserker.glb?v=80abdc76",
+      "sha256": "80abdc76ce4b64c99ed01c86ac46318bead518af4d91b473b76588a249590b05",
+      "fileSizeBytes": 2054716,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 19.2m Heavy Duelist Gouf Custom with Dual Antlers, Triple-Spike Pauldrons, Twin Heat Blade & Spiked Buckler synthesized deterministically in Python (gf_dual_swept_antlers, gf_triple_swept_spikes, gf_twin_boost_fin_pack, gf_twin_heat_blade, gf_buckler_spike_shield).",
       "packColors": {
         "primary": 11876408,
@@ -7898,7 +7894,7 @@
               "rY": 20.16,
               "rZ": 24.88
             },
-            "solidWallX": 54.21,
+            "solidWallX": 54.18,
             "minInnerAbsX": 35.23,
             "hornExclusionBoxes": []
           },
@@ -8011,10 +8007,10 @@
       "baseThrust": 55500,
       "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr10_gatling.glb?v=cb66b133",
-      "glbUrl": "./assets/mecha/models/units/unit_tr10_gatling.glb?v=cb66b133",
-      "sha256": "cb66b133365ee85f46466617e51131f54019a9c0bd8b4cc62542f15e9b234fd4",
-      "fileSizeBytes": 2222904,
+      "glbPath": "models/units/unit_tr10_gatling.glb?v=e1ccdd82",
+      "glbUrl": "./assets/mecha/models/units/unit_tr10_gatling.glb?v=e1ccdd82",
+      "sha256": "e1ccdd82a08244dcd0ad06f4b6b4e39093dc93c1c6f3736ef4e9402106c20982",
+      "fileSizeBytes": 2218072,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.0m Gouf Custom Heavy Suppressive Ace with Triple-Spike Pauldrons, 3-Barrel Gatling & Twin Ammo-Drum Pack synthesized deterministically in Python (gf_swept_blade_ace, gf_triple_swept_spikes, gf_heavy_gatling_wing_pack, gf_gatling_shield_cannon, gf_knight_tower_shield).",
       "packColors": {
         "primary": 4157112,
@@ -8280,7 +8276,7 @@
               "rY": 18.9,
               "rZ": 23.32
             },
-            "solidWallX": 50.82,
+            "solidWallX": 50.79,
             "minInnerAbsX": 33.33,
             "hornExclusionBoxes": []
           },
@@ -8393,10 +8389,10 @@
       "baseThrust": 59700,
       "dorsalZ": -16.2,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr11_phantom.glb?v=e79e731c",
-      "glbUrl": "./assets/mecha/models/units/unit_tr11_phantom.glb?v=e79e731c",
-      "sha256": "e79e731c6b1eb31ba2b2199019e8a7d815601f9fe335a3d2e750bebac826c482",
-      "fileSizeBytes": 2046600,
+      "glbPath": "models/units/unit_tr11_phantom.glb?v=94dab1ea",
+      "glbUrl": "./assets/mecha/models/units/unit_tr11_phantom.glb?v=94dab1ea",
+      "sha256": "94dab1ea9d463f79317024159aeb99bc0ce0438113c41263b450a418eb7c7734",
+      "fileSizeBytes": 2047052,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.4m Visch Donahue Desert Reconnaissance Gouf with Twin Curved Horns, Dorsal Recon Radome & Long-Range Twin Tanks synthesized deterministically in Python (gf_swept_blade_ace, gf_twin_curved_horns, gf_compact_duelist_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 10463376,
@@ -8774,10 +8770,10 @@
       "baseThrust": 63900,
       "dorsalZ": -15.94,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr12_falcon_12.glb?v=79f756af",
-      "glbUrl": "./assets/mecha/models/units/unit_tr12_falcon_12.glb?v=79f756af",
-      "sha256": "79f756afc113c7b6cc4c0d476b1dda171283f5ae71f81624b35aa96a485aeccc",
-      "fileSizeBytes": 1973972,
+      "glbPath": "models/units/unit_tr12_falcon_12.glb?v=fdc1a63b",
+      "glbUrl": "./assets/mecha/models/units/unit_tr12_falcon_12.glb?v=fdc1a63b",
+      "sha256": "fdc1a63bd5159a443febf9cbf2de64ba78f26e3e963042d0af169bdb11ea70e8",
+      "fileSizeBytes": 1974404,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.8m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-12) synthesized deterministically in Python (gf_swept_blade_ace, gf_twin_curved_horns, gf_twin_boost_fin_pack, gf_gatling_shield_cannon, gf_buckler_spike_shield).",
       "packColors": {
         "primary": 8297664,
@@ -9144,16 +9140,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.7 m (165 Smooth CAD Nodes)",
+      "heightStr": "18.7 m (163 Smooth CAD Nodes)",
       "massKg": 26500,
       "reactorKw": 3760,
       "baseThrust": 62800,
       "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr13_paladin_13.glb?v=45e9bbb2",
-      "glbUrl": "./assets/mecha/models/units/unit_tr13_paladin_13.glb?v=45e9bbb2",
-      "sha256": "45e9bbb281f767877450c0672d1a8e013a3c9ec03232055ed96534119c7774af",
-      "fileSizeBytes": 2011548,
+      "glbPath": "models/units/unit_tr13_paladin_13.glb?v=8ffd288a",
+      "glbUrl": "./assets/mecha/models/units/unit_tr13_paladin_13.glb?v=8ffd288a",
+      "sha256": "8ffd288a54d2086e12743c9a16b4b02a791b6289395d4f5c9ed1942276db3c4a",
+      "fileSizeBytes": 2048020,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.7m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-13) synthesized deterministically in Python (gf_swept_blade_ace, gf_aero_flight_pauldrons, gf_twin_boost_fin_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 11876408,
@@ -9399,23 +9395,23 @@
             "scale": 1.377,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 171.61,
+              "y": 172.64,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 171.61,
+              "y": 172.64,
               "z": 0.0
             },
             "shoulderDome": {
               "tpX": 32.38,
-              "tpY": 155.92,
+              "tpY": 156.44,
               "tpZ": 0.0,
               "rX": 22.1,
-              "rY": 21.37,
+              "rY": 21.89,
               "rZ": 23.32
             },
-            "solidWallX": 51.53,
+            "solidWallX": 51.44,
             "minInnerAbsX": 33.33,
             "hornExclusionBoxes": []
           },
@@ -9522,16 +9518,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.7 m (165 Smooth CAD Nodes)",
+      "heightStr": "18.7 m (167 Smooth CAD Nodes)",
       "massKg": 26500,
       "reactorKw": 3760,
       "baseThrust": 62800,
       "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr14_saber_14.glb?v=d7b84217",
-      "glbUrl": "./assets/mecha/models/units/unit_tr14_saber_14.glb?v=d7b84217",
-      "sha256": "d7b84217d9324704eb1016808eb3e46f7b508e29895083a1082bfb9ef884d70e",
-      "fileSizeBytes": 2048500,
+      "glbPath": "models/units/unit_tr14_saber_14.glb?v=192352d4",
+      "glbUrl": "./assets/mecha/models/units/unit_tr14_saber_14.glb?v=192352d4",
+      "sha256": "192352d4246f259c2332dbb14bfa61d50951c23aff01d309998857324f220cc1",
+      "fileSizeBytes": 2132420,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.7m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-14) synthesized deterministically in Python (gf_dual_swept_antlers, gf_aero_flight_pauldrons, gf_compact_duelist_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 10463376,
@@ -9780,23 +9776,23 @@
             "scale": 1.336,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 171.77,
+              "y": 172.81,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 171.77,
+              "y": 172.81,
               "z": 0.0
             },
             "shoulderDome": {
               "tpX": 32.38,
-              "tpY": 155.92,
+              "tpY": 156.44,
               "tpZ": 0.0,
               "rX": 22.1,
-              "rY": 21.37,
+              "rY": 21.89,
               "rZ": 23.32
             },
-            "solidWallX": 51.58,
+            "solidWallX": 51.47,
             "minInnerAbsX": 33.03,
             "hornExclusionBoxes": []
           },
