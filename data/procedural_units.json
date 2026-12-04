@@ -20,7 +20,7 @@
       "baseThrust": 63900,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx02_paladin.glb?v=dda90c52",
+      "glbPath": "models/units/unit_vx02_paladin.glb?v=3d426d57",
       "glbUrl": "./assets/mecha/models/units/unit_vx02_paladin.glb?v=dda90c52",
       "sha256": "dda90c522b21918f7e9646edcc5c7a38c1366eb896fe8f23e9536c29829a0bfb",
       "fileSizeBytes": 2683748,
@@ -381,7 +381,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9829
-      }
+      },
+      "glbSha256": "3d426d575a4e777c98f40a73f56203c74a08c909fe9175e70ce26ef0dcb7d9f0",
+      "glbSizeBytes": 2668464
     },
     {
       "id": "unit_vx03_valkyrie",
@@ -401,7 +403,7 @@
       "baseThrust": 61800,
       "dorsalZ": -11.66,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx03_valkyrie.glb?v=33f00443",
+      "glbPath": "models/units/unit_vx03_valkyrie.glb?v=e6f70810",
       "glbUrl": "./assets/mecha/models/units/unit_vx03_valkyrie.glb?v=33f00443",
       "sha256": "33f00443cb5a8051065aa7e219d6e51db5d88cee2f668302ab77aa9a3cc7cf0d",
       "fileSizeBytes": 2667556,
@@ -761,7 +763,9 @@
         "stockMelee": true,
         "stockHasShield": true,
         "powerBudget": 0.9824
-      }
+      },
+      "glbSha256": "e6f70810c58b3b38dfc2d15da7871cea26ff8d4d32d840ba630dc4e141e34578",
+      "glbSizeBytes": 2661140
     },
     {
       "id": "unit_vx04_bastion",
@@ -781,7 +785,7 @@
       "baseThrust": 70200,
       "dorsalZ": -12.14,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx04_bastion.glb?v=868f6454",
+      "glbPath": "models/units/unit_vx04_bastion.glb?v=309eeae2",
       "glbUrl": "./assets/mecha/models/units/unit_vx04_bastion.glb?v=868f6454",
       "sha256": "868f645411e8ff73c770db7a9f831a22c70fcdeb8d3508b472cbe497c1a5517e",
       "fileSizeBytes": 2991512,
@@ -1146,7 +1150,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9798
-      }
+      },
+      "glbSha256": "309eeae237392e9bdc4f65bf59c951775cd52d86096cd4cfca43b986007254b2",
+      "glbSizeBytes": 2976232
     },
     {
       "id": "unit_vx05_seraph",
@@ -1166,7 +1172,7 @@
       "baseThrust": 66000,
       "dorsalZ": -11.9,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx05_seraph.glb?v=39c4294a",
+      "glbPath": "models/units/unit_vx05_seraph.glb?v=987f4c1d",
       "glbUrl": "./assets/mecha/models/units/unit_vx05_seraph.glb?v=39c4294a",
       "sha256": "39c4294a7c3e014cdb30fc94e2f07c9fb4b8fc9e7186f4d6adc5c4bfd05a3d63",
       "fileSizeBytes": 2739852,
@@ -1528,7 +1534,9 @@
         "stockMelee": true,
         "stockHasShield": false,
         "powerBudget": 0.9813
-      }
+      },
+      "glbSha256": "987f4c1d6f82470eeed7f0b28d5311dcb8f40faaa5029f9ec43a173aedcd3d5f",
+      "glbSizeBytes": 2750432
     },
     {
       "id": "unit_vx06_sentinel",
@@ -1548,7 +1556,7 @@
       "baseThrust": 59700,
       "dorsalZ": -11.54,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx06_sentinel.glb?v=59bbdd10",
+      "glbPath": "models/units/unit_vx06_sentinel.glb?v=2df59d75",
       "glbUrl": "./assets/mecha/models/units/unit_vx06_sentinel.glb?v=59bbdd10",
       "sha256": "59bbdd10cd83f0c083e40b806529d336a346650081e95dd50122db87fe786396",
       "fileSizeBytes": 2841352,
@@ -1912,7 +1920,9 @@
         "stockMelee": false,
         "stockHasShield": false,
         "powerBudget": 0.9834
-      }
+      },
+      "glbSha256": "2df59d7500303bd5cff0dad58599b34c81e8248b552f9f89718c055ac372ceb1",
+      "glbSizeBytes": 2843060
     },
     {
       "id": "unit_vx07_tempest",
@@ -1932,7 +1942,7 @@
       "baseThrust": 58700,
       "dorsalZ": -11.48,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx07_tempest.glb?v=70fa71b4",
+      "glbPath": "models/units/unit_vx07_tempest.glb?v=7e3ba56c",
       "glbUrl": "./assets/mecha/models/units/unit_vx07_tempest.glb?v=70fa71b4",
       "sha256": "70fa71b4d8d42963a7b031a43dd104bbc8a6eaadd18e322d0b02ec89197ad951",
       "fileSizeBytes": 2776420,
@@ -2295,7 +2305,9 @@
         "stockMelee": false,
         "stockHasShield": false,
         "powerBudget": 0.9838
-      }
+      },
+      "glbSha256": "7e3ba56c714540244444adae471f1673d0285c4f2fb9ed6fba42c64d0e298f5b",
+      "glbSizeBytes": 2778132
     },
     {
       "id": "unit_vx08_solaris",
@@ -2315,7 +2327,7 @@
       "baseThrust": 71200,
       "dorsalZ": -12.2,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx08_solaris.glb?v=2dc27a57",
+      "glbPath": "models/units/unit_vx08_solaris.glb?v=b61f811d",
       "glbUrl": "./assets/mecha/models/units/unit_vx08_solaris.glb?v=2dc27a57",
       "sha256": "2dc27a5722f1d4590d87d7eef8cd6b4924c9e8b9013229694ea729f796dc6dd2",
       "fileSizeBytes": 2847644,
@@ -2678,7 +2690,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9805
-      }
+      },
+      "glbSha256": "b61f811d1aa1b612cf7eaaa64f73f009c87a6b97a6cf863d1f089ccef1e95d1e",
+      "glbSizeBytes": 2832312
     },
     {
       "id": "unit_vx09_hyperion",
@@ -2698,7 +2712,7 @@
       "baseThrust": 57600,
       "dorsalZ": -11.42,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx09_hyperion.glb?v=7f3047b6",
+      "glbPath": "models/units/unit_vx09_hyperion.glb?v=92fb2d7a",
       "glbUrl": "./assets/mecha/models/units/unit_vx09_hyperion.glb?v=7f3047b6",
       "sha256": "7f3047b6862532233f164243fa0654e92c155fa336af7c5f94c9636d55a4ee28",
       "fileSizeBytes": 2728888,
@@ -3058,7 +3072,9 @@
         "stockMelee": true,
         "stockHasShield": false,
         "powerBudget": 0.9841
-      }
+      },
+      "glbSha256": "92fb2d7adb13e43eaab34ff623264fca14b0627ad193f03ebdede22cc68df9c3",
+      "glbSizeBytes": 2739536
     },
     {
       "id": "unit_vx10_eclipse",
@@ -3078,7 +3094,7 @@
       "baseThrust": 68100,
       "dorsalZ": -12.02,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx10_eclipse.glb?v=6b8dd4ac",
+      "glbPath": "models/units/unit_vx10_eclipse.glb?v=a0ef900a",
       "glbUrl": "./assets/mecha/models/units/unit_vx10_eclipse.glb?v=6b8dd4ac",
       "sha256": "6b8dd4ac7c97892e93a6a03a536b5af83d64ed7a85051c4b3c715009f55e5315",
       "fileSizeBytes": 2815448,
@@ -3440,7 +3456,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.981
-      }
+      },
+      "glbSha256": "a0ef900ab7088a3827713eb63ec0d3abce59bfa7989bf8c87913441af770bc29",
+      "glbSizeBytes": 2800168
     },
     {
       "id": "unit_vx11_valkyrie_11",
@@ -3460,7 +3478,7 @@
       "baseThrust": 64200,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx11_valkyrie_11.glb?v=d6adc30f",
+      "glbPath": "models/units/unit_vx11_valkyrie_11.glb?v=e10633ac",
       "glbUrl": "./assets/mecha/models/units/unit_vx11_valkyrie_11.glb?v=d6adc30f",
       "sha256": "d6adc30f524ecf38a0cb16c849961338688cf2124c13f72d6bb3ef0632534972",
       "fileSizeBytes": 2678248,
@@ -3822,7 +3840,9 @@
         "stockMelee": true,
         "stockHasShield": false,
         "powerBudget": 0.9827
-      }
+      },
+      "glbSha256": "e10633ac67c60f240b8bbf5eecfdb074e86678851404dd5b1080a9375104dabf",
+      "glbSizeBytes": 2787140
     },
     {
       "id": "unit_vx12_tempest_12",
@@ -3842,7 +3862,7 @@
       "baseThrust": 64200,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx12_tempest_12.glb?v=d40a1ed2",
+      "glbPath": "models/units/unit_vx12_tempest_12.glb?v=1147ad33",
       "glbUrl": "./assets/mecha/models/units/unit_vx12_tempest_12.glb?v=d40a1ed2",
       "sha256": "d40a1ed24a14dae0c05444cd4eab614a78cfdebd4a43d87ac8b53fb570a17e50",
       "fileSizeBytes": 2788444,
@@ -4201,7 +4221,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9827
-      }
+      },
+      "glbSha256": "1147ad336cab5e1058fb3b012b31e036f7416783c4e8768f0b9a436c90c199e6",
+      "glbSizeBytes": 2761868
     },
     {
       "id": "unit_kr07_comet",
@@ -4221,7 +4243,7 @@
       "baseThrust": 57600,
       "dorsalZ": -16.16,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr07_comet.glb?v=613a6a2c",
+      "glbPath": "models/units/unit_kr07_comet.glb?v=50d666ee",
       "glbUrl": "./assets/mecha/models/units/unit_kr07_comet.glb?v=613a6a2c",
       "sha256": "613a6a2cc62935c17e10e9b9c3f393a012031f571e5ec26939dedab3460779f2",
       "fileSizeBytes": 2101028,
@@ -4582,7 +4604,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9841
-      }
+      },
+      "glbSha256": "50d666eec3a88686508340f0de652a506a2ea6a3613dc86ee4d815b385cb9140",
+      "glbSizeBytes": 2092420
     },
     {
       "id": "unit_kr08_dune",
@@ -4602,7 +4626,7 @@
       "baseThrust": 61800,
       "dorsalZ": -16.5,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr08_dune.glb?v=abd09324",
+      "glbPath": "models/units/unit_kr08_dune.glb?v=67771eb9",
       "glbUrl": "./assets/mecha/models/units/unit_kr08_dune.glb?v=abd09324",
       "sha256": "abd09324f517ae00ca552bedc8cf280af4722e8ddd48ca1416e94bd994d8357b",
       "fileSizeBytes": 1989060,
@@ -4957,7 +4981,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9824
-      }
+      },
+      "glbSha256": "67771eb925caf5bb2fd4a3a5dc6602418958cfbed353bb12aa24ff174b9a9156",
+      "glbSizeBytes": 2000116
     },
     {
       "id": "unit_kr09_tristar",
@@ -4977,7 +5003,7 @@
       "baseThrust": 59700,
       "dorsalZ": -16.33,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr09_tristar.glb?v=d4c52f1c",
+      "glbPath": "models/units/unit_kr09_tristar.glb?v=782e3849",
       "glbUrl": "./assets/mecha/models/units/unit_kr09_tristar.glb?v=d4c52f1c",
       "sha256": "d4c52f1c2ca1cf09f4e936768db17a935d9d28bdef72217dd1833fc38ee9aec6",
       "fileSizeBytes": 1955136,
@@ -5334,7 +5360,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9834
-      }
+      },
+      "glbSha256": "782e3849adc19f950a0fd9841bc1b396844b661f0e03bf45a75afbe8eb6f0828",
+      "glbSizeBytes": 1947820
     },
     {
       "id": "unit_kr10_wolf",
@@ -5354,7 +5382,7 @@
       "baseThrust": 50200,
       "dorsalZ": -15.56,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr10_wolf.glb?v=76dc41d5",
+      "glbPath": "models/units/unit_kr10_wolf.glb?v=a37bcc93",
       "glbUrl": "./assets/mecha/models/units/unit_kr10_wolf.glb?v=76dc41d5",
       "sha256": "76dc41d54021c37bb29c3316ec7a24d7689a99b116dca73f8d1729b4c133008e",
       "fileSizeBytes": 1983780,
@@ -5712,7 +5740,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9847
-      }
+      },
+      "glbSha256": "a37bcc93d6a4b1b0c89439b6b1a857837e38bba2ccc00cc0cded5371aa7cf7ab",
+      "glbSizeBytes": 1995700
     },
     {
       "id": "unit_kr11_wolf_11",
@@ -5732,7 +5762,7 @@
       "baseThrust": 55700,
       "dorsalZ": -16.0,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr11_wolf_11.glb?v=e66ee237",
+      "glbPath": "models/units/unit_kr11_wolf_11.glb?v=a2d17121",
       "glbUrl": "./assets/mecha/models/units/unit_kr11_wolf_11.glb?v=e66ee237",
       "sha256": "e66ee2372499726a6b0eaa64dfb3a87d2d40a2cf7081694fec8f82a6222ab789",
       "fileSizeBytes": 1880848,
@@ -6085,7 +6115,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9837
-      }
+      },
+      "glbSha256": "a2d171211583d5d8bcc70274c3edaad3cdda3d0ce03fb79bff16c597418b0711",
+      "glbSizeBytes": 1897076
     },
     {
       "id": "unit_kr12_lancer_12",
@@ -6105,7 +6137,7 @@
       "baseThrust": 55700,
       "dorsalZ": -16.0,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_kr12_lancer_12.glb?v=e1969e3b",
+      "glbPath": "models/units/unit_kr12_lancer_12.glb?v=7f0b48ee",
       "glbUrl": "./assets/mecha/models/units/unit_kr12_lancer_12.glb?v=e1969e3b",
       "sha256": "e1969e3b20c41ec4d1424e213ccdbca1cec29348a277865e5d867bcccbd3def9",
       "fileSizeBytes": 2175908,
@@ -6466,7 +6498,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9837
-      }
+      },
+      "glbSha256": "7f0b48eeb8a30ab39766920be11015ad24ecb1d7dd21e155012578007fbc2271",
+      "glbSizeBytes": 2149360
     },
     {
       "id": "unit_tr08_tempest",
@@ -6486,7 +6520,7 @@
       "baseThrust": 63900,
       "dorsalZ": -16.54,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr08_tempest.glb?v=8c1d40a7",
+      "glbPath": "models/units/unit_tr08_tempest.glb?v=f14a5c32",
       "glbUrl": "./assets/mecha/models/units/unit_tr08_tempest.glb?v=8c1d40a7",
       "sha256": "8c1d40a7e50b23ce72ff1bc6a513a3d0efd7da7672d43ebc49dca43ca488b3c6",
       "fileSizeBytes": 1958116,
@@ -6844,7 +6878,9 @@
         "stockMelee": true,
         "stockHasShield": true,
         "powerBudget": 0.9829
-      }
+      },
+      "glbSha256": "f14a5c32332833a5ac320366c4d70366a6d1f8e04968a57debd521f78ead9b10",
+      "glbSizeBytes": 1979740
     },
     {
       "id": "unit_tr09_berserker",
@@ -6864,7 +6900,7 @@
       "baseThrust": 68100,
       "dorsalZ": -16.88,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr09_berserker.glb?v=32143b73",
+      "glbPath": "models/units/unit_tr09_berserker.glb?v=b3a3da51",
       "glbUrl": "./assets/mecha/models/units/unit_tr09_berserker.glb?v=32143b73",
       "sha256": "32143b73678822de87b0c2936c78b5e354a9ba3b55146d53850992d04f108277",
       "fileSizeBytes": 1957208,
@@ -7218,7 +7254,9 @@
         "stockMelee": true,
         "stockHasShield": true,
         "powerBudget": 0.981
-      }
+      },
+      "glbSha256": "b3a3da51175cb8d6ab7f31a74080f3d192b2ebe7ad5522e0e80aac01715da7a0",
+      "glbSizeBytes": 1969324
     },
     {
       "id": "unit_tr10_gatling",
@@ -7238,7 +7276,7 @@
       "baseThrust": 55500,
       "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr10_gatling.glb?v=bdc561dc",
+      "glbPath": "models/units/unit_tr10_gatling.glb?v=8df302c8",
       "glbUrl": "./assets/mecha/models/units/unit_tr10_gatling.glb?v=bdc561dc",
       "sha256": "bdc561dc041c3b615095aed30c9cd3f61fd7a9d96b02c3b121f7c44bbc379e02",
       "fileSizeBytes": 2142184,
@@ -7600,7 +7638,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9837
-      }
+      },
+      "glbSha256": "8df302c821b78a20b2475d24e5d905fb3ba25a9cf91bceb4ec3869ed8b7cd6db",
+      "glbSizeBytes": 2132676
     },
     {
       "id": "unit_tr11_phantom",
@@ -7620,7 +7660,7 @@
       "baseThrust": 59700,
       "dorsalZ": -16.2,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr11_phantom.glb?v=286b41c4",
+      "glbPath": "models/units/unit_tr11_phantom.glb?v=d08a043b",
       "glbUrl": "./assets/mecha/models/units/unit_tr11_phantom.glb?v=286b41c4",
       "sha256": "286b41c4c32c284dcba82090bcf271c3ff594e38ca9f73a12a35981425f49bb2",
       "fileSizeBytes": 2033720,
@@ -7981,7 +8021,9 @@
         "stockMelee": true,
         "stockHasShield": true,
         "powerBudget": 0.9834
-      }
+      },
+      "glbSha256": "d08a043bd6990423af5e3e12be2d17af8e6a22c6e271fbc040d3d0861bbe5d99",
+      "glbSizeBytes": 2055352
     },
     {
       "id": "unit_tr12_falcon_12",
@@ -8001,7 +8043,7 @@
       "baseThrust": 63900,
       "dorsalZ": -16.54,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr12_falcon_12.glb?v=890c5cb2",
+      "glbPath": "models/units/unit_tr12_falcon_12.glb?v=0cf07b75",
       "glbUrl": "./assets/mecha/models/units/unit_tr12_falcon_12.glb?v=890c5cb2",
       "sha256": "890c5cb2e2941dbc9ead07b8802cd5c349e42e0a42aa0e277496afdda81ce1a2",
       "fileSizeBytes": 1925108,
@@ -8357,7 +8399,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9829
-      }
+      },
+      "glbSha256": "0cf07b753d5e69305654aca80cb4abc43ccf3364c30170d790a972b97c7af7fa",
+      "glbSizeBytes": 1934400
     },
     {
       "id": "unit_tr13_paladin_13",
@@ -8377,7 +8421,7 @@
       "baseThrust": 62600,
       "dorsalZ": -16.43,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr13_paladin_13.glb?v=e722ceb2",
+      "glbPath": "models/units/unit_tr13_paladin_13.glb?v=7d934798",
       "glbUrl": "./assets/mecha/models/units/unit_tr13_paladin_13.glb?v=e722ceb2",
       "sha256": "e722ceb21763c4b95022d9086f1c680adabf572c04fede19ffacff3215239fdb",
       "fileSizeBytes": 2009476,
@@ -8735,7 +8779,9 @@
         "stockMelee": true,
         "stockHasShield": true,
         "powerBudget": 0.9835
-      }
+      },
+      "glbSha256": "7d934798df96958abe64871eb01b2ada144c27d52f6055df4e280d2216caae9b",
+      "glbSizeBytes": 1986528
     },
     {
       "id": "unit_nx05_nightingale",
@@ -8755,7 +8801,7 @@
       "baseThrust": 110100,
       "dorsalZ": -16.67,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx05_nightingale.glb?v=6f269a52",
+      "glbPath": "models/units/unit_nx05_nightingale.glb?v=4e14a2d6",
       "glbUrl": "./assets/mecha/models/units/unit_nx05_nightingale.glb?v=6f269a52",
       "sha256": "6f269a52937255f25fcd89203d92255d9c7b0bcbcd81897ac091e36d33c15caa",
       "fileSizeBytes": 2757040,
@@ -9104,7 +9150,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9805
-      }
+      },
+      "glbSha256": "4e14a2d654aaeabb4a2573fc92ba23126b3e12c0f20fdcd4a78c3646e734b0da",
+      "glbSizeBytes": 2756896
     },
     {
       "id": "unit_nx06_stein",
@@ -9124,7 +9172,7 @@
       "baseThrust": 103800,
       "dorsalZ": -16.25,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx06_stein.glb?v=04a1403e",
+      "glbPath": "models/units/unit_nx06_stein.glb?v=82df530c",
       "glbUrl": "./assets/mecha/models/units/unit_nx06_stein.glb?v=04a1403e",
       "sha256": "04a1403e017d3ac844f34ebd16acd5c6f4805d87a1e8e34c13f760f8221e2ae0",
       "fileSizeBytes": 2659620,
@@ -9472,7 +9520,9 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9805
-      }
+      },
+      "glbSha256": "82df530cac295ce70f6bd6d68506951512fe46440b15540f0565b15c3b629667",
+      "glbSizeBytes": 2659476
     },
     {
       "id": "unit_nx07_psycho",
@@ -9492,10 +9542,10 @@
       "baseThrust": 113200,
       "dorsalZ": -15.98,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx07_psycho.glb?v=7f1c5cfa",
-      "glbUrl": "./assets/mecha/models/units/unit_nx07_psycho.glb?v=7f1c5cfa",
-      "sha256": "7f1c5cfa8475ed9c534e197ce3f1782e8dbb7dadfd7d676ad7657fe15f362377",
-      "fileSizeBytes": 2613948,
+      "glbPath": "models/units/unit_nx07_psycho.glb?v=dab4239e",
+      "glbUrl": "./assets/mecha/models/units/unit_nx07_psycho.glb?v=dab4239e",
+      "sha256": "dab4239e8c932f2a9df47f931ea3f939286170b77217cc80249aa708fe4343ea",
+      "fileSizeBytes": 2632392,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.5m Close-Quarters Beam Tomahawk Lance Flagship with Quad-Tank Overboost & Curved Apex Shield synthesized deterministically in Python (sz_crown_twin_sweep, sz_quad_tier_shield_binders, sz_quad_tank_overboost, sz_beam_tomahawk_lance, sz_curved_apex_shield).",
       "packColors": {
         "primary": 4869724,
@@ -9756,8 +9806,8 @@
           "aux_weapon": {
             "worldPos": [
               -43.0,
-              101.85,
-              10.09
+              102.34,
+              8.8
             ],
             "rot": [
               0.76,
@@ -9862,10 +9912,10 @@
       "baseThrust": 105900,
       "dorsalZ": -16.39,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx08_sleeves.glb?v=6a62dd5f",
-      "glbUrl": "./assets/mecha/models/units/unit_nx08_sleeves.glb?v=6a62dd5f",
-      "sha256": "6a62dd5f88000261c09d9fe6342933178724bcd3ce002edbd5009d57060175fa",
-      "fileSizeBytes": 2638160,
+      "glbPath": "models/units/unit_nx08_sleeves.glb?v=4b95170a",
+      "glbUrl": "./assets/mecha/models/units/unit_nx08_sleeves.glb?v=4b95170a",
+      "sha256": "4b95170ac8c7c7bdba294210fa602296bb1ada58dae795adf4244ca1875b9a5f",
+      "fileSizeBytes": 2638012,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 22.8m Neo Zeon Ver.Ka Twin-Funnel Commander with Beam Shot-Rifle & Winged Butterfly Binders synthesized deterministically in Python (sz_tall_crest_sovereign, sz_winged_butterfly_binders, sz_twin_funnel_tank_pack, sz_beam_shot_rifle, sz_wing_emitter_shield).",
       "packColors": {
         "primary": 10362406,
@@ -10226,15 +10276,15 @@
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
       "heightStr": "23.0 m (224 Smooth CAD Nodes)",
-      "massKg": 38400,
-      "reactorKw": 5640,
-      "baseThrust": 107700,
-      "dorsalZ": -16.51,
+      "massKg": 38500,
+      "reactorKw": 5650,
+      "baseThrust": 108000,
+      "dorsalZ": -16.53,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx09_emperor_09.glb?v=09989edd",
-      "glbUrl": "./assets/mecha/models/units/unit_nx09_emperor_09.glb?v=09989edd",
-      "sha256": "09989edd04600fb6ffab537cbf1c8910aecb2c979b9c1b97b91203421c57997c",
-      "fileSizeBytes": 2660804,
+      "glbPath": "models/units/unit_nx09_emperor_09.glb?v=d79fe67d",
+      "glbUrl": "./assets/mecha/models/units/unit_nx09_emperor_09.glb?v=d79fe67d",
+      "sha256": "d79fe67dbc68dc85b7b9b9414fa632143613b0ad4f25a8f9375c654add4b3a99",
+      "fileSizeBytes": 2677256,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.0m Autonomous NX-04 SOVEREIGN (Pure Sazabi Lineage) Procedural Variant (NX-09) synthesized deterministically in Python (sz_nightingale_swept_hood, sz_nightingale_wing_binders, sz_stein_twin_thruster_pack, sz_beam_tomahawk_lance, sz_wing_emitter_shield).",
       "packColors": {
         "primary": 12067880,
@@ -10246,141 +10296,141 @@
       },
       "rigManifest": {
         "rSign": -1.0,
-        "normalization_scale": 0.7904,
-        "raw_height_mm": 229.7,
+        "normalization_scale": 0.7893,
+        "raw_height_mm": 230.0,
         "has_bell_skirt": false,
         "mono_eye": {
           "centerMm": [
             0.0,
-            194.45,
-            9.7
+            194.71,
+            9.72
           ],
           "sweepDeg": 24.0
         },
         "joint_pivots_mm": {
           "pelvis": [
             0.0,
-            114.61,
+            114.76,
             0.22
           ],
           "abdomen": [
             0.0,
-            133.12,
+            133.29,
             -0.22
           ],
           "torso": [
             0.0,
-            170.52,
+            170.74,
             0.0
           ],
           "neck": [
             0.0,
-            183.2,
+            183.44,
             -0.55
           ],
           "head": [
             0.0,
-            187.44,
+            187.68,
             -0.44
           ],
           "clavicleR": [
-            -27.36,
-            173.71,
+            -27.39,
+            173.93,
             -0.44
           ],
           "clavicleL": [
-            27.36,
-            173.71,
+            27.39,
+            173.93,
             -0.44
           ],
           "armR": [
-            -27.36,
-            173.71,
+            -27.39,
+            173.93,
             -0.44
           ],
           "armL": [
-            27.36,
-            173.71,
+            27.39,
+            173.93,
             -0.44
           ],
           "forearmR": [
-            -38.64,
-            139.71,
+            -38.69,
+            139.9,
             1.65
           ],
           "forearmL": [
-            38.64,
-            139.71,
+            38.69,
+            139.9,
             1.65
           ],
           "handR": [
-            -43.67,
-            111.42,
-            9.02
+            -43.73,
+            111.57,
+            9.04
           ],
           "handL": [
-            43.67,
-            111.42,
-            9.02
+            43.73,
+            111.57,
+            9.04
           ],
           "skirtFrontR": [
-            -16.3,
-            139.82,
-            14.29
+            -16.32,
+            140.0,
+            14.31
           ],
           "skirtFrontL": [
-            16.3,
-            139.82,
-            14.29
+            16.32,
+            140.0,
+            14.31
           ],
           "skirtSideR": [
-            -23.57,
-            139.22,
+            -23.6,
+            139.4,
             0.0
           ],
           "skirtSideL": [
-            23.57,
-            139.22,
+            23.6,
+            139.4,
             0.0
           ],
           "skirtRearR": [
-            -16.3,
-            139.82,
-            -14.29
+            -16.32,
+            140.0,
+            -14.31
           ],
           "skirtRearL": [
-            16.3,
-            139.82,
-            -14.29
+            16.32,
+            140.0,
+            -14.31
           ],
           "legR": [
-            -17.94,
-            112.82,
+            -17.96,
+            112.97,
             0.44
           ],
           "legL": [
-            17.94,
-            112.82,
+            17.96,
+            112.97,
             0.44
           ],
           "shinR": [
-            -24.23,
-            72.23,
+            -24.26,
+            72.32,
             0.55
           ],
           "shinL": [
-            24.23,
-            72.23,
+            24.26,
+            72.32,
             0.55
           ],
           "footR": [
-            -30.78,
-            17.31,
+            -30.82,
+            17.33,
             1.37
           ],
           "footL": [
-            30.78,
-            17.31,
+            30.82,
+            17.33,
             1.37
           ]
         },
@@ -10420,7 +10470,7 @@
           "head_sensor": {
             "worldPos": [
               0.0,
-              201.52,
+              201.79,
               0.0
             ],
             "rot": [
@@ -10428,84 +10478,84 @@
               0.0,
               0.0
             ],
-            "scale": 1.404,
-            "headEarOuterX": 9.46
+            "scale": 1.406,
+            "headEarOuterX": 9.47
           },
           "chest_armor": {
             "worldPos": [
               0.0,
-              168.93,
-              20.91
+              169.15,
+              20.94
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.367,
+            "scale": 1.368,
             "upperBevelDeg": 42.0
           },
           "dorsal_pack": {
             "worldPos": [
               0.0,
-              168.93,
-              -16.51
+              169.15,
+              -16.53
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.63,
-            "waistTopY": 140.22,
+            "scale": 1.632,
+            "waistTopY": 140.4,
             "minBellClearanceMm": 1.8
           },
           "shoulder_pods": {
             "worldPos": [
               0.0,
-              185.57,
+              185.81,
               0.0
             ],
-            "scale": 1.58,
+            "scale": 1.582,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 208.61,
+              "y": 208.89,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 208.61,
+              "y": 208.89,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 57.97,
-              "tpY": 191.44,
+              "tpX": 58.04,
+              "tpY": 191.69,
               "tpZ": 0.0,
-              "rX": 22.87,
-              "rY": 23.7,
-              "rZ": 16.12
+              "rX": 22.9,
+              "rY": 23.73,
+              "rZ": 16.14
             },
-            "solidWallX": 74.11,
-            "minInnerAbsX": 38.82,
+            "solidWallX": 74.21,
+            "minInnerAbsX": 38.87,
             "hornExclusionBoxes": []
           },
           "aux_weapon": {
             "worldPos": [
-              -44.48,
-              105.36,
-              10.44
+              -44.54,
+              106.01,
+              9.12
             ],
             "rot": [
               0.76,
               0.0,
               0.0
             ],
-            "scale": 1.342
+            "scale": 1.343
           },
           "aux_shield": {
             "worldPos": [
-              52.04,
-              126.78,
+              52.11,
+              126.94,
               5.26
             ],
             "rot": [
@@ -10513,12 +10563,12 @@
               0.0,
               0.0
             ],
-            "scale": 1.705
+            "scale": 1.707
           },
           "waist_ordnance": {
             "worldPos": [
               0.0,
-              140.97,
+              141.16,
               3.26
             ],
             "rot": [
@@ -10526,16 +10576,16 @@
               0.0,
               0.0
             ],
-            "scale": 1.58
+            "scale": 1.582
           },
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              38.96,
+              39.01,
               -1.0
             ],
-            "scale": 1.555,
-            "wallX": 47.39,
+            "scale": 1.557,
+            "wallX": 47.45,
             "wallZ": -2.66,
             "flareDeg": 1.5,
             "yawDeg": 2.5
@@ -10546,7 +10596,7 @@
       "combatProfile": {
         "name": "NX-09 OBSIDIAN EMPEROR",
         "shortName": "EMPEROR_09",
-        "accent": "#1cff7a",
+        "accent": "#1CFF7A",
         "beamColor": [
           0.11,
           1.0,
