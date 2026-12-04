@@ -6480,16 +6480,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "23.2 m (226 Smooth CAD Nodes)",
+      "heightStr": "23.2 m (228 Smooth CAD Nodes)",
       "massKg": 39100,
       "reactorKw": 5740,
       "baseThrust": 110100,
       "dorsalZ": -16.67,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx05_nightingale.glb?v=ed3eaee6",
-      "glbUrl": "./assets/mecha/models/units/unit_nx05_nightingale.glb?v=ed3eaee6",
-      "sha256": "ed3eaee6fb65dd6b020e3f7582830767cfb1a0d29221756b98f0841498c152d8",
-      "fileSizeBytes": 2676432,
+      "glbPath": "models/units/unit_nx05_nightingale.glb?v=9c0dadc2",
+      "glbUrl": "./assets/mecha/models/units/unit_nx05_nightingale.glb?v=9c0dadc2",
+      "sha256": "9c0dadc27b7fdc96c39f2b495482f503c3d81c3654fa70d7d6c286252bf9ba87",
+      "fileSizeBytes": 2736568,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.2m Heavy Neo Zeon Wing-Binder Psycommu Assault Flagship with Long Mega Rifle & Wing Emitter Shield synthesized deterministically in Python (sz_nightingale_swept_hood, sz_nightingale_wing_binders, sz_nightingale_wing_binder_pack, sz_long_mega_rifle, sz_wing_emitter_shield).",
       "packColors": {
         "primary": 12067880,
@@ -6655,7 +6655,8 @@
             "backpack_thruster_bell_inner_l",
             "backpack_thruster_bell_inner_r",
             "backpack_thruster_bell_outer_l",
-            "backpack_thruster_bell_outer_r"
+            "backpack_thruster_bell_outer_r",
+            "backpack_thruster_glows"
           ],
           "native_weapon_right": [
             "sazabi_stock_rifle_grip_dark",
@@ -6848,16 +6849,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "22.6 m (215 Smooth CAD Nodes)",
+      "heightStr": "22.6 m (219 Smooth CAD Nodes)",
       "massKg": 37400,
       "reactorKw": 5470,
       "baseThrust": 103800,
       "dorsalZ": -16.25,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx06_stein.glb?v=c6ed93c4",
-      "glbUrl": "./assets/mecha/models/units/unit_nx06_stein.glb?v=c6ed93c4",
-      "sha256": "c6ed93c4767f238843c1e094a440c2d000943842bc1c0265defc887dfcc644d3",
-      "fileSizeBytes": 2564904,
+      "glbPath": "models/units/unit_nx06_stein.glb?v=18204b4b",
+      "glbUrl": "./assets/mecha/models/units/unit_nx06_stein.glb?v=18204b4b",
+      "sha256": "18204b4b69af740d2fb9bab1217ea9983232e7830fe64c64308c4b320451ee84",
+      "fileSizeBytes": 2666580,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 22.6m Anaheim Prototype Neo Zeon High-Mobility Sleeves Commander with High-Beam Rifle & Hex Shield synthesized deterministically in Python (sz_stein_command_fin, sz_stein_angular_binders, sz_stein_twin_thruster_pack, sz_high_beam_rifle_stein, sz_stein_hex_shield).",
       "packColors": {
         "primary": 13489115,
@@ -7023,7 +7024,8 @@
             "backpack_thruster_bell_inner_l",
             "backpack_thruster_bell_inner_r",
             "backpack_thruster_bell_outer_l",
-            "backpack_thruster_bell_outer_r"
+            "backpack_thruster_bell_outer_r",
+            "backpack_thruster_glows"
           ],
           "native_weapon_right": [
             "sazabi_stock_rifle_grip_dark",
@@ -7092,23 +7094,23 @@
             "scale": 1.554,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 190.1,
+              "y": 189.9,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 190.1,
+              "y": 189.9,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 44.0,
-              "tpY": 181.63,
+              "tpX": 43.95,
+              "tpY": 181.29,
               "tpZ": 0.0,
-              "rX": 12.27,
-              "rY": 14.88,
-              "rZ": 13.28
+              "rX": 13.82,
+              "rY": 15.02,
+              "rZ": 14.3
             },
-            "solidWallX": 54.45,
+            "solidWallX": 57.65,
             "minInnerAbsX": 38.19,
             "hornExclusionBoxes": []
           },
@@ -7215,16 +7217,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "23.5 m (218 Smooth CAD Nodes)",
+      "heightStr": "23.5 m (220 Smooth CAD Nodes)",
       "massKg": 39900,
       "reactorKw": 5870,
       "baseThrust": 113200,
       "dorsalZ": -16.82,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx07_psycho.glb?v=ad59e834",
-      "glbUrl": "./assets/mecha/models/units/unit_nx07_psycho.glb?v=ad59e834",
-      "sha256": "ad59e8348b6469afe0ef5147c8a1523f659e8c99432db51d56dc16e9cc554d46",
-      "fileSizeBytes": 2600348,
+      "glbPath": "models/units/unit_nx07_psycho.glb?v=625fd4c9",
+      "glbUrl": "./assets/mecha/models/units/unit_nx07_psycho.glb?v=625fd4c9",
+      "sha256": "625fd4c97a17834d3ef3c154dc04548c0a4278d26368f6a82e0ef9a015444620",
+      "fileSizeBytes": 2616708,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.5m Close-Quarters Beam Tomahawk Lance Flagship with Quad-Tank Overboost & Curved Apex Shield synthesized deterministically in Python (sz_crown_twin_sweep, sz_quad_tier_shield_binders, sz_quad_tank_overboost, sz_beam_tomahawk_lance, sz_curved_apex_shield).",
       "packColors": {
         "primary": 4869724,
@@ -7394,7 +7396,8 @@
             "backpack_thruster_bell_inner_l",
             "backpack_thruster_bell_inner_r",
             "backpack_thruster_bell_outer_l",
-            "backpack_thruster_bell_outer_r"
+            "backpack_thruster_bell_outer_r",
+            "backpack_thruster_glows"
           ],
           "native_weapon_right": [
             "sazabi_stock_halberd_grip_dark",
