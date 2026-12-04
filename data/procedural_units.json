@@ -7259,9 +7259,9 @@
       "baseThrust": 63900,
       "dorsalZ": -16.54,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr08_tempest.glb?v=d7e95b99",
-      "glbUrl": "./assets/mecha/models/units/unit_tr08_tempest.glb?v=d7e95b99",
-      "sha256": "d7e95b99f1918dff9e6f1b5786db40ab3d2acaaae2b4903cdc13d715f0925b6e",
+      "glbPath": "models/units/unit_tr08_tempest.glb?v=3e7b6de2",
+      "glbUrl": "./assets/mecha/models/units/unit_tr08_tempest.glb?v=3e7b6de2",
+      "sha256": "3e7b6de2c3e4824c7adcd44ba079abeb3a9cc017e39a94618f77dee711df54f8",
       "fileSizeBytes": 1970988,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.8m Gouf Flight-Type Swept-Wing Sky Ace with Molten Heat Saber & Twin-Gatling Tower Shield synthesized deterministically in Python (gf_flight_command_crest, gf_aero_flight_pauldrons, gf_swept_flight_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
@@ -7631,16 +7631,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "19.2 m (162 Smooth CAD Nodes)",
+      "heightStr": "19.2 m (164 Smooth CAD Nodes)",
       "massKg": 27900,
       "reactorKw": 3980,
       "baseThrust": 68100,
       "dorsalZ": -16.88,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr09_berserker.glb?v=bd049bdb",
-      "glbUrl": "./assets/mecha/models/units/unit_tr09_berserker.glb?v=bd049bdb",
-      "sha256": "bd049bdbb528206927dd0329a04b9d499dd103a6cbed027aac0386a7eec5dbb0",
-      "fileSizeBytes": 1960572,
+      "glbPath": "models/units/unit_tr09_berserker.glb?v=8c04f5f9",
+      "glbUrl": "./assets/mecha/models/units/unit_tr09_berserker.glb?v=8c04f5f9",
+      "sha256": "8c04f5f91a104e0abb90b6390759b58c33d95caa544daf544cd1558dfa429ddd",
+      "fileSizeBytes": 2059556,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 19.2m Heavy Duelist Gouf Custom with Dual Antlers, Triple-Spike Pauldrons, Twin Heat Blade & Spiked Buckler synthesized deterministically in Python (gf_dual_swept_antlers, gf_triple_swept_spikes, gf_twin_boost_fin_pack, gf_twin_heat_blade, gf_buckler_spike_shield).",
       "packColors": {
         "primary": 11876408,
@@ -8005,16 +8005,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.0 m (165 Smooth CAD Nodes)",
+      "heightStr": "18.0 m (167 Smooth CAD Nodes)",
       "massKg": 24500,
       "reactorKw": 3450,
       "baseThrust": 55500,
       "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr10_gatling.glb?v=5c34dc98",
-      "glbUrl": "./assets/mecha/models/units/unit_tr10_gatling.glb?v=5c34dc98",
-      "sha256": "5c34dc982d5956b3f4e9492193f6bc235d8873624b8427be9dabb13e869c17ad",
-      "fileSizeBytes": 2123928,
+      "glbPath": "models/units/unit_tr10_gatling.glb?v=cb66b133",
+      "glbUrl": "./assets/mecha/models/units/unit_tr10_gatling.glb?v=cb66b133",
+      "sha256": "cb66b133365ee85f46466617e51131f54019a9c0bd8b4cc62542f15e9b234fd4",
+      "fileSizeBytes": 2222904,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.0m Gouf Custom Heavy Suppressive Ace with Triple-Spike Pauldrons, 3-Barrel Gatling & Twin Ammo-Drum Pack synthesized deterministically in Python (gf_swept_blade_ace, gf_triple_swept_spikes, gf_heavy_gatling_wing_pack, gf_gatling_shield_cannon, gf_knight_tower_shield).",
       "packColors": {
         "primary": 4157112,
@@ -8393,9 +8393,9 @@
       "baseThrust": 59700,
       "dorsalZ": -16.2,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr11_phantom.glb?v=262e6652",
-      "glbUrl": "./assets/mecha/models/units/unit_tr11_phantom.glb?v=262e6652",
-      "sha256": "262e6652b2391752c2e1ccd5f991fc735897e4e12f045aa4f995d6f21877bc8b",
+      "glbPath": "models/units/unit_tr11_phantom.glb?v=e79e731c",
+      "glbUrl": "./assets/mecha/models/units/unit_tr11_phantom.glb?v=e79e731c",
+      "sha256": "e79e731c6b1eb31ba2b2199019e8a7d815601f9fe335a3d2e750bebac826c482",
       "fileSizeBytes": 2046600,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.4m Visch Donahue Desert Reconnaissance Gouf with Twin Curved Horns, Dorsal Recon Radome & Long-Range Twin Tanks synthesized deterministically in Python (gf_swept_blade_ace, gf_twin_curved_horns, gf_compact_duelist_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
@@ -9150,10 +9150,10 @@
       "baseThrust": 62800,
       "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr13_paladin_13.glb?v=86f160ca",
-      "glbUrl": "./assets/mecha/models/units/unit_tr13_paladin_13.glb?v=86f160ca",
-      "sha256": "86f160ca1173d328d5e7d5ee61d5eadef9e697919053df275eb7b81eb7c44b14",
-      "fileSizeBytes": 2011552,
+      "glbPath": "models/units/unit_tr13_paladin_13.glb?v=45e9bbb2",
+      "glbUrl": "./assets/mecha/models/units/unit_tr13_paladin_13.glb?v=45e9bbb2",
+      "sha256": "45e9bbb281f767877450c0672d1a8e013a3c9ec03232055ed96534119c7774af",
+      "fileSizeBytes": 2011548,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.7m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-13) synthesized deterministically in Python (gf_swept_blade_ace, gf_aero_flight_pauldrons, gf_twin_boost_fin_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 11876408,
@@ -9522,16 +9522,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.7 m (163 Smooth CAD Nodes)",
+      "heightStr": "18.7 m (165 Smooth CAD Nodes)",
       "massKg": 26500,
       "reactorKw": 3760,
       "baseThrust": 62800,
       "dorsalZ": -15.85,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_tr14_saber_14.glb?v=22c1f408",
-      "glbUrl": "./assets/mecha/models/units/unit_tr14_saber_14.glb?v=22c1f408",
-      "sha256": "22c1f40870738b2af6e3efd517cf9168f543b81671e692f98b0cf81fe4ec7ade",
-      "fileSizeBytes": 1966004,
+      "glbPath": "models/units/unit_tr14_saber_14.glb?v=d7b84217",
+      "glbUrl": "./assets/mecha/models/units/unit_tr14_saber_14.glb?v=d7b84217",
+      "sha256": "d7b84217d9324704eb1016808eb3e46f7b508e29895083a1082bfb9ef884d70e",
+      "fileSizeBytes": 2048500,
       "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.7m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-14) synthesized deterministically in Python (gf_dual_swept_antlers, gf_aero_flight_pauldrons, gf_compact_duelist_pack, gf_thermal_heat_saber, gf_twin_gatling_tower_shield).",
       "packColors": {
         "primary": 10463376,
@@ -9909,10 +9909,10 @@
       "baseThrust": 110100,
       "dorsalZ": -16.67,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx05_nightingale.glb?v=4e14a2d6",
-      "glbUrl": "./assets/mecha/models/units/unit_nx05_nightingale.glb?v=6f269a52",
-      "sha256": "6f269a52937255f25fcd89203d92255d9c7b0bcbcd81897ac091e36d33c15caa",
-      "fileSizeBytes": 2757040,
+      "glbPath": "models/units/unit_nx05_nightingale.glb?v=3c98715d",
+      "glbUrl": "./assets/mecha/models/units/unit_nx05_nightingale.glb?v=3c98715d",
+      "sha256": "3c98715d31aad033978cfc23ad9995013585afae4a73e0aa8fdac83e6af7d586",
+      "fileSizeBytes": 2824036,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.2m Heavy Neo Zeon Wing-Binder Psycommu Assault Flagship with Long Mega Rifle & Wing Emitter Shield synthesized deterministically in Python (sz_nightingale_swept_hood, sz_nightingale_wing_binders, sz_nightingale_wing_binder_pack, sz_long_mega_rifle, sz_wing_emitter_shield).",
       "packColors": {
         "primary": 12067880,
@@ -10258,9 +10258,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9805
-      },
-      "glbSha256": "4e14a2d654aaeabb4a2573fc92ba23126b3e12c0f20fdcd4a78c3646e734b0da",
-      "glbSizeBytes": 2756896
+      }
     },
     {
       "id": "unit_nx06_stein",
@@ -10280,10 +10278,10 @@
       "baseThrust": 103800,
       "dorsalZ": -16.25,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx06_stein.glb?v=82df530c",
-      "glbUrl": "./assets/mecha/models/units/unit_nx06_stein.glb?v=04a1403e",
-      "sha256": "04a1403e017d3ac844f34ebd16acd5c6f4805d87a1e8e34c13f760f8221e2ae0",
-      "fileSizeBytes": 2659620,
+      "glbPath": "models/units/unit_nx06_stein.glb?v=09f8ddb6",
+      "glbUrl": "./assets/mecha/models/units/unit_nx06_stein.glb?v=09f8ddb6",
+      "sha256": "09f8ddb63e62a8a84e4deca488eb15991c24f995b45d1b4a7bb4e6b1de24bd31",
+      "fileSizeBytes": 2722956,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 22.6m Anaheim Prototype Neo Zeon High-Mobility Sleeves Commander with High-Beam Rifle & Hex Shield synthesized deterministically in Python (sz_stein_command_fin, sz_stein_angular_binders, sz_stein_twin_thruster_pack, sz_high_beam_rifle_stein, sz_stein_hex_shield).",
       "packColors": {
         "primary": 13489115,
@@ -10628,9 +10626,7 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9805
-      },
-      "glbSha256": "82df530cac295ce70f6bd6d68506951512fe46440b15540f0565b15c3b629667",
-      "glbSizeBytes": 2659476
+      }
     },
     {
       "id": "unit_nx07_psycho",
@@ -10650,10 +10646,10 @@
       "baseThrust": 113200,
       "dorsalZ": -15.98,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx07_psycho.glb?v=dab4239e",
-      "glbUrl": "./assets/mecha/models/units/unit_nx07_psycho.glb?v=dab4239e",
-      "sha256": "dab4239e8c932f2a9df47f931ea3f939286170b77217cc80249aa708fe4343ea",
-      "fileSizeBytes": 2632392,
+      "glbPath": "models/units/unit_nx07_psycho.glb?v=0fec4621",
+      "glbUrl": "./assets/mecha/models/units/unit_nx07_psycho.glb?v=0fec4621",
+      "sha256": "0fec4621278f22c418238bba378e53b82ab276c74bf8ed422c9a3cd02a61c9e1",
+      "fileSizeBytes": 2699536,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.5m Close-Quarters Beam Tomahawk Lance Flagship with Quad-Tank Overboost & Curved Apex Shield synthesized deterministically in Python (sz_crown_twin_sweep, sz_quad_tier_shield_binders, sz_quad_tank_overboost, sz_beam_tomahawk_lance, sz_curved_apex_shield).",
       "packColors": {
         "primary": 4869724,
@@ -11020,10 +11016,10 @@
       "baseThrust": 105900,
       "dorsalZ": -16.39,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx08_sleeves.glb?v=4b95170a",
-      "glbUrl": "./assets/mecha/models/units/unit_nx08_sleeves.glb?v=4b95170a",
-      "sha256": "4b95170ac8c7c7bdba294210fa602296bb1ada58dae795adf4244ca1875b9a5f",
-      "fileSizeBytes": 2638012,
+      "glbPath": "models/units/unit_nx08_sleeves.glb?v=f5534fc1",
+      "glbUrl": "./assets/mecha/models/units/unit_nx08_sleeves.glb?v=f5534fc1",
+      "sha256": "f5534fc1f33f9d0e82762bff65e4a05141c7daa01421c1308ddfe62a09c0a702",
+      "fileSizeBytes": 2701488,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 22.8m Neo Zeon Ver.Ka Twin-Funnel Commander with Beam Shot-Rifle & Winged Butterfly Binders synthesized deterministically in Python (sz_tall_crest_sovereign, sz_winged_butterfly_binders, sz_twin_funnel_tank_pack, sz_beam_shot_rifle, sz_wing_emitter_shield).",
       "packColors": {
         "primary": 10362406,
@@ -11389,10 +11385,10 @@
       "baseThrust": 108000,
       "dorsalZ": -16.53,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx09_emperor_09.glb?v=d79fe67d",
-      "glbUrl": "./assets/mecha/models/units/unit_nx09_emperor_09.glb?v=d79fe67d",
-      "sha256": "d79fe67dbc68dc85b7b9b9414fa632143613b0ad4f25a8f9375c654add4b3a99",
-      "fileSizeBytes": 2677256,
+      "glbPath": "models/units/unit_nx09_emperor_09.glb?v=43015846",
+      "glbUrl": "./assets/mecha/models/units/unit_nx09_emperor_09.glb?v=43015846",
+      "sha256": "43015846ac5ed2da94eeab9cce9836e8650d633b166a7254834d44071d8f344d",
+      "fileSizeBytes": 2744396,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.0m Autonomous NX-04 SOVEREIGN (Pure Sazabi Lineage) Procedural Variant (NX-09) synthesized deterministically in Python (sz_nightingale_swept_hood, sz_nightingale_wing_binders, sz_stein_twin_thruster_pack, sz_beam_tomahawk_lance, sz_wing_emitter_shield).",
       "packColors": {
         "primary": 12067880,
@@ -11704,7 +11700,7 @@
       "combatProfile": {
         "name": "NX-09 OBSIDIAN EMPEROR",
         "shortName": "EMPEROR_09",
-        "accent": "#1CFF7A",
+        "accent": "#1cff7a",
         "beamColor": [
           0.11,
           1.0,
@@ -11751,15 +11747,15 @@
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
       "heightStr": "23.6 m (226 Smooth CAD Nodes)",
-      "massKg": 40100,
+      "massKg": 40200,
       "reactorKw": 5910,
-      "baseThrust": 114100,
-      "dorsalZ": -16.94,
+      "baseThrust": 114300,
+      "dorsalZ": -16.95,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_nx10_valkyrie_10.glb?v=2f8a73a6",
-      "glbUrl": "./assets/mecha/models/units/unit_nx10_valkyrie_10.glb?v=2f8a73a6",
-      "sha256": "2f8a73a67020f33f60795e7efbfdc146ca94f14dd5af6741ef2ab1707c1d5ec1",
-      "fileSizeBytes": 2748152,
+      "glbPath": "models/units/unit_nx10_valkyrie_10.glb?v=0a5dd5ed",
+      "glbUrl": "./assets/mecha/models/units/unit_nx10_valkyrie_10.glb?v=0a5dd5ed",
+      "sha256": "0a5dd5ed4028d5ccaa4851f29b0932ca740995ef1fb4731a4f7553e10d18204b",
+      "fileSizeBytes": 2815956,
       "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.6m Autonomous NX-04 SOVEREIGN (Pure Sazabi Lineage) Procedural Variant (NX-10) synthesized deterministically in Python (sz_nightingale_swept_hood, sz_nightingale_wing_binders, sz_twin_funnel_tank_pack, sz_beam_shot_rifle, sz_wing_emitter_shield).",
       "packColors": {
         "primary": 13489115,
@@ -11771,141 +11767,141 @@
       },
       "rigManifest": {
         "rSign": -1.0,
-        "normalization_scale": 0.7699,
-        "raw_height_mm": 235.8,
+        "normalization_scale": 0.7693,
+        "raw_height_mm": 236.0,
         "has_bell_skirt": false,
         "mono_eye": {
           "centerMm": [
             0.0,
-            199.62,
-            9.96
+            199.79,
+            9.97
           ],
           "sweepDeg": 24.0
         },
         "joint_pivots_mm": {
           "pelvis": [
             0.0,
-            117.65,
+            117.75,
             0.23
           ],
           "abdomen": [
             0.0,
-            136.65,
+            136.77,
             -0.23
           ],
           "torso": [
             0.0,
-            175.05,
+            175.2,
             0.0
           ],
           "neck": [
             0.0,
-            188.06,
-            -0.56
+            188.22,
+            -0.57
           ],
           "head": [
             0.0,
-            192.41,
+            192.58,
             -0.45
           ],
           "clavicleR": [
-            -28.08,
-            178.32,
+            -28.11,
+            178.47,
             -0.45
           ],
           "clavicleL": [
-            28.08,
-            178.32,
+            28.11,
+            178.47,
             -0.45
           ],
           "armR": [
-            -28.08,
-            178.32,
+            -28.11,
+            178.47,
             -0.45
           ],
           "armL": [
-            28.08,
-            178.32,
+            28.11,
+            178.47,
             -0.45
           ],
           "forearmR": [
-            -39.67,
-            143.42,
-            1.69
+            -39.7,
+            143.55,
+            1.7
           ],
           "forearmL": [
-            39.67,
-            143.42,
-            1.69
+            39.7,
+            143.55,
+            1.7
           ],
           "handR": [
-            -44.83,
-            114.38,
-            9.26
+            -44.87,
+            114.48,
+            9.27
           ],
           "handL": [
-            44.83,
-            114.38,
-            9.26
+            44.87,
+            114.48,
+            9.27
           ],
           "skirtFrontR": [
-            -16.73,
-            143.54,
-            14.67
+            -16.75,
+            143.67,
+            14.69
           ],
           "skirtFrontL": [
-            16.73,
-            143.54,
-            14.67
+            16.75,
+            143.67,
+            14.69
           ],
           "skirtSideR": [
-            -24.2,
-            142.94,
+            -24.22,
+            143.07,
             0.0
           ],
           "skirtSideL": [
-            24.2,
-            142.94,
+            24.22,
+            143.07,
             0.0
           ],
           "skirtRearR": [
-            -16.73,
-            143.54,
-            -14.67
+            -16.75,
+            143.67,
+            -14.69
           ],
           "skirtRearL": [
-            16.73,
-            143.54,
-            -14.67
+            16.75,
+            143.67,
+            -14.69
           ],
           "legR": [
-            -18.42,
-            115.82,
+            -18.43,
+            115.91,
             0.45
           ],
           "legL": [
-            18.42,
-            115.82,
+            18.43,
+            115.91,
             0.45
           ],
           "shinR": [
-            -24.87,
-            74.15,
-            0.56
+            -24.9,
+            74.21,
+            0.57
           ],
           "shinL": [
-            24.87,
-            74.15,
-            0.56
+            24.9,
+            74.21,
+            0.57
           ],
           "footR": [
-            -31.6,
-            17.77,
+            -31.63,
+            17.79,
             1.4
           ],
           "footL": [
-            31.6,
-            17.77,
+            31.63,
+            17.79,
             1.4
           ]
         },
@@ -11947,7 +11943,7 @@
           "head_sensor": {
             "worldPos": [
               0.0,
-              206.87,
+              207.05,
               0.0
             ],
             "rot": [
@@ -11955,84 +11951,84 @@
               0.0,
               0.0
             ],
-            "scale": 1.442,
-            "headEarOuterX": 9.71
+            "scale": 1.443,
+            "headEarOuterX": 9.72
           },
           "chest_armor": {
             "worldPos": [
               0.0,
-              173.42,
-              21.46
+              173.57,
+              21.48
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.403,
+            "scale": 1.404,
             "upperBevelDeg": 42.0
           },
           "dorsal_pack": {
             "worldPos": [
               0.0,
-              173.42,
-              -16.94
+              173.57,
+              -16.95
             ],
             "rot": [
               0.0,
               0.0,
               0.0
             ],
-            "scale": 1.673,
-            "waistTopY": 143.94,
+            "scale": 1.675,
+            "waistTopY": 144.07,
             "minBellClearanceMm": 1.8
           },
           "shoulder_pods": {
             "worldPos": [
               0.0,
-              190.49,
+              190.66,
               0.0
             ],
-            "scale": 1.622,
+            "scale": 1.623,
             "rightAnchor": {
               "outOffset": 2.4,
-              "y": 214.16,
+              "y": 214.34,
               "z": 0.0
             },
             "leftAnchor": {
               "outOffset": 2.4,
-              "y": 214.16,
+              "y": 214.34,
               "z": 0.0
             },
             "shoulderDome": {
-              "tpX": 59.51,
-              "tpY": 196.52,
+              "tpX": 59.56,
+              "tpY": 196.69,
               "tpZ": 0.0,
-              "rX": 23.48,
-              "rY": 24.33,
-              "rZ": 16.55
+              "rX": 23.5,
+              "rY": 24.35,
+              "rZ": 16.56
             },
-            "solidWallX": 76.08,
-            "minInnerAbsX": 39.85,
+            "solidWallX": 76.14,
+            "minInnerAbsX": 39.88,
             "hornExclusionBoxes": []
           },
           "aux_weapon": {
             "worldPos": [
-              -45.66,
-              108.16,
-              10.72
+              -45.7,
+              108.25,
+              10.73
             ],
             "rot": [
               0.76,
               0.0,
               0.0
             ],
-            "scale": 1.377
+            "scale": 1.378
           },
           "aux_shield": {
             "worldPos": [
-              53.46,
-              130.14,
+              53.51,
+              130.26,
               5.35
             ],
             "rot": [
@@ -12040,12 +12036,12 @@
               0.0,
               0.0
             ],
-            "scale": 1.75
+            "scale": 1.752
           },
           "waist_ordnance": {
             "worldPos": [
               0.0,
-              144.72,
+              144.84,
               3.35
             ],
             "rot": [
@@ -12053,16 +12049,16 @@
               0.0,
               0.0
             ],
-            "scale": 1.622
+            "scale": 1.623
           },
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              39.99,
+              40.03,
               -1.0
             ],
-            "scale": 1.596,
-            "wallX": 48.65,
+            "scale": 1.597,
+            "wallX": 48.69,
             "wallZ": -2.7,
             "flareDeg": 1.5,
             "yawDeg": 2.5
