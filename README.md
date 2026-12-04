@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-04 17:01 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1034`
+> **Last Synchronized:** `2026-12-04 17:05 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1044`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1034 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1044 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1059,3 +1059,13 @@ mecha-assets/
 | `GXM-GEN-CHS-1032` | **RX-78NT-1 Newtype Research Chest Armor** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,200 kg | `7f55c415973d…` | [`llm_gen_chest_armor_128_cb3723.glb`](models/parts/llm_gen_chest_armor_128_cb3723.glb) |
 | `GXM-GEN-SHL-1033` | **RX-93-ν2 Hi-ν Fin Funnel Binder Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 840 kg | `5519c4f252a2…` | [`llm_gen_shoulder_pods_128_bbaf79.glb`](models/parts/llm_gen_shoulder_pods_128_bbaf79.glb) |
 | `GXM-GEN-WST-1034` | **RX-93 ν Gundam Waist Beam‑Cannon Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 850 kg | `ec728b5369fa…` | [`llm_gen_waist_ordnance_128_1530bf.glb`](models/parts/llm_gen_waist_ordnance_128_1530bf.glb) |
+| `GXM-GEN-LEG-1035` | **RX-78-02 Nu Vanguard Aero Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,150 kg | `e739ec651c14…` | [`llm_gen_leg_thrusters_128_1e8304.glb`](models/parts/llm_gen_leg_thrusters_128_1e8304.glb) |
+| `GXM-GEN-WPN-1036` | **RX-78-02 Auxiliary Tri-Barrel Grenade Cannon Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `2826746c39b1…` | [`llm_gen_aux_weapon_128_7c8de5.glb`](models/parts/llm_gen_aux_weapon_128_7c8de5.glb) |
+| `GXM-GEN-SHD-1037` | **RX-121-1 Gundam TR-1 Hazel Custom Advanced Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,200 kg | `eac2afca55ae…` | [`llm_gen_aux_shield_128_59e115.glb`](models/parts/llm_gen_aux_shield_128_59e115.glb) |
+| `GXM-GEN-DPK-1038` | **LM314V21 Victory 2 Core Block Orbital Booster** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `dbe8857291a1…` | [`llm_gen_dorsal_pack_128_0eb338.glb`](models/parts/llm_gen_dorsal_pack_128_0eb338.glb) |
+| `GXM-GEN-HED-1039` | **EWAC GM Scout Sensor Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 950 kg | `5d764ec6dec1…` | [`llm_gen_head_sensor_129_8484fd.glb`](models/parts/llm_gen_head_sensor_129_8484fd.glb) |
+| `GXM-GEN-CHS-1040` | **GN-005 Gundam Virtue GN Chest Armor** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 2,800 kg | `ed5baf98861c…` | [`llm_gen_chest_armor_129_844604.glb`](models/parts/llm_gen_chest_armor_129_844604.glb) |
+| `GXM-GEN-SHL-1041` | **RX-78GP02A Physalis Nuclear Launcher Shoulder Pods (Zeon Assault)** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,200 kg | `a6c75d45d521…` | [`llm_gen_shoulder_pods_129_b98a9b.glb`](models/parts/llm_gen_shoulder_pods_129_b98a9b.glb) |
+| `GXM-GEN-WST-1042` | **MS-09 Dom Hovercraft Waist Ambac & Grenade Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 4,200 kg | `e41e704daa40…` | [`llm_gen_waist_ordnance_129_e0977c.glb`](models/parts/llm_gen_waist_ordnance_129_e0977c.glb) |
+| `GXM-GEN-LEG-1043` | **RX-78-02 HP‑24 Nu Vanguard Hover Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 820 kg | `ea5c072f7633…` | [`llm_gen_leg_thrusters_129_f48562.glb`](models/parts/llm_gen_leg_thrusters_129_f48562.glb) |
+| `GXM-GEN-WPN-1044` | **RX-78-02 Side-7 Hyper Bazooka Mace Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 4,200 kg | `d540f605aadf…` | [`llm_gen_aux_weapon_129_1b517f.glb`](models/parts/llm_gen_aux_weapon_129_1b517f.glb) |
