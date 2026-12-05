@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-04 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1054`
+> **Last Synchronized:** `2026-12-05 05:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1064`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1054 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1064 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1079,3 +1079,13 @@ mecha-assets/
 | `GXM-GEN-WPN-1052` | **RX-78-02 Side-7 Hyper Bazooka Scatter Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,850 kg | `7b1c413904f0…` | [`llm_gen_aux_weapon_130_8c42f0.glb`](models/parts/llm_gen_aux_weapon_130_8c42f0.glb) |
 | `GXM-GEN-SHD-1053` | **OZ-00MS Tallgeese HP-07 Heavy Bunker Shield Mk.I** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,800 kg | `5a60a1db6da5…` | [`llm_gen_aux_shield_130_bb3b57.glb`](models/parts/llm_gen_aux_shield_130_bb3b57.glb) |
 | `GXM-GEN-DPK-1054` | **LM314V21 Victory 2 Core-Block Swivel Booster** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `f2c8ba3193ee…` | [`llm_gen_dorsal_pack_130_057c35.glb`](models/parts/llm_gen_dorsal_pack_130_057c35.glb) |
+| `GXM-GEN-HED-1055` | **00 Gundam Cranial Sensor Array Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `5af558c8b6f4…` | [`llm_gen_head_sensor_131_15ddc6.glb`](models/parts/llm_gen_head_sensor_131_15ddc6.glb) |
+| `GXM-GEN-CHS-1056` | **MSM-07 Z'Gok Heavy Armor Cuirass** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 2,000 kg | `378d1897b056…` | [`llm_gen_chest_armor_131_515422.glb`](models/parts/llm_gen_chest_armor_131_515422.glb) |
+| `GXM-GEN-SHL-1057` | **GN-005 Virtue Twin Mega Beam Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 2,400 kg | `edf2ab91ee19…` | [`llm_gen_shoulder_pods_131_5de7e4.glb`](models/parts/llm_gen_shoulder_pods_131_5de7e4.glb) |
+| `GXM-GEN-WST-1058` | **MSN-04 Sazabi Waist Thruster & Missile Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 2,800 kg | `bcfc777265dd…` | [`llm_gen_waist_ordnance_131_47e58d.glb`](models/parts/llm_gen_waist_ordnance_131_47e58d.glb) |
+| `GXM-GEN-LEG-1059` | **RX-78-02 Gundam Hyper‑Fuel Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `025a6f054220…` | [`llm_gen_leg_thrusters_131_bc4f62.glb`](models/parts/llm_gen_leg_thrusters_131_bc4f62.glb) |
+| `GXM-GEN-WPN-1060` | **RX-78-02 Auxiliary Double Beam Glaive Twinblade (Federation RX)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `b017843672a8…` | [`llm_gen_aux_weapon_131_a43fb2.glb`](models/parts/llm_gen_aux_weapon_131_a43fb2.glb) |
+| `GXM-GEN-SHD-1061` | **XXXG-01SR Sandrock Desert Commander Auxiliary Shield Mk.II** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,300 kg | `a90060568a8b…` | [`llm_gen_aux_shield_131_6a2452.glb`](models/parts/llm_gen_aux_shield_131_6a2452.glb) |
+| `GXM-GEN-DPK-1062` | **RX-93-ν2 Hi-ν Hexa-Funnel Psycommu Halo Array** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `a03f74860f7d…` | [`llm_gen_dorsal_pack_131_b72184.glb`](models/parts/llm_gen_dorsal_pack_131_b72184.glb) |
+| `GXM-GEN-HED-1063` | **GAT-X102 Phase Shift Igelstellung CIWS Head** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 800 kg | `f8409f613cda…` | [`llm_gen_head_sensor_132_47c0a8.glb`](models/parts/llm_gen_head_sensor_132_47c0a8.glb) |
+| `GXM-GEN-CHS-1064` | **GAT-X102 Duel Gundam Phase-Shift V-Crest Pectoral** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,850 kg | `bff8e0d1cfe7…` | [`llm_gen_chest_armor_132_a50cde.glb`](models/parts/llm_gen_chest_armor_132_a50cde.glb) |
