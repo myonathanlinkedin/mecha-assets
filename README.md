@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-05 23:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1094`
+> **Last Synchronized:** `2026-12-06 05:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1104`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1094 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1104 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1119,3 +1119,13 @@ mecha-assets/
 | `GXM-GEN-WPN-1092` | **RX-78-02 Gundam Beam Battleaxe Twin Guard Wings (Unicorn Destroy)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,850 kg | `7e86abfbc760…` | [`llm_gen_aux_weapon_135_12a594.glb`](models/parts/llm_gen_aux_weapon_135_12a594.glb) |
 | `GXM-GEN-SHD-1093` | **MSN-06S Sinanju Stein CQC Breacher Buckler** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 840 kg | `13a4ffdb0d5d…` | [`llm_gen_aux_shield_135_427ac5.glb`](models/parts/llm_gen_aux_shield_135_427ac5.glb) |
 | `GXM-GEN-DPK-1094` | **RX-160S Byarlant Custom Dorsal Thruster Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,800 kg | `9d3adb0085ed…` | [`llm_gen_dorsal_pack_135_5c4c05.glb`](models/parts/llm_gen_dorsal_pack_135_5c4c05.glb) |
+| `GXM-GEN-HED-1095` | **LM314V21 V2 Gundam Core-Block Recon Cranial Array** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 840 kg | `d3f6132dd8a6…` | [`llm_gen_head_sensor_136_9719ab.glb`](models/parts/llm_gen_head_sensor_136_9719ab.glb) |
+| `GXM-GEN-CHS-1096` | **ZGMF-X13A Providence Reactor Chest Armor** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,500 kg | `aaa2bee35503…` | [`llm_gen_chest_armor_136_fb4cf3.glb`](models/parts/llm_gen_chest_armor_136_fb4cf3.glb) |
+| `GXM-GEN-SHL-1097` | **MSN-06S Sinanju Zeonic Beam Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 4,200 kg | `009ed9e3ec6d…` | [`llm_gen_shoulder_pods_136_84838e.glb`](models/parts/llm_gen_shoulder_pods_136_84838e.glb) |
+| `GXM-GEN-WST-1098` | **GN-003 Gundam Kyrios Saber Quickdraw Rear Ambac Verniers (Wing Zero Pear** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 2,120 kg | `a542abfe0125…` | [`llm_gen_waist_ordnance_136_14665f.glb`](models/parts/llm_gen_waist_ordnance_136_14665f.glb) |
+| `GXM-GEN-LEG-1099` | **RX-78-02 Hathaway Ram‑Spike Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `168132172219…` | [`llm_gen_leg_thrusters_136_cae922.glb`](models/parts/llm_gen_leg_thrusters_136_cae922.glb) |
+| `GXM-GEN-WPN-1100` | **RX-78-02 Auxiliary Beam Magnum Mk.III 'Side Drum Capacitor'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `c5c297ce99c8…` | [`llm_gen_aux_weapon_136_c2cb1c.glb`](models/parts/llm_gen_aux_weapon_136_c2cb1c.glb) |
+| `GXM-GEN-SHD-1101` | **GAT-X207 Blitz Gundam Heavy Tower Top Ram Spikes (Gouf Cobalt)** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 4,420 kg | `610c2b5c0b36…` | [`llm_gen_aux_shield_136_6ffa94.glb`](models/parts/llm_gen_aux_shield_136_6ffa94.glb) |
+| `GXM-GEN-DPK-1102` | **ZGMF-X10A Freedom Phase‑Shift Aero‑Binder Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,300 kg | `c58c071c0a7f…` | [`llm_gen_dorsal_pack_136_61765f.glb`](models/parts/llm_gen_dorsal_pack_136_61765f.glb) |
+| `GXM-GEN-HED-1103` | **LM314V21 V2 Core-Block Sensor Array** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `a1f4946aefc8…` | [`llm_gen_head_sensor_137_b9cc0e.glb`](models/parts/llm_gen_head_sensor_137_b9cc0e.glb) |
+| `GXM-GEN-CHS-1104` | **PMX-003 The-O Aero-Intake Armor** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,200 kg | `1c16f5324983…` | [`llm_gen_chest_armor_137_98f658.glb`](models/parts/llm_gen_chest_armor_137_98f658.glb) |
