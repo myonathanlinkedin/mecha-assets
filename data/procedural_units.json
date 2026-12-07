@@ -20,10 +20,10 @@
       "baseThrust": 63900,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx02_paladin.glb?v=343f5960",
-      "glbUrl": "./assets/mecha/models/units/unit_vx02_paladin.glb?v=343f5960",
-      "sha256": "343f59608274330639fb384d16ee767bccb7a54d853a42be29ee4bf13342cade",
-      "fileSizeBytes": 2678920,
+      "glbPath": "models/units/unit_vx02_paladin.glb?v=873e95c8",
+      "glbUrl": "./assets/mecha/models/units/unit_vx02_paladin.glb?v=873e95c8",
+      "sha256": "873e95c8de202e3a8ccaf341e965cb2a674f35a49d3d58bd24ccee0bcf24767e",
+      "fileSizeBytes": 2695840,
       "desc": "Pure Vanguard-lineage 18.8m Orbital Assault Commander Frame inheriting VX-01's 23-bone articulated inner skeleton with a Quad V-Fin commander crown, forward-swept midnight-navy pectoral prow, dual-tier layered knight pauldrons, extended long-coat front skirts, high-mobility calf vernier cowls, quad-vernier commander backpack, bullpup beam rifle, and faceted kite tower shield.",
       "packColors": {
         "primary": 13818078,
@@ -212,8 +212,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_secondary",
+            "chest_cockpit_hatch_bay_gold"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -335,12 +335,12 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.27,
+              38.37,
               -1.0
             ],
             "scale": 1.311,
-            "wallX": 34.31,
-            "wallZ": -3.82,
+            "wallX": 34.03,
+            "wallZ": -4.02,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -402,10 +402,10 @@
       "baseThrust": 61800,
       "dorsalZ": -11.66,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx03_valkyrie.glb?v=5329c06d",
-      "glbUrl": "./assets/mecha/models/units/unit_vx03_valkyrie.glb?v=5329c06d",
-      "sha256": "5329c06d53f5130a1efd084d575d8de2871396896da5372e08a972ca512d8b52",
-      "fileSizeBytes": 2682988,
+      "glbPath": "models/units/unit_vx03_valkyrie.glb?v=f7ed52c3",
+      "glbUrl": "./assets/mecha/models/units/unit_vx03_valkyrie.glb?v=f7ed52c3",
+      "sha256": "f7ed52c384214293cd64bd6264b20f7037b1793c080c89332be9b70597d18ed8",
+      "fileSizeBytes": 2702920,
       "desc": "Pure Vanguard-lineage 18.6m High-Altitude Wing-Binder Anti-Ship Greatsword Interceptor synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_blade_antenna_valkyrie, vx_split_intake_striker, vx_swept_wing_pauldron, vx_aero_wing_stabilizer, vx_anti_ship_greatsword, vx_winged_aero_buckler).",
       "packColors": {
         "primary": 13949149,
@@ -592,8 +592,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_dark",
+            "chest_cockpit_hatch_bay_secondary",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -716,13 +716,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              36.64,
+              38.77,
               -1.0
             ],
             "scale": 1.327,
-            "wallX": 36.29,
+            "wallX": 35.8,
             "wallZ": -4.07,
-            "flareDeg": 1.79,
+            "flareDeg": 2.1,
             "yawDeg": 2.5
           }
         },
@@ -783,10 +783,10 @@
       "baseThrust": 70200,
       "dorsalZ": -12.14,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx04_bastion.glb?v=0675fec4",
-      "glbUrl": "./assets/mecha/models/units/unit_vx04_bastion.glb?v=0675fec4",
-      "sha256": "0675fec4cca44fcc80288534b796b90b3d21142a4171cf66255ee8c91261afd2",
-      "fileSizeBytes": 2953080,
+      "glbPath": "models/units/unit_vx04_bastion.glb?v=3853fec5",
+      "glbUrl": "./assets/mecha/models/units/unit_vx04_bastion.glb?v=3853fec5",
+      "sha256": "3853fec5caf302588cf61298b6c0660917df5b8488393682736ca2ced647113c",
+      "fileSizeBytes": 2970560,
       "desc": "Pure Vanguard-lineage 19.4m Heavy Full-Armor Chobham Hyper-Bazooka Assault Frame synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_visor_sniper_gm, vx_chobham_slab_heavy, vx_high_flange_thruster, vx_heavy_rail_cannon_pack, vx_hyper_bazooka, vx_chobham_breacher_shield).",
       "packColors": {
         "primary": 13620168,
@@ -979,8 +979,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_secondary",
+            "chest_cockpit_hatch_bay_primary"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -1102,11 +1102,11 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              38.21,
+              40.37,
               -1.0
             ],
             "scale": 1.349,
-            "wallX": 40.28,
+            "wallX": 40.04,
             "wallZ": -3.57,
             "flareDeg": 1.5,
             "yawDeg": 2.5
@@ -1169,10 +1169,10 @@
       "baseThrust": 66000,
       "dorsalZ": -11.9,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx05_seraph.glb?v=dfabe65b",
-      "glbUrl": "./assets/mecha/models/units/unit_vx05_seraph.glb?v=dfabe65b",
-      "sha256": "dfabe65baedb032b81a737fe7c2a4340279839542f904bc75395fbfbb371377c",
-      "fileSizeBytes": 2758040,
+      "glbPath": "models/units/unit_vx05_seraph.glb?v=73c3227c",
+      "glbUrl": "./assets/mecha/models/units/unit_vx05_seraph.glb?v=73c3227c",
+      "sha256": "73c3227c631103a8d243129a021aa929503e1b49d957e85750bf9a0a2e4a3654",
+      "fileSizeBytes": 2777972,
       "desc": "Pure Vanguard-lineage 19.0m X-Wing Orbital Superiority Beam-Halberd & Forearm-Railgun Ace synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_awacs_crown_crest, vx_high_collar_command, vx_layered_knight_pauldron, vx_xwing_quad_fin_pack, vx_beam_halberd_axe, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 13883359,
@@ -1361,8 +1361,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_accent",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -1485,13 +1485,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.43,
+              39.61,
               -1.0
             ],
             "scale": 1.333,
-            "wallX": 37.07,
+            "wallX": 36.57,
             "wallZ": -4.08,
-            "flareDeg": 1.79,
+            "flareDeg": 2.1,
             "yawDeg": 2.5
           }
         },
@@ -1552,10 +1552,10 @@
       "baseThrust": 59700,
       "dorsalZ": -11.54,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx06_sentinel.glb?v=7a7dd374",
-      "glbUrl": "./assets/mecha/models/units/unit_vx06_sentinel.glb?v=7a7dd374",
-      "sha256": "7a7dd374231e976a699cbab9577012b5c35aa0a5c6e4ffb0cb452dfb3f9497df",
-      "fileSizeBytes": 2912880,
+      "glbPath": "models/units/unit_vx06_sentinel.glb?v=64c3e0a6",
+      "glbUrl": "./assets/mecha/models/units/unit_vx06_sentinel.glb?v=64c3e0a6",
+      "sha256": "64c3e0a6f90cd469763ff45983c61ee3d10ca6e0e64c6e9e8c09a5b0d953c98a",
+      "fileSizeBytes": 2930440,
       "desc": "Pure Vanguard-lineage 18.4m Long-Range Precision Sniper & Propellant-Tank Recon Vanguard synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_visor_sniper_gm, vx_split_intake_striker, vx_swept_wing_pauldron, vx_twin_nozzle_saber_rack, vx_long_sniper_rifle, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 13160664,
@@ -1744,8 +1744,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_secondary",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -1868,11 +1868,11 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              36.24,
+              38.29,
               -1.0
             ],
             "scale": 1.28,
-            "wallX": 38.2,
+            "wallX": 37.98,
             "wallZ": -3.45,
             "flareDeg": 1.5,
             "yawDeg": 2.5
@@ -1935,10 +1935,10 @@
       "baseThrust": 58700,
       "dorsalZ": -11.48,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx07_tempest.glb?v=e204dfd7",
-      "glbUrl": "./assets/mecha/models/units/unit_vx07_tempest.glb?v=e204dfd7",
-      "sha256": "e204dfd72b3d995a2a1840799ac9f1437468bb57841df5b4c4b7df7363a3fe15",
-      "fileSizeBytes": 2786256,
+      "glbPath": "models/units/unit_vx07_tempest.glb?v=b2a98913",
+      "glbUrl": "./assets/mecha/models/units/unit_vx07_tempest.glb?v=b2a98913",
+      "sha256": "b2a989131b86bd901e72b4ac452a6cd38feda2ee4eb7b45d61bd511015d5b0e1",
+      "fileSizeBytes": 2802976,
       "desc": "Pure Vanguard-lineage 18.3m Close-Quarters Burst-Carbine & Twin Booster-Lance Strike Frame synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_blade_antenna_valkyrie, vx_high_collar_command, vx_high_flange_thruster, vx_twin_booster_lance_pack, vx_heavy_burst_carbine, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 14080735,
@@ -2128,8 +2128,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_dark",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -2252,12 +2252,12 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              36.29,
+              37.37,
               -1.0
             ],
             "scale": 1.305,
-            "wallX": 33.41,
-            "wallZ": -3.76,
+            "wallX": 33.14,
+            "wallZ": -4.0,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -2319,10 +2319,10 @@
       "baseThrust": 71200,
       "dorsalZ": -12.2,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx08_solaris.glb?v=ea00bc52",
-      "glbUrl": "./assets/mecha/models/units/unit_vx08_solaris.glb?v=ea00bc52",
-      "sha256": "ea00bc527387cb61c67e8b8a463ba3b9bd918911aa0fad3bfee6e6df824caa7e",
-      "fileSizeBytes": 2798308,
+      "glbPath": "models/units/unit_vx08_solaris.glb?v=33759450",
+      "glbUrl": "./assets/mecha/models/units/unit_vx08_solaris.glb?v=33759450",
+      "sha256": "33759450d1ebf6ea287cb323ee56ee8c32b0a483c0aa5d80e0dd3fc03bf714db",
+      "fileSizeBytes": 2818060,
       "desc": "Pure Vanguard-lineage 19.5m Heavy Firepower Twin-Autocannon & Gull-Wing Solar-Cannon Command Unit synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_awacs_crown_crest, vx_chobham_slab_heavy, vx_swept_wing_pauldron, vx_solar_halo_ring_pack, vx_twin_beam_carbine, vx_hex_coffin_shield).",
       "packColors": {
         "primary": 12173513,
@@ -2513,8 +2513,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_secondary",
+            "chest_cockpit_hatch_bay_gold"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -2636,13 +2636,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              38.41,
+              40.65,
               -1.0
             ],
             "scale": 1.368,
-            "wallX": 38.05,
+            "wallX": 37.53,
             "wallZ": -4.19,
-            "flareDeg": 1.79,
+            "flareDeg": 2.1,
             "yawDeg": 2.5
           }
         },
@@ -2703,10 +2703,10 @@
       "baseThrust": 57600,
       "dorsalZ": -11.42,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx09_hyperion.glb?v=03a9b397",
-      "glbUrl": "./assets/mecha/models/units/unit_vx09_hyperion.glb?v=03a9b397",
-      "sha256": "03a9b3972c8279713423f7e7ce8fd79ff17baf7d652040cbc6645604eb3db5b5",
-      "fileSizeBytes": 2794612,
+      "glbPath": "models/units/unit_vx09_hyperion.glb?v=047e0d1a",
+      "glbUrl": "./assets/mecha/models/units/unit_vx09_hyperion.glb?v=047e0d1a",
+      "sha256": "047e0d1acee9cc7f2f96596873843959d2a89850d469cb4ef4b3d3796ae3be99",
+      "fileSizeBytes": 2812136,
       "desc": "Pure Vanguard-lineage 18.2m Stealth Low-Delta Drop-Binder Greatsword & Forearm-Railgun Ace synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_visor_sniper_gm, vx_split_intake_striker, vx_chamfer_block_std, vx_stealth_delta_cloak_pack, vx_anti_ship_greatsword, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 13818080,
@@ -2893,8 +2893,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_dark",
+            "chest_cockpit_hatch_bay_secondary",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -3017,11 +3017,11 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              35.85,
+              37.88,
               -1.0
             ],
             "scale": 1.266,
-            "wallX": 37.79,
+            "wallX": 37.56,
             "wallZ": -3.43,
             "flareDeg": 1.5,
             "yawDeg": 2.5
@@ -3084,10 +3084,10 @@
       "baseThrust": 68100,
       "dorsalZ": -12.02,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx10_eclipse.glb?v=b50c8073",
-      "glbUrl": "./assets/mecha/models/units/unit_vx10_eclipse.glb?v=b50c8073",
-      "sha256": "b50c8073cec7e4380524233026c719ee365f1bc1489d84d720c1f3fb21e5bbba",
-      "fileSizeBytes": 2750892,
+      "glbPath": "models/units/unit_vx10_eclipse.glb?v=b464a0e2",
+      "glbUrl": "./assets/mecha/models/units/unit_vx10_eclipse.glb?v=b464a0e2",
+      "sha256": "b464a0e2a070c73829a8c4e481ad04e9437804a5ae4cc1e24232634e0f820431",
+      "fileSizeBytes": 2770728,
       "desc": "Pure Vanguard-lineage 19.2m Heavy Bazooka & Hexa-Fin Overdrive Aero-Blade Ace synthesized deterministically in Python on VX-01's 25-bone articulated skeleton (vx_quad_vfin_commander, vx_chobham_slab_heavy, vx_layered_knight_pauldron, vx_overdrive_hexa_fin_pack, vx_hyper_bazooka, vx_winged_aero_buckler).",
       "packColors": {
         "primary": 13620700,
@@ -3276,8 +3276,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_secondary",
+            "chest_cockpit_hatch_bay_primary"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -3399,13 +3399,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.83,
+              40.03,
               -1.0
             ],
             "scale": 1.34,
-            "wallX": 37.46,
+            "wallX": 36.95,
             "wallZ": -4.11,
-            "flareDeg": 1.79,
+            "flareDeg": 2.1,
             "yawDeg": 2.5
           }
         },
@@ -3466,10 +3466,10 @@
       "baseThrust": 63900,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx11_valkyrie_11.glb?v=39aa1b9a",
-      "glbUrl": "./assets/mecha/models/units/unit_vx11_valkyrie_11.glb?v=39aa1b9a",
-      "sha256": "39aa1b9a1f6700e7f49f606e1c067cd62978506e7b3122e461769745ce4d2ab7",
-      "fileSizeBytes": 2822032,
+      "glbPath": "models/units/unit_vx11_valkyrie_11.glb?v=84a81033",
+      "glbUrl": "./assets/mecha/models/units/unit_vx11_valkyrie_11.glb?v=84a81033",
+      "sha256": "84a810334ebda37b3bb10f94b9b22ee3dd5a3a0342113b77428282c02f8888bf",
+      "fileSizeBytes": 2751680,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 18.8m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-11) synthesized deterministically in Python (vx_awacs_crown_crest, vx_chamfer_block_std, vx_quad_vernier_commander, vx_beam_halberd_axe, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 13620168,
@@ -3658,8 +3658,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_dark"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -3781,13 +3781,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.01,
+              39.17,
               -1.0
             ],
             "scale": 1.318,
-            "wallX": 39.02,
-            "wallZ": -3.5,
-            "flareDeg": 1.5,
+            "wallX": 36.17,
+            "wallZ": -4.04,
+            "flareDeg": 2.1,
             "yawDeg": 2.5
           }
         },
@@ -3842,16 +3842,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.8 m (226 Smooth CAD Nodes)",
+      "heightStr": "18.8 m (228 Smooth CAD Nodes)",
       "massKg": 26700,
       "reactorKw": 3800,
       "baseThrust": 63900,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx12_tempest_12.glb?v=fbef4549",
-      "glbUrl": "./assets/mecha/models/units/unit_vx12_tempest_12.glb?v=fbef4549",
-      "sha256": "fbef4549b04b37f89e974d13efcdad4ee6f532e531be081b638f706aa9712ed7",
-      "fileSizeBytes": 2666956,
+      "glbPath": "models/units/unit_vx12_tempest_12.glb?v=1a386797",
+      "glbUrl": "./assets/mecha/models/units/unit_vx12_tempest_12.glb?v=1a386797",
+      "sha256": "1a3867972424cd9db569414fcf1491e4d5737507702eb5d8104c27a2e78c5c4d",
+      "fileSizeBytes": 2695376,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 18.8m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-12) synthesized deterministically in Python (vx_visor_sniper_gm, vx_chamfer_block_std, vx_stealth_delta_cloak_pack, vx_twin_beam_carbine, vx_winged_aero_buckler).",
       "packColors": {
         "primary": 13883359,
@@ -4038,8 +4038,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_secondary"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -4161,13 +4161,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.02,
+              38.37,
               -1.0
             ],
             "scale": 1.307,
-            "wallX": 36.67,
+            "wallX": 34.03,
             "wallZ": -4.0,
-            "flareDeg": 1.79,
+            "flareDeg": 1.5,
             "yawDeg": 2.5
           }
         },
@@ -4222,16 +4222,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "19.1 m (228 Smooth CAD Nodes)",
+      "heightStr": "19.1 m (226 Smooth CAD Nodes)",
       "massKg": 27600,
       "reactorKw": 3930,
       "baseThrust": 67100,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx13_strider_13.glb?v=c963e9a6",
-      "glbUrl": "./assets/mecha/models/units/unit_vx13_strider_13.glb?v=c963e9a6",
-      "sha256": "c963e9a68f88ecfb120dba9718fbdfa98be7eb2a11c68a847cdf028d2d832498",
-      "fileSizeBytes": 2634140,
+      "glbPath": "models/units/unit_vx13_strider_13.glb?v=070503dc",
+      "glbUrl": "./assets/mecha/models/units/unit_vx13_strider_13.glb?v=070503dc",
+      "sha256": "070503dc2132b3a36a203b656f73e1bca44bfb20215f4a23d7a985c30e563232",
+      "fileSizeBytes": 2730516,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 19.1m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-13) synthesized deterministically in Python (vx_twin_vfin_classic, vx_high_flange_thruster, vx_stealth_delta_cloak_pack, vx_anti_ship_greatsword, vx_chobham_breacher_shield).",
       "packColors": {
         "primary": 13160664,
@@ -4417,8 +4417,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_accent",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -4541,12 +4541,12 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.27,
+              39.11,
               -1.0
             ],
             "scale": 1.311,
-            "wallX": 34.31,
-            "wallZ": -3.82,
+            "wallX": 38.79,
+            "wallZ": -3.5,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -4608,10 +4608,10 @@
       "baseThrust": 68100,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx14_bastion_14.glb?v=b702195f",
-      "glbUrl": "./assets/mecha/models/units/unit_vx14_bastion_14.glb?v=b702195f",
-      "sha256": "b702195f20692a4a886dc010176e32a3aff3856edf389924671f07ecc99c6cd0",
-      "fileSizeBytes": 2877244,
+      "glbPath": "models/units/unit_vx14_bastion_14.glb?v=4074f15c",
+      "glbUrl": "./assets/mecha/models/units/unit_vx14_bastion_14.glb?v=4074f15c",
+      "sha256": "4074f15c32613649b085701bcbfc8a7c5366c8fbba4b8281826e481e1d21ecaf",
+      "fileSizeBytes": 2806904,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 19.2m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-14) synthesized deterministically in Python (vx_visor_sniper_gm, vx_layered_knight_pauldron, vx_xwing_quad_fin_pack, vx_heavy_burst_carbine, vx_chobham_breacher_shield).",
       "packColors": {
         "primary": 14080735,
@@ -4800,8 +4800,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_secondary",
+            "chest_cockpit_hatch_bay_primary",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -4924,13 +4924,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.01,
+              39.17,
               -1.0
             ],
             "scale": 1.307,
-            "wallX": 39.02,
-            "wallZ": -3.5,
-            "flareDeg": 1.5,
+            "wallX": 36.17,
+            "wallZ": -4.0,
+            "flareDeg": 2.1,
             "yawDeg": 2.5
           }
         },
@@ -4985,16 +4985,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.8 m (227 Smooth CAD Nodes)",
+      "heightStr": "18.8 m (229 Smooth CAD Nodes)",
       "massKg": 26700,
       "reactorKw": 3800,
       "baseThrust": 63900,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx15_guardian_15.glb?v=b7c2c9ec",
-      "glbUrl": "./assets/mecha/models/units/unit_vx15_guardian_15.glb?v=b7c2c9ec",
-      "sha256": "b7c2c9ecbb3d1db41609476489211871519631e67f1d17112cc4df4c3372721c",
-      "fileSizeBytes": 2745380,
+      "glbPath": "models/units/unit_vx15_guardian_15.glb?v=37736c67",
+      "glbUrl": "./assets/mecha/models/units/unit_vx15_guardian_15.glb?v=37736c67",
+      "sha256": "37736c677f9da2a32970c077adced23548361eeab7a70f4ece52f4d4ba64a848",
+      "fileSizeBytes": 2773796,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 18.8m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-15) synthesized deterministically in Python (vx_twin_vfin_classic, vx_chamfer_block_std, vx_twin_nozzle_saber_rack, vx_hyper_bazooka, vx_forearm_twin_railgun).",
       "packColors": {
         "primary": 12173513,
@@ -5183,8 +5183,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_dark",
+            "chest_cockpit_hatch_bay_secondary"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -5306,13 +5306,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.02,
+              38.37,
               -1.0
             ],
             "scale": 1.311,
-            "wallX": 36.67,
+            "wallX": 34.03,
             "wallZ": -4.02,
-            "flareDeg": 1.79,
+            "flareDeg": 1.5,
             "yawDeg": 2.5
           }
         },
@@ -5367,16 +5367,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.4 m (228 Smooth CAD Nodes)",
+      "heightStr": "18.4 m (226 Smooth CAD Nodes)",
       "massKg": 25600,
       "reactorKw": 3630,
       "baseThrust": 59700,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx16_paladin_16.glb?v=b0669066",
-      "glbUrl": "./assets/mecha/models/units/unit_vx16_paladin_16.glb?v=b0669066",
-      "sha256": "b06690662e69748bcef16649c4c6666ad1a0e933dd20c8f76872c46c98c939d8",
-      "fileSizeBytes": 2676356,
+      "glbPath": "models/units/unit_vx16_paladin_16.glb?v=331c7040",
+      "glbUrl": "./assets/mecha/models/units/unit_vx16_paladin_16.glb?v=331c7040",
+      "sha256": "331c70407e56dc415ceaa273f3b943e4e988f5a14042c850e902702ae15d034a",
+      "fileSizeBytes": 2772732,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 18.4m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-16) synthesized deterministically in Python (vx_quad_vfin_commander, vx_layered_knight_pauldron, vx_aero_wing_stabilizer, vx_beam_saber_stock, vx_hex_coffin_shield).",
       "packColors": {
         "primary": 13818080,
@@ -5564,8 +5564,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_secondary",
+            "chest_cockpit_hatch_bay_gold"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -5687,12 +5687,12 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              37.27,
+              39.11,
               -1.0
             ],
             "scale": 1.311,
-            "wallX": 34.31,
-            "wallZ": -3.82,
+            "wallX": 38.79,
+            "wallZ": -3.5,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
@@ -5754,10 +5754,10 @@
       "baseThrust": 60800,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx17_seraph_17.glb?v=d7d6dd3c",
-      "glbUrl": "./assets/mecha/models/units/unit_vx17_seraph_17.glb?v=d7d6dd3c",
-      "sha256": "d7d6dd3c3e76d066768f02d6a27d66c7d2b1bf1c59430455908d0989ef79d2f2",
-      "fileSizeBytes": 2918064,
+      "glbPath": "models/units/unit_vx17_seraph_17.glb?v=ff24e1a2",
+      "glbUrl": "./assets/mecha/models/units/unit_vx17_seraph_17.glb?v=ff24e1a2",
+      "sha256": "ff24e1a29c7b8b8109fab5f8d5bf58422651911d90fbbd024d4418d0b4ba14ae",
+      "fileSizeBytes": 2848100,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 18.5m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-17) synthesized deterministically in Python (vx_awacs_crown_crest, vx_high_flange_thruster, vx_solar_halo_ring_pack, vx_long_sniper_rifle, vx_winged_aero_buckler).",
       "packColors": {
         "primary": 13620700,
@@ -5948,8 +5948,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent"
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_dark"
           ],
           "backpack_saber_hilts": {
             "l": "backpack_saber_hilt_primary_r",
@@ -6071,13 +6071,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              41.01,
+              39.17,
               -1.0
             ],
             "scale": 1.318,
-            "wallX": 38.69,
-            "wallZ": -3.5,
-            "flareDeg": 1.5,
+            "wallX": 36.17,
+            "wallZ": -4.04,
+            "flareDeg": 2.1,
             "yawDeg": 2.5
           }
         },
@@ -6132,16 +6132,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "18.5 m (233 Smooth CAD Nodes)",
+      "heightStr": "18.5 m (235 Smooth CAD Nodes)",
       "massKg": 25900,
       "reactorKw": 3670,
       "baseThrust": 60800,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx18_wing_18.glb?v=02d4f545",
-      "glbUrl": "./assets/mecha/models/units/unit_vx18_wing_18.glb?v=02d4f545",
-      "sha256": "02d4f5451b9beb9dc84de748a3207096ee70e0fca2b8df08d494fb3e0645244d",
-      "fileSizeBytes": 2858044,
+      "glbPath": "models/units/unit_vx18_wing_18.glb?v=dfbe7ae3",
+      "glbUrl": "./assets/mecha/models/units/unit_vx18_wing_18.glb?v=dfbe7ae3",
+      "sha256": "dfbe7ae3acef8ca878c19016e2a11c68dca4fcd1550e0585cf795ef681a56123",
+      "fileSizeBytes": 2883260,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 18.5m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-18) synthesized deterministically in Python (vx_visor_sniper_gm, vx_layered_knight_pauldron, vx_heavy_rail_cannon_pack, vx_long_sniper_rifle, vx_chobham_breacher_shield).",
       "packColors": {
         "primary": 13949149,
@@ -6334,8 +6334,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_secondary",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -6458,13 +6458,13 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              41.03,
+              38.37,
               -1.0
             ],
             "scale": 1.307,
-            "wallX": 36.3,
+            "wallX": 34.03,
             "wallZ": -4.0,
-            "flareDeg": 14.0,
+            "flareDeg": 1.5,
             "yawDeg": 2.5
           }
         },
@@ -6519,16 +6519,16 @@
       "isProceduralUnit": true,
       "isLocalExperiment": false,
       "hasNativeHandsEmpty": false,
-      "heightStr": "19.0 m (231 Smooth CAD Nodes)",
+      "heightStr": "19.0 m (229 Smooth CAD Nodes)",
       "massKg": 27300,
       "reactorKw": 3890,
       "baseThrust": 66000,
       "dorsalZ": -11.78,
       "defaultStance": "Sentinel",
-      "glbPath": "models/units/unit_vx19_valkyrie_19.glb?v=6259bff9",
-      "glbUrl": "./assets/mecha/models/units/unit_vx19_valkyrie_19.glb?v=6259bff9",
-      "sha256": "6259bff9fa61640612ee7818c42cff1a09d1668979aa4ddc7b687a7b1021693f",
-      "fileSizeBytes": 2713116,
+      "glbPath": "models/units/unit_vx19_valkyrie_19.glb?v=d601e988",
+      "glbUrl": "./assets/mecha/models/units/unit_vx19_valkyrie_19.glb?v=d601e988",
+      "sha256": "d601e988fda987ddb60c751b373cd1171c535b314a23deb65b2f6f1bf582eeca",
+      "fileSizeBytes": 2806408,
       "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 19.0m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-19) synthesized deterministically in Python (vx_visor_sniper_gm, vx_swept_wing_pauldron, vx_quad_vernier_commander, vx_bullpup_beam_rifle, vx_hex_coffin_shield).",
       "packColors": {
         "primary": 13620168,
@@ -6717,8 +6717,8 @@
           ],
           "native_shoulder_shield": [],
           "chest_hatch_doors": [
-            "chest_cockpit_hatch_primary",
-            "chest_cockpit_hatch_accent",
+            "chest_cockpit_hatch_frame_primary",
+            "chest_cockpit_hatch_bay_accent",
             "chest_reactor_optic"
           ],
           "backpack_saber_hilts": {
@@ -6841,12 +6841,12 @@
           "leg_thrusters": {
             "worldPos": [
               0.0,
-              39.29,
+              39.11,
               -1.0
             ],
             "scale": 1.307,
-            "wallX": 34.36,
-            "wallZ": -3.78,
+            "wallX": 38.79,
+            "wallZ": -3.5,
             "flareDeg": 1.5,
             "yawDeg": 2.5
           }
