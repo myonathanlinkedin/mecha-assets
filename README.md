@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-06 23:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1134`
+> **Last Synchronized:** `2026-12-07 05:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1144`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1134 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1144 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1159,3 +1159,13 @@ mecha-assets/
 | `GXM-GEN-WPN-1132` | **RX-78-02 Auxiliary Heavy Beam Magnum Capacitor Mk.IV** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 4,200 kg | `555bd2a9915c…` | [`llm_gen_aux_weapon_140_4f5381.glb`](models/parts/llm_gen_aux_weapon_140_4f5381.glb) |
 | `GXM-GEN-SHD-1133` | **RX-0 Unicorn Gundam UC-Project Hex Barricade** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `c6b771f290f1…` | [`llm_gen_aux_shield_140_72cb5b.glb`](models/parts/llm_gen_aux_shield_140_72cb5b.glb) |
 | `GXM-GEN-DPK-1134` | **Full Armor ZZ Gundam Dorsal Heavy‑Cannon Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,820 kg | `6f9312ef2ada…` | [`llm_gen_dorsal_pack_140_76d176.glb`](models/parts/llm_gen_dorsal_pack_140_76d176.glb) |
+| `GXM-GEN-HED-1135` | **RX-93 ν Gundam Cranial Sensor Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `a65023d9dba8…` | [`llm_gen_head_sensor_141_b5dc99.glb`](models/parts/llm_gen_head_sensor_141_b5dc99.glb) |
+| `GXM-GEN-CHS-1136` | **XXXG-01H Heavyarms Suppressive Fire Cuirass** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 4,200 kg | `e4de578f0c72…` | [`llm_gen_chest_armor_141_3d1092.glb`](models/parts/llm_gen_chest_armor_141_3d1092.glb) |
+| `GXM-GEN-SHL-1137` | **NZ-666 Kshatriya Mini-Missile Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,200 kg | `e5d044c1871b…` | [`llm_gen_shoulder_pods_141_3c7f53.glb`](models/parts/llm_gen_shoulder_pods_141_3c7f53.glb) |
+| `GXM-GEN-WST-1138` | **F91 Rear-Hip Rail & Vernier Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,200 kg | `9abb2c457333…` | [`llm_gen_waist_ordnance_141_b682ce.glb`](models/parts/llm_gen_waist_ordnance_141_b682ce.glb) |
+| `GXM-GEN-LEG-1139` | **RX-78-02 Advanced Hover Boost Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,800 kg | `6c29a4a8c57d…` | [`llm_gen_leg_thrusters_141_de019d.glb`](models/parts/llm_gen_leg_thrusters_141_de019d.glb) |
+| `GXM-GEN-WPN-1140` | **RX-78-02 Auxiliary Double Beam Glaive Mk.II (Federation RX)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `b4f07619c611…` | [`llm_gen_aux_weapon_141_d21f03.glb`](models/parts/llm_gen_aux_weapon_141_d21f03.glb) |
+| `GXM-GEN-SHD-1141` | **RX-0[N] Banshee Norn Armed Armor XC Hex-Barricade** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `987711b41f29…` | [`llm_gen_aux_shield_141_01db2f.glb`](models/parts/llm_gen_aux_shield_141_01db2f.glb) |
+| `GXM-GEN-DPK-1142` | **Wing Gundam Zero Quad‑Xwing Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 2,800 kg | `bdf7e3f88ab9…` | [`llm_gen_dorsal_pack_141_5afa0f.glb`](models/parts/llm_gen_dorsal_pack_141_5afa0f.glb) |
+| `GXM-GEN-HED-1143` | **MSA-0011 S Gundam Gundarium Gamma Heavy Sensor Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `148e54a44b33…` | [`llm_gen_head_sensor_142_693a37.glb`](models/parts/llm_gen_head_sensor_142_693a37.glb) |
+| `GXM-GEN-CHS-1144` | **Strike Freedom V‑Crest Chest Armor** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,200 kg | `7ffdd945a2b7…` | [`llm_gen_chest_armor_142_9f19dc.glb`](models/parts/llm_gen_chest_armor_142_9f19dc.glb) |
