@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-09 05:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1224`
+> **Last Synchronized:** `2026-12-09 11:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1234`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1224 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1234 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1249,3 +1249,13 @@ mecha-assets/
 | `GXM-GEN-DPK-1222` | **RX-93-ν2 Hi-ν Gundam Fin Funnel Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `6580805ca3d4…` | [`llm_gen_dorsal_pack_151_abe2e6.glb`](models/parts/llm_gen_dorsal_pack_151_abe2e6.glb) |
 | `GXM-GEN-HED-1223` | **GAT-X102 Duel Gundam Asymmetric Monocle Twin Vfin Antennae (Unicorn Dest** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 690 kg | `3a4a4087becf…` | [`llm_gen_head_sensor_152_0f7e81.glb`](models/parts/llm_gen_head_sensor_152_0f7e81.glb) |
 | `GXM-GEN-CHS-1224` | **GAT-X102 Duel Igelstellung Phase-Shift Cuirass** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,850 kg | `cbe32305dc18…` | [`llm_gen_chest_armor_152_3aee8d.glb`](models/parts/llm_gen_chest_armor_152_3aee8d.glb) |
+| `GXM-GEN-SHL-1225` | **MS-07B Gouf Samurai Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 850 kg | `d1f50e32949b…` | [`llm_gen_shoulder_pods_152_cffeee.glb`](models/parts/llm_gen_shoulder_pods_152_cffeee.glb) |
+| `GXM-GEN-WST-1226` | **RX-0 Unicorn Gundam Waist Rail & Ambac Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,200 kg | `64510972efd4…` | [`llm_gen_waist_ordnance_152_246d21.glb`](models/parts/llm_gen_waist_ordnance_152_246d21.glb) |
+| `GXM-GEN-LEG-1227` | **RX-78-02 Advanced Calf Propulsion Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,800 kg | `f64011254d27…` | [`llm_gen_leg_thrusters_152_581cf9.glb`](models/parts/llm_gen_leg_thrusters_152_581cf9.glb) |
+| `GXM-GEN-WPN-1228` | **RX-78-02 Gundam Heavy Beam Extended Sniper Scope (Titans Mk2)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 4,280 kg | `c088c3dddb68…` | [`llm_gen_aux_weapon_152_3bb33b.glb`](models/parts/llm_gen_aux_weapon_152_3bb33b.glb) |
+| `GXM-GEN-SHD-1229` | **ZGMF-X24S Chaos MA Mode Phase-Shift Hex Barricade** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `c04a82d69981…` | [`llm_gen_aux_shield_152_9279b0.glb`](models/parts/llm_gen_aux_shield_152_9279b0.glb) |
+| `GXM-GEN-DPK-1230` | **Launcher Strike Gundam Dorsal Artillery Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,800 kg | `594d6e2a54cb…` | [`llm_gen_dorsal_pack_152_f439da.glb`](models/parts/llm_gen_dorsal_pack_152_f439da.glb) |
+| `GXM-GEN-HED-1231` | **OZ-00MS Tallgeese Super Vernier Cranial Hood** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,850 kg | `b40530e3e60d…` | [`llm_gen_head_sensor_153_82d409.glb`](models/parts/llm_gen_head_sensor_153_82d409.glb) |
+| `GXM-GEN-CHS-1232` | **Gusion Rebake V‑Crest Chest Armor** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,150 kg | `2f9e49d7ec26…` | [`llm_gen_chest_armor_153_ced3a3.glb`](models/parts/llm_gen_chest_armor_153_ced3a3.glb) |
+| `GXM-GEN-SHL-1233` | **RX-77-2 Guncannon Beamstorm Shoulder Cannons** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,300 kg | `50e2c8a63ed8…` | [`llm_gen_shoulder_pods_153_b3f5ab.glb`](models/parts/llm_gen_shoulder_pods_153_b3f5ab.glb) |
+| `GXM-GEN-WST-1234` | **XXXG-01H Heavyarms Waist Rail & Ambac Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,800 kg | `c332ae6d87d7…` | [`llm_gen_waist_ordnance_153_ae7553.glb`](models/parts/llm_gen_waist_ordnance_153_ae7553.glb) |
