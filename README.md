@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-09 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1244`
+> **Last Synchronized:** `2026-12-09 23:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1254`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1244 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1254 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1269,3 +1269,13 @@ mecha-assets/
 | `GXM-GEN-WST-1242` | **RGM-89S Stark Jegan Waist Thruster & Rail Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,500 kg | `ff4c20ca70f5…` | [`llm_gen_waist_ordnance_154_afaa9f.glb`](models/parts/llm_gen_waist_ordnance_154_afaa9f.glb) |
 | `GXM-GEN-LEG-1243` | **RX-78-02 Hathaway Eclipse Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,300 kg | `b35a246ec4e2…` | [`llm_gen_leg_thrusters_154_c0c11a.glb`](models/parts/llm_gen_leg_thrusters_154_c0c11a.glb) |
 | `GXM-GEN-WPN-1244` | **RX-78-02 Auxiliary Tri-Barrel Rotary Autocannon** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 3,500 kg | `8bbbadabd8e1…` | [`llm_gen_aux_weapon_154_6a74b6.glb`](models/parts/llm_gen_aux_weapon_154_6a74b6.glb) |
+| `GXM-GEN-SHD-1245` | **MSN-04 Sazabi Auxiliary Shield – Vortex Guard** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 950 kg | `19678a4b6baa…` | [`llm_gen_aux_shield_154_b79fa0.glb`](models/parts/llm_gen_aux_shield_154_b79fa0.glb) |
+| `GXM-GEN-DPK-1246` | **Tallgeese II Dorsal Thruster Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `695cd6750118…` | [`llm_gen_dorsal_pack_154_221514.glb`](models/parts/llm_gen_dorsal_pack_154_221514.glb) |
+| `GXM-GEN-HED-1247` | **XM-X1 Crossbone Jupiter Grav-Comp AWACS Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,850 kg | `0aef5426389c…` | [`llm_gen_head_sensor_155_e01a26.glb`](models/parts/llm_gen_head_sensor_155_e01a26.glb) |
+| `GXM-GEN-CHS-1248` | **Zephyranthes GP01 Sensor Chest Armor** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,200 kg | `69441944b531…` | [`llm_gen_chest_armor_155_3d1199.glb`](models/parts/llm_gen_chest_armor_155_3d1199.glb) |
+| `GXM-GEN-SHL-1249` | **Gundam Kimaris Dual Ahab Missile Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,400 kg | `eba2fe9734c3…` | [`llm_gen_shoulder_pods_155_681257.glb`](models/parts/llm_gen_shoulder_pods_155_681257.glb) |
+| `GXM-GEN-WST-1250` | **MS-18E Kämpfer Rapid Assault Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 3,000 kg | `54451d7438dd…` | [`llm_gen_waist_ordnance_155_7cb78a.glb`](models/parts/llm_gen_waist_ordnance_155_7cb78a.glb) |
+| `GXM-GEN-LEG-1251` | **RX-78-02 Federation HP‑24 High‑Mobility Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 950 kg | `40e322c5ca93…` | [`llm_gen_leg_thrusters_155_e62e4b.glb`](models/parts/llm_gen_leg_thrusters_155_e62e4b.glb) |
+| `GXM-GEN-WPN-1252` | **RX-78-02 Auxiliary Double Beam Glaive Mk.V** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 850 kg | `4835e5c19401…` | [`llm_gen_aux_weapon_155_ceccc8.glb`](models/parts/llm_gen_aux_weapon_155_ceccc8.glb) |
+| `GXM-GEN-SHD-1253` | **MSN-06S Sinanju Stein Forearm Shield Mk.II** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,200 kg | `21def5fc6110…` | [`llm_gen_aux_shield_155_4c0218.glb`](models/parts/llm_gen_aux_shield_155_4c0218.glb) |
+| `GXM-GEN-DPK-1254` | **RX-160S Byarlant Custom Orbital Funnel Twin Over Shoulder Cannons (Gouf ** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,420 kg | `8003682ab6c2…` | [`llm_gen_dorsal_pack_155_b89e85.glb`](models/parts/llm_gen_dorsal_pack_155_b89e85.glb) |
