@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-11 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1324`
+> **Last Synchronized:** `2026-12-11 23:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1334`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1324 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1334 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1349,3 +1349,13 @@ mecha-assets/
 | `GXM-GEN-WST-1322` | **Gundam Barbatos Lupus Rapid Hip Saber Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 850 kg | `b4b7899c639c…` | [`llm_gen_waist_ordnance_164_336063.glb`](models/parts/llm_gen_waist_ordnance_164_336063.glb) |
 | `GXM-GEN-LEG-1323` | **RX-78-02 Federation Calf Propulsion Advanced Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,500 kg | `3cea54bd0ba0…` | [`llm_gen_leg_thrusters_164_7717de.glb`](models/parts/llm_gen_leg_thrusters_164_7717de.glb) |
 | `GXM-GEN-WPN-1324` | **RX-78-02 Auxiliary Hyper Bazooka Mk.I 'Side-7'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 850 kg | `9e94b9475160…` | [`llm_gen_aux_weapon_164_d3e681.glb`](models/parts/llm_gen_aux_weapon_164_d3e681.glb) |
+| `GXM-GEN-SHD-1325` | **RGM-79[G] Ground Type I-Field Shield Mk.III** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 2,100 kg | `3ae29c771ca0…` | [`llm_gen_aux_shield_164_a148a9.glb`](models/parts/llm_gen_aux_shield_164_a148a9.glb) |
+| `GXM-GEN-DPK-1326` | **GN-0000 00 Raiser Twin Drive Stabilizer Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,200 kg | `d85baddf003d…` | [`llm_gen_dorsal_pack_164_964abd.glb`](models/parts/llm_gen_dorsal_pack_164_964abd.glb) |
+| `GXM-GEN-HED-1327` | **GN-002 Dynames Long‑Range Sensor Array** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `e9ad46eff15b…` | [`llm_gen_head_sensor_165_19ebc4.glb`](models/parts/llm_gen_head_sensor_165_19ebc4.glb) |
+| `GXM-GEN-CHS-1328` | **RX-0 FA Unicorn Psycho-Frame V-Crest Pectoral** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,850 kg | `756f95f81893…` | [`llm_gen_chest_armor_165_c57c78.glb`](models/parts/llm_gen_chest_armor_165_c57c78.glb) |
+| `GXM-GEN-SHL-1329` | **RGM-89S Stark Jegan Twin Rotary Rear Surge Vernier (Tallgeese Imperial)** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 3,780 kg | `5bcaea12cd34…` | [`llm_gen_shoulder_pods_165_b7e0ca.glb`](models/parts/llm_gen_shoulder_pods_165_b7e0ca.glb) |
+| `GXM-GEN-WST-1330` | **ZGMF-X20A Strike Freedom Hip Railgun & Ambac Rig** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,850 kg | `b98417b5cb5f…` | [`llm_gen_waist_ordnance_165_3a16d2.glb`](models/parts/llm_gen_waist_ordnance_165_3a16d2.glb) |
+| `GXM-GEN-LEG-1331` | **RX-78-02 HP-24 High-Mobility Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 950 kg | `53c5e105c8d4…` | [`llm_gen_leg_thrusters_165_be49b3.glb`](models/parts/llm_gen_leg_thrusters_165_be49b3.glb) |
+| `GXM-GEN-WPN-1332` | **RX-78-02 Auxiliary Battleaxe Mk.III 'Federation Precision'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,400 kg | `9c3fe3ff651f…` | [`llm_gen_aux_weapon_165_743f96.glb`](models/parts/llm_gen_aux_weapon_165_743f96.glb) |
+| `GXM-GEN-SHD-1333` | **ZGMF-X20A Strike Freedom Hyper-Deuterion Bunker Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 4,200 kg | `ed1e1cf91368…` | [`llm_gen_aux_shield_165_786e0d.glb`](models/parts/llm_gen_aux_shield_165_786e0d.glb) |
+| `GXM-GEN-DPK-1334` | **Destiny Gundam Dorsal Rail Cannon Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `d98fbbac0581…` | [`llm_gen_dorsal_pack_165_18ada0.glb`](models/parts/llm_gen_dorsal_pack_165_18ada0.glb) |
