@@ -6891,6 +6891,387 @@
       }
     },
     {
+      "id": "unit_vx20_tempest_20",
+      "serialCode": "VX-20",
+      "name": "VX-20 TITAN TEMPEST",
+      "shortName": "TEMPEST_20",
+      "baseFamily": "vanguard_rx",
+      "lineagePolicy": "pure_single_family_only",
+      "faction": "federation",
+      "isZeonEnemy": false,
+      "isProceduralUnit": true,
+      "isLocalExperiment": false,
+      "hasNativeHandsEmpty": false,
+      "heightStr": "19.4 m (229 Smooth CAD Nodes)",
+      "massKg": 28300,
+      "reactorKw": 4050,
+      "baseThrust": 69900,
+      "dorsalZ": -11.78,
+      "defaultStance": "Sentinel",
+      "glbPath": "models/units/unit_vx20_tempest_20.glb?v=641131c5",
+      "glbUrl": "./assets/mecha/models/units/unit_vx20_tempest_20.glb?v=641131c5",
+      "sha256": "641131c530d6758d990b60e88a09c0f6e70e3ad5eb76c9390819c89d0024c5a9",
+      "fileSizeBytes": 2757220,
+      "desc": "Pure VX-01 VANGUARD (Pure Federation RX Lineage) 19.4m Autonomous VX-01 VANGUARD (Pure Federation RX Lineage) Procedural Variant (VX-20) synthesized deterministically in Python (vx_quad_vfin_commander, vx_chamfer_block_std, vx_aero_wing_stabilizer, vx_bullpup_beam_rifle, vx_kite_tower_shield).",
+      "packColors": {
+        "primary": 13883359,
+        "secondary": 3360140,
+        "accent": 12856120,
+        "gold": 14200114,
+        "frame": 2830910,
+        "optic": 2293626
+      },
+      "rigManifest": {
+        "rSign": -1.0,
+        "normalization_scale": 0.9374,
+        "raw_height_mm": 193.68,
+        "has_bell_skirt": false,
+        "mono_eye": null,
+        "joint_pivots_mm": {
+          "pelvis": [
+            0.0,
+            114.47,
+            0.0
+          ],
+          "abdomen": [
+            0.0,
+            116.14,
+            -0.21
+          ],
+          "torso": [
+            0.0,
+            143.78,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            167.52,
+            -0.5
+          ],
+          "head": [
+            0.0,
+            172.12,
+            -0.48
+          ],
+          "clavicleR": [
+            -18.51,
+            158.58,
+            0.0
+          ],
+          "clavicleL": [
+            18.51,
+            158.58,
+            0.0
+          ],
+          "armR": [
+            -21.49,
+            155.45,
+            0.0
+          ],
+          "armL": [
+            21.49,
+            155.45,
+            0.0
+          ],
+          "forearmR": [
+            -31.02,
+            128.7,
+            -0.0
+          ],
+          "forearmL": [
+            31.02,
+            128.7,
+            -0.0
+          ],
+          "handR": [
+            -32.61,
+            100.47,
+            5.67
+          ],
+          "handL": [
+            32.61,
+            100.47,
+            5.67
+          ],
+          "skirtFrontR": [
+            -13.74,
+            124.82,
+            12.05
+          ],
+          "skirtFrontL": [
+            13.74,
+            124.82,
+            12.05
+          ],
+          "skirtSideR": [
+            -19.88,
+            124.22,
+            0.0
+          ],
+          "skirtSideL": [
+            19.88,
+            124.22,
+            0.0
+          ],
+          "skirtRearR": [
+            -13.74,
+            124.82,
+            -12.05
+          ],
+          "skirtRearL": [
+            13.74,
+            124.82,
+            -12.05
+          ],
+          "legR": [
+            -13.33,
+            109.25,
+            0.0
+          ],
+          "legL": [
+            13.33,
+            109.25,
+            0.0
+          ],
+          "shinR": [
+            -20.6,
+            67.0,
+            0.42
+          ],
+          "shinL": [
+            20.6,
+            67.0,
+            0.42
+          ],
+          "footR": [
+            -27.27,
+            18.07,
+            -0.62
+          ],
+          "footL": [
+            27.27,
+            18.07,
+            -0.62
+          ]
+        },
+        "detach_groups": {
+          "native_backpack": [
+            "backpack_core_housing_secondary",
+            "backpack_center_radiator_primary",
+            "backpack_vent_bay_dark",
+            "backpack_center_vent_gold",
+            "backpack_hydraulics_servo_accent",
+            "backpack_reactor_optic",
+            "backpack_thruster_bell_center",
+            "backpack_wing_secondary_r",
+            "backpack_thruster_bell_outer_r",
+            "backpack_saber_hilt_primary_r",
+            "backpack_wing_secondary_l",
+            "backpack_thruster_bell_outer_l",
+            "backpack_saber_hilt_primary_l",
+            "backpack_pods_primary",
+            "backpack_tank_collars_gold",
+            "backpack_saber_sockets_dark",
+            "backpack_gimbals_dark",
+            "backpack_gimbals_gold",
+            "backpack_thruster_glows"
+          ],
+          "native_lower_propellant": [],
+          "native_right_weapon": [
+            "vx_stock_rifle_grip_dark",
+            "vx_stock_rifle_dark",
+            "vx_stock_rifle_primary",
+            "vx_stock_rifle_barrel_muzzle_dark",
+            "vx_stock_rifle_optic"
+          ],
+          "native_left_hold": [
+            "vx_stock_shield_frame_primary",
+            "vx_stock_shield_core_secondary",
+            "vx_stock_shield_emblem_gold",
+            "vx_stock_shield_stripe_accent",
+            "vx_stock_shield_mount_dark"
+          ],
+          "native_chest_vents": [
+            "chest_vent_duct_r",
+            "chest_vent_louvers_gold_r",
+            "chest_vent_duct_l",
+            "chest_vent_louvers_gold_l"
+          ],
+          "native_shoulder_shield": [],
+          "chest_hatch_doors": [
+            "chest_cockpit_hatch_frame_secondary",
+            "chest_cockpit_hatch_bay_primary"
+          ],
+          "backpack_saber_hilts": {
+            "l": "backpack_saber_hilt_primary_r",
+            "r": "backpack_saber_hilt_primary_l"
+          }
+        },
+        "socket_calibration": {
+          "head_sensor": {
+            "worldPos": [
+              0.0,
+              179.21,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.184,
+            "headEarOuterX": 10.41
+          },
+          "chest_armor": {
+            "worldPos": [
+              0.0,
+              155.6,
+              20.35
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.152,
+            "upperBevelDeg": 42.0
+          },
+          "dorsal_pack": {
+            "worldPos": [
+              0.0,
+              155.6,
+              -11.78
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.374,
+            "waistTopY": 125.22,
+            "minBellClearanceMm": 1.8
+          },
+          "shoulder_pods": {
+            "worldPos": [
+              0.0,
+              156.46,
+              0.0
+            ],
+            "scale": 1.332,
+            "rightAnchor": {
+              "outOffset": 2.4,
+              "y": 164.94,
+              "z": 0.0
+            },
+            "leftAnchor": {
+              "outOffset": 2.4,
+              "y": 164.94,
+              "z": 0.0
+            },
+            "shoulderDome": {
+              "tpX": 36.18,
+              "tpY": 160.73,
+              "tpZ": 0.0,
+              "rX": 12.32,
+              "rY": 9.71,
+              "rZ": 11.85
+            },
+            "solidWallX": 48.08,
+            "minInnerAbsX": 33.01,
+            "hornExclusionBoxes": []
+          },
+          "aux_weapon": {
+            "worldPos": [
+              -32.55,
+              96.38,
+              7.24
+            ],
+            "rot": [
+              0.76,
+              0.0,
+              0.0
+            ],
+            "scale": 1.131
+          },
+          "aux_shield": {
+            "worldPos": [
+              36.87,
+              114.11,
+              4.86
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.438
+          },
+          "waist_ordnance": {
+            "worldPos": [
+              0.0,
+              125.85,
+              2.75
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.332
+          },
+          "leg_thrusters": {
+            "worldPos": [
+              0.0,
+              38.37,
+              -1.0
+            ],
+            "scale": 1.311,
+            "wallX": 34.03,
+            "wallZ": -4.02,
+            "flareDeg": 1.5,
+            "yawDeg": 2.5
+          }
+        },
+        "manifest_version": "unit_rig_manifest.v1"
+      },
+      "combatProfile": {
+        "name": "VX-20 TITAN TEMPEST",
+        "shortName": "TEMPEST_20",
+        "accent": "#22ff7a",
+        "beamColor": [
+          0.133,
+          1.0,
+          0.478
+        ],
+        "saberColor": [
+          0.769,
+          0.18,
+          0.38
+        ],
+        "shieldColor": [
+          0.133,
+          1.0,
+          0.478
+        ],
+        "hp": 24800,
+        "firepower": 1.006,
+        "speed": 0.989,
+        "blockMitigation": 0.554,
+        "evadeChance": 0.131,
+        "critBonus": 0.055,
+        "staggerMax": 153,
+        "hitboxRadius": 29,
+        "preferredRange": [
+          220,
+          480
+        ],
+        "stockWeaponType": "beam_rifle",
+        "stockMelee": false,
+        "stockHasShield": true,
+        "powerBudget": 0.98
+      }
+    },
+    {
       "id": "unit_kr07_comet",
       "serialCode": "KR-07",
       "name": "KR-07 CRIMSON COMET",
@@ -11796,6 +12177,387 @@
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9832
+      }
+    },
+    {
+      "id": "unit_kr20_lancer_20",
+      "serialCode": "KR-20",
+      "name": "KR-20 STORM LANCER",
+      "shortName": "LANCER_20",
+      "baseFamily": "enemy_zaku",
+      "lineagePolicy": "pure_single_family_only",
+      "faction": "zeon",
+      "isZeonEnemy": true,
+      "isProceduralUnit": true,
+      "isLocalExperiment": false,
+      "hasNativeHandsEmpty": false,
+      "heightStr": "18.4 m (156 Smooth CAD Nodes)",
+      "massKg": 25700,
+      "reactorKw": 3640,
+      "baseThrust": 60100,
+      "dorsalZ": -16.37,
+      "defaultStance": "Sentinel",
+      "glbPath": "models/units/unit_kr20_lancer_20.glb?v=9341c524",
+      "glbUrl": "./assets/mecha/models/units/unit_kr20_lancer_20.glb?v=9341c524",
+      "sha256": "9341c524d2a1575abc8e8196575091c3266658a4d30ea1616e4f90e52d4a9080",
+      "fileSizeBytes": 2112336,
+      "desc": "Pure KR-06 IRONCLAD (Pure Zaku Lineage) 18.4m Autonomous KR-06 IRONCLAD (Pure Zaku Lineage) Procedural Variant (KR-20) synthesized deterministically in Python (zk_dome_snout_infantry, zk_heavy_raider_twin_shields, zk_siege_cannon_fuel_pack, zk_mmp80_bullpup_mg, zk_spiked_knuckle_shield).",
+      "packColors": {
+        "primary": 12757628,
+        "secondary": 6050364,
+        "accent": 11879716,
+        "gold": 13211692,
+        "frame": 3488320,
+        "optic": 2290312
+      },
+      "rigManifest": {
+        "rSign": -1.0,
+        "normalization_scale": 0.9735,
+        "raw_height_mm": 186.49,
+        "has_bell_skirt": true,
+        "mono_eye": {
+          "centerMm": [
+            0.0,
+            174.21,
+            10.62
+          ],
+          "sweepDeg": 24.0
+        },
+        "joint_pivots_mm": {
+          "pelvis": [
+            0.0,
+            102.56,
+            0.22
+          ],
+          "abdomen": [
+            0.0,
+            118.32,
+            -0.2
+          ],
+          "torso": [
+            0.0,
+            138.44,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            163.52,
+            -0.54
+          ],
+          "head": [
+            0.0,
+            160.91,
+            -0.41
+          ],
+          "clavicleR": [
+            -26.71,
+            154.12,
+            -0.43
+          ],
+          "clavicleL": [
+            26.71,
+            154.12,
+            -0.43
+          ],
+          "armR": [
+            -26.71,
+            154.12,
+            -0.43
+          ],
+          "armL": [
+            26.71,
+            154.12,
+            -0.43
+          ],
+          "forearmR": [
+            -34.85,
+            124.25,
+            1.54
+          ],
+          "forearmL": [
+            34.85,
+            124.25,
+            1.54
+          ],
+          "handR": [
+            -39.23,
+            99.93,
+            8.4
+          ],
+          "handL": [
+            39.23,
+            99.93,
+            8.4
+          ],
+          "skirtFrontR": [
+            -13.23,
+            134.54,
+            11.6
+          ],
+          "skirtFrontL": [
+            13.23,
+            134.54,
+            11.6
+          ],
+          "skirtSideR": [
+            -19.14,
+            133.94,
+            0.0
+          ],
+          "skirtSideL": [
+            19.14,
+            133.94,
+            0.0
+          ],
+          "skirtRearR": [
+            -13.23,
+            134.54,
+            -11.6
+          ],
+          "skirtRearL": [
+            13.23,
+            134.54,
+            -11.6
+          ],
+          "legR": [
+            -16.04,
+            100.96,
+            0.44
+          ],
+          "legL": [
+            16.04,
+            100.96,
+            0.44
+          ],
+          "shinR": [
+            -20.19,
+            64.66,
+            0.51
+          ],
+          "shinL": [
+            20.19,
+            64.66,
+            0.51
+          ],
+          "footR": [
+            -25.91,
+            15.93,
+            0.69
+          ],
+          "footL": [
+            25.91,
+            15.93,
+            0.69
+          ]
+        },
+        "detach_groups": {
+          "native_right_weapon": [
+            "zk_stock_rifle_grip_dark",
+            "zk_stock_rifle_dark",
+            "zk_stock_rifle_primary",
+            "zk_stock_rifle_barrel_muzzle_dark",
+            "zk_stock_rifle_optic"
+          ],
+          "native_left_hold": [
+            "zk_stock_shield_mount_dark",
+            "zk_stock_shield_frame_primary",
+            "zk_stock_shield_emblem_gold",
+            "zk_stock_shield_spikes_secondary"
+          ],
+          "native_backpack": [
+            "backpack_core_housing_secondary",
+            "backpack_center_radiator_primary",
+            "backpack_vent_bay_dark",
+            "backpack_center_vent_gold",
+            "backpack_hydraulics_servo_accent",
+            "backpack_reactor_optic",
+            "backpack_wing_primary_l",
+            "backpack_thruster_bell_inner_l",
+            "backpack_thruster_bell_outer_l",
+            "backpack_wing_primary_r",
+            "backpack_thruster_bell_inner_r",
+            "backpack_thruster_bell_outer_r",
+            "backpack_pods_primary",
+            "backpack_gimbals_dark",
+            "backpack_gimbals_gold",
+            "backpack_thruster_glows",
+            "backpack_rail_cannons_dark",
+            "backpack_cannon_muzzle_optic"
+          ],
+          "native_shoulder_shield": [
+            "zaku_shoulder_shield_olive_r",
+            "zaku_shoulder_shield_trim_olive_r",
+            "zaku_shoulder_shield_primary_l",
+            "zaku_shoulder_shield_trim_accent_l"
+          ],
+          "native_chest_vents": [],
+          "backpack_saber_hilts": {
+            "r": null,
+            "l": null
+          }
+        },
+        "socket_calibration": {
+          "head_sensor": {
+            "worldPos": [
+              0.0,
+              180.93,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.14,
+            "headEarOuterX": 11.0
+          },
+          "chest_armor": {
+            "worldPos": [
+              0.0,
+              153.34,
+              10.41
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.11,
+            "upperBevelDeg": 42.0
+          },
+          "dorsal_pack": {
+            "worldPos": [
+              0.0,
+              153.34,
+              -16.37
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.323,
+            "waistTopY": 134.94,
+            "minBellClearanceMm": 1.8
+          },
+          "shoulder_pods": {
+            "worldPos": [
+              0.0,
+              150.66,
+              0.0
+            ],
+            "scale": 1.283,
+            "rightAnchor": {
+              "outOffset": 2.4,
+              "y": 160.84,
+              "z": 0.0
+            },
+            "leftAnchor": {
+              "outOffset": 2.4,
+              "y": 160.84,
+              "z": 0.0
+            },
+            "shoulderDome": {
+              "tpX": 33.59,
+              "tpY": 156.77,
+              "tpZ": 0.0,
+              "rX": 13.23,
+              "rY": 10.69,
+              "rZ": 11.6
+            },
+            "solidWallX": 44.28,
+            "minInnerAbsX": 33.56,
+            "hornExclusionBoxes": []
+          },
+          "aux_weapon": {
+            "worldPos": [
+              -39.77,
+              95.29,
+              10.12
+            ],
+            "rot": [
+              0.76,
+              0.0,
+              0.0
+            ],
+            "scale": 1.089
+          },
+          "aux_shield": {
+            "worldPos": [
+              43.95,
+              112.05,
+              5.39
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.384
+          },
+          "waist_ordnance": {
+            "worldPos": [
+              0.0,
+              135.55,
+              2.65
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.283
+          },
+          "leg_thrusters": {
+            "worldPos": [
+              0.0,
+              42.7,
+              -1.0
+            ],
+            "scale": 1.262,
+            "wallX": 34.74,
+            "wallZ": -2.18,
+            "flareDeg": 1.5,
+            "yawDeg": 2.5
+          }
+        },
+        "manifest_version": "unit_rig_manifest.v1"
+      },
+      "combatProfile": {
+        "name": "KR-20 STORM LANCER",
+        "shortName": "LANCER_20",
+        "accent": "#22f288",
+        "beamColor": [
+          0.133,
+          0.949,
+          0.533
+        ],
+        "saberColor": [
+          0.71,
+          0.271,
+          0.38
+        ],
+        "shieldColor": [
+          0.133,
+          0.949,
+          0.533
+        ],
+        "hp": 24600,
+        "firepower": 1.009,
+        "speed": 0.996,
+        "blockMitigation": 0.551,
+        "evadeChance": 0.141,
+        "critBonus": 0.055,
+        "staggerMax": 151,
+        "hitboxRadius": 28,
+        "preferredRange": [
+          220,
+          480
+        ],
+        "stockWeaponType": "autocannon",
+        "stockMelee": false,
+        "stockHasShield": true,
+        "powerBudget": 0.9834
       }
     },
     {
@@ -16727,6 +17489,385 @@
       }
     },
     {
+      "id": "unit_tr21_paladin_21",
+      "serialCode": "TR-21",
+      "name": "TR-21 THUNDER PALADIN",
+      "shortName": "PALADIN_21",
+      "baseFamily": "enemy_gouf",
+      "lineagePolicy": "pure_single_family_only",
+      "faction": "zeon",
+      "isZeonEnemy": true,
+      "isProceduralUnit": true,
+      "isLocalExperiment": false,
+      "hasNativeHandsEmpty": false,
+      "heightStr": "18.7 m (168 Smooth CAD Nodes)",
+      "massKg": 26500,
+      "reactorKw": 3760,
+      "baseThrust": 63000,
+      "dorsalZ": -16.46,
+      "defaultStance": "Sentinel",
+      "glbPath": "models/units/unit_tr21_paladin_21.glb?v=ea35a389",
+      "glbUrl": "./assets/mecha/models/units/unit_tr21_paladin_21.glb?v=ea35a389",
+      "sha256": "ea35a3896c7e26d04bf8575a31c921c3ff42dbd9f1d5c70fc07816bce2f3f6a8",
+      "fileSizeBytes": 2384028,
+      "desc": "Pure TR-07 STORMBLADE (Pure Gouf Lineage) 18.7m Autonomous TR-07 STORMBLADE (Pure Gouf Lineage) Procedural Variant (TR-21) synthesized deterministically in Python (gf_dual_swept_antlers, gf_twin_curved_horns, gf_compact_duelist_pack, gf_gatling_shield_cannon, gf_buckler_spike_shield).",
+      "packColors": {
+        "primary": 11876408,
+        "secondary": 2827305,
+        "accent": 14719778,
+        "gold": 14528552,
+        "frame": 3291204,
+        "optic": 2686856
+      },
+      "rigManifest": {
+        "rSign": -1.0,
+        "normalization_scale": 0.899,
+        "raw_height_mm": 201.96,
+        "has_bell_skirt": true,
+        "mono_eye": {
+          "centerMm": [
+            0.0,
+            175.9,
+            11.2
+          ],
+          "sweepDeg": 24.0
+        },
+        "joint_pivots_mm": {
+          "pelvis": [
+            0.0,
+            104.06,
+            0.22
+          ],
+          "abdomen": [
+            0.0,
+            120.06,
+            -0.21
+          ],
+          "torso": [
+            0.0,
+            149.92,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            165.92,
+            -0.56
+          ],
+          "head": [
+            0.0,
+            163.27,
+            -0.42
+          ],
+          "clavicleR": [
+            -24.02,
+            156.38,
+            -0.44
+          ],
+          "clavicleL": [
+            24.02,
+            156.38,
+            -0.44
+          ],
+          "armR": [
+            -24.02,
+            156.38,
+            -0.44
+          ],
+          "armL": [
+            24.02,
+            156.38,
+            -0.44
+          ],
+          "forearmR": [
+            -35.87,
+            126.11,
+            1.56
+          ],
+          "forearmL": [
+            35.87,
+            126.11,
+            1.56
+          ],
+          "handR": [
+            -40.32,
+            101.43,
+            8.52
+          ],
+          "handL": [
+            40.32,
+            101.43,
+            8.52
+          ],
+          "skirtFrontR": [
+            -14.33,
+            135.43,
+            12.57
+          ],
+          "skirtFrontL": [
+            14.33,
+            135.43,
+            12.57
+          ],
+          "skirtSideR": [
+            -20.72,
+            134.83,
+            0.0
+          ],
+          "skirtSideL": [
+            20.72,
+            134.83,
+            0.0
+          ],
+          "skirtRearR": [
+            -14.33,
+            135.43,
+            -12.57
+          ],
+          "skirtRearL": [
+            14.33,
+            135.43,
+            -12.57
+          ],
+          "legR": [
+            -16.28,
+            102.44,
+            0.45
+          ],
+          "legL": [
+            16.28,
+            102.44,
+            0.45
+          ],
+          "shinR": [
+            -20.49,
+            65.61,
+            0.52
+          ],
+          "shinL": [
+            20.49,
+            65.61,
+            0.52
+          ],
+          "footR": [
+            -26.46,
+            14.84,
+            0.52
+          ],
+          "footL": [
+            26.46,
+            14.84,
+            0.52
+          ]
+        },
+        "detach_groups": {
+          "native_right_weapon": [
+            "gf_stock_rifle_grip_dark",
+            "gf_stock_rifle_dark",
+            "gf_stock_rifle_primary",
+            "gf_stock_rifle_barrel_muzzle_dark",
+            "gf_stock_rifle_optic"
+          ],
+          "native_left_hold": [
+            "gouf_shield_mount_dark",
+            "gouf_shield_hinge_gold",
+            "gf_stock_shield_frame_primary",
+            "gf_stock_shield_core_secondary",
+            "gf_stock_shield_emblem_gold",
+            "gf_stock_shield_spikes_accent"
+          ],
+          "native_backpack": [
+            "backpack_core_housing_secondary",
+            "backpack_center_radiator_primary",
+            "backpack_vent_bay_dark",
+            "backpack_center_vent_gold",
+            "backpack_hydraulics_servo_accent",
+            "backpack_reactor_optic",
+            "backpack_wing_primary_l",
+            "backpack_thruster_bell_inner_l",
+            "backpack_thruster_bell_outer_l",
+            "backpack_wing_primary_r",
+            "backpack_thruster_bell_inner_r",
+            "backpack_thruster_bell_outer_r",
+            "backpack_pods_primary",
+            "backpack_propellant_tanks_primary",
+            "backpack_tank_sockets_dark",
+            "backpack_tank_collars_gold",
+            "backpack_gimbals_dark",
+            "backpack_gimbals_gold",
+            "backpack_thruster_glows"
+          ],
+          "native_shoulder_shield": [],
+          "native_chest_vents": [],
+          "backpack_saber_hilts": {
+            "r": null,
+            "l": null
+          }
+        },
+        "socket_calibration": {
+          "head_sensor": {
+            "worldPos": [
+              0.0,
+              182.52,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.235,
+            "headEarOuterX": 11.89
+          },
+          "chest_armor": {
+            "worldPos": [
+              0.0,
+              151.87,
+              21.23
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.202,
+            "upperBevelDeg": 42.0
+          },
+          "dorsal_pack": {
+            "worldPos": [
+              0.0,
+              151.87,
+              -16.46
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.433,
+            "waistTopY": 135.83,
+            "minBellClearanceMm": 1.8
+          },
+          "shoulder_pods": {
+            "worldPos": [
+              0.0,
+              163.15,
+              0.0
+            ],
+            "scale": 1.389,
+            "rightAnchor": {
+              "outOffset": 2.4,
+              "y": 173.41,
+              "z": 0.0
+            },
+            "leftAnchor": {
+              "outOffset": 2.4,
+              "y": 173.41,
+              "z": 0.0
+            },
+            "shoulderDome": {
+              "tpX": 33.65,
+              "tpY": 159.5,
+              "tpZ": 0.0,
+              "rX": 22.97,
+              "rY": 19.65,
+              "rZ": 24.24
+            },
+            "solidWallX": 54.06,
+            "minInnerAbsX": 34.33,
+            "hornExclusionBoxes": []
+          },
+          "aux_weapon": {
+            "worldPos": [
+              -40.8,
+              96.84,
+              10.73
+            ],
+            "rot": [
+              0.76,
+              0.0,
+              0.0
+            ],
+            "scale": 1.18
+          },
+          "aux_shield": {
+            "worldPos": [
+              45.62,
+              113.72,
+              5.41
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.499
+          },
+          "waist_ordnance": {
+            "worldPos": [
+              0.0,
+              136.49,
+              2.87
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.389
+          },
+          "leg_thrusters": {
+            "worldPos": [
+              0.0,
+              38.79,
+              -1.0
+            ],
+            "scale": 1.367,
+            "wallX": 34.34,
+            "wallZ": -4.19,
+            "flareDeg": 1.5,
+            "yawDeg": 2.5
+          }
+        },
+        "manifest_version": "unit_rig_manifest.v1"
+      },
+      "combatProfile": {
+        "name": "TR-21 THUNDER PALADIN",
+        "shortName": "PALADIN_21",
+        "accent": "#28ff88",
+        "beamColor": [
+          0.157,
+          1.0,
+          0.533
+        ],
+        "saberColor": [
+          0.878,
+          0.608,
+          0.38
+        ],
+        "shieldColor": [
+          0.157,
+          1.0,
+          0.533
+        ],
+        "hp": 24700,
+        "firepower": 1.008,
+        "speed": 0.996,
+        "blockMitigation": 0.552,
+        "evadeChance": 0.138,
+        "critBonus": 0.055,
+        "staggerMax": 152,
+        "hitboxRadius": 28,
+        "preferredRange": [
+          220,
+          480
+        ],
+        "stockWeaponType": "autocannon",
+        "stockMelee": false,
+        "stockHasShield": true,
+        "powerBudget": 0.9833
+      }
+    },
+    {
       "id": "unit_nx05_nightingale",
       "serialCode": "NX-05",
       "name": "NX-05 NIGHTINGALE APEX",
@@ -21172,6 +22313,380 @@
           480
         ],
         "stockWeaponType": "beam_rifle",
+        "stockMelee": false,
+        "stockHasShield": true,
+        "powerBudget": 0.9805
+      }
+    },
+    {
+      "id": "unit_nx17_reign_17",
+      "serialCode": "NX-17",
+      "name": "NX-17 SOLAR REIGN",
+      "shortName": "REIGN_17",
+      "baseFamily": "enemy_sazabi",
+      "lineagePolicy": "pure_single_family_only",
+      "faction": "zeon",
+      "isZeonEnemy": true,
+      "isProceduralUnit": true,
+      "isLocalExperiment": false,
+      "hasNativeHandsEmpty": false,
+      "heightStr": "23.2 m (230 Smooth CAD Nodes)",
+      "massKg": 39000,
+      "reactorKw": 5730,
+      "baseThrust": 110000,
+      "dorsalZ": -15.77,
+      "defaultStance": "Sentinel",
+      "glbPath": "models/units/unit_nx17_reign_17.glb?v=27d54559",
+      "glbUrl": "./assets/mecha/models/units/unit_nx17_reign_17.glb?v=27d54559",
+      "sha256": "27d54559ec2148f58254e8026b3dff4bab53195f928365361a1332c6fd4a7354",
+      "fileSizeBytes": 2826976,
+      "desc": "Pure NX-04 SOVEREIGN (Pure Sazabi Lineage) 23.2m Autonomous NX-04 SOVEREIGN (Pure Sazabi Lineage) Procedural Variant (NX-17) synthesized deterministically in Python (sz_crown_twin_sweep, sz_winged_butterfly_binders, sz_quad_tank_overboost, sz_beam_shot_rifle, sz_stein_hex_shield).",
+      "packColors": {
+        "primary": 13489115,
+        "secondary": 2634308,
+        "accent": 13120044,
+        "gold": 14198314,
+        "frame": 3422788,
+        "optic": 1634559
+      },
+      "rigManifest": {
+        "rSign": -1.0,
+        "normalization_scale": 0.7829,
+        "raw_height_mm": 231.9,
+        "has_bell_skirt": false,
+        "mono_eye": {
+          "centerMm": [
+            0.0,
+            185.52,
+            9.25
+          ],
+          "sweepDeg": 24.0
+        },
+        "joint_pivots_mm": {
+          "pelvis": [
+            0.0,
+            109.39,
+            0.21
+          ],
+          "abdomen": [
+            0.0,
+            127.03,
+            -0.21
+          ],
+          "torso": [
+            0.0,
+            172.15,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            174.79,
+            -0.52
+          ],
+          "head": [
+            0.0,
+            178.83,
+            -0.42
+          ],
+          "clavicleR": [
+            -26.09,
+            165.74,
+            -0.42
+          ],
+          "clavicleL": [
+            26.09,
+            165.74,
+            -0.42
+          ],
+          "armR": [
+            -26.09,
+            165.74,
+            -0.42
+          ],
+          "armL": [
+            26.09,
+            165.74,
+            -0.42
+          ],
+          "forearmR": [
+            -36.85,
+            133.33,
+            1.57
+          ],
+          "forearmL": [
+            36.85,
+            133.33,
+            1.57
+          ],
+          "handR": [
+            -41.64,
+            106.35,
+            8.6
+          ],
+          "handL": [
+            41.64,
+            106.35,
+            8.6
+          ],
+          "skirtFrontR": [
+            -16.46,
+            133.41,
+            14.43
+          ],
+          "skirtFrontL": [
+            16.46,
+            133.41,
+            14.43
+          ],
+          "skirtSideR": [
+            -23.8,
+            132.81,
+            0.0
+          ],
+          "skirtSideL": [
+            23.8,
+            132.81,
+            0.0
+          ],
+          "skirtRearR": [
+            -16.46,
+            133.41,
+            -14.43
+          ],
+          "skirtRearL": [
+            16.46,
+            133.41,
+            -14.43
+          ],
+          "legR": [
+            -17.11,
+            107.68,
+            0.42
+          ],
+          "legL": [
+            17.11,
+            107.68,
+            0.42
+          ],
+          "shinR": [
+            -23.11,
+            68.98,
+            0.52
+          ],
+          "shinL": [
+            23.11,
+            68.98,
+            0.52
+          ],
+          "footR": [
+            -29.31,
+            20.59,
+            0.78
+          ],
+          "footL": [
+            29.31,
+            20.59,
+            0.78
+          ]
+        },
+        "detach_groups": {
+          "dorsal_backpack": [
+            "backpack_core_housing_secondary",
+            "backpack_tank_primary_l",
+            "backpack_tank_primary_r",
+            "backpack_tank_socket_obsidian_l",
+            "backpack_tank_socket_obsidian_r",
+            "backpack_aux_tank_secondary_l",
+            "backpack_aux_tank_secondary_r",
+            "backpack_wing_primary_l",
+            "backpack_wing_primary_r",
+            "backpack_psycho_frame_optic_l",
+            "backpack_psycho_frame_optic_r",
+            "backpack_funnel_battery_gold_l",
+            "backpack_funnel_battery_gold_r",
+            "backpack_rotary_joints_obsidian_l",
+            "backpack_rotary_joints_obsidian_r",
+            "backpack_tank_collar_gold_l",
+            "backpack_tank_collar_gold_r",
+            "backpack_thruster_bell_inner_l",
+            "backpack_thruster_bell_inner_r",
+            "backpack_thruster_bell_outer_l",
+            "backpack_thruster_bell_outer_r",
+            "backpack_thruster_glows"
+          ],
+          "native_weapon_right": [
+            "sazabi_stock_rifle_grip_dark",
+            "sazabi_stock_rifle_dark",
+            "sazabi_stock_rifle_armor_primary",
+            "sazabi_stock_rifle_barrel_muzzle_dark",
+            "sazabi_stock_rifle_scope_optic"
+          ],
+          "native_hold_left": [
+            "sazabi_shield_mount_obsidian",
+            "sazabi_shield_primary",
+            "sazabi_shield_keel_secondary",
+            "sazabi_shield_crest_gold"
+          ]
+        },
+        "socket_calibration": {
+          "head_sensor": {
+            "worldPos": [
+              0.0,
+              192.26,
+              0.0
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.418,
+            "headEarOuterX": 9.02
+          },
+          "chest_armor": {
+            "worldPos": [
+              0.0,
+              161.19,
+              19.64
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.38,
+            "upperBevelDeg": 42.0
+          },
+          "dorsal_pack": {
+            "worldPos": [
+              0.0,
+              161.19,
+              -15.77
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.646,
+            "waistTopY": 133.81,
+            "minBellClearanceMm": 1.8
+          },
+          "shoulder_pods": {
+            "worldPos": [
+              0.0,
+              187.34,
+              0.0
+            ],
+            "scale": 1.595,
+            "rightAnchor": {
+              "outOffset": 2.4,
+              "y": 198.66,
+              "z": 0.0
+            },
+            "leftAnchor": {
+              "outOffset": 2.4,
+              "y": 198.66,
+              "z": 0.0
+            },
+            "shoulderDome": {
+              "tpX": 55.27,
+              "tpY": 182.64,
+              "tpZ": 0.0,
+              "rX": 21.81,
+              "rY": 22.6,
+              "rZ": 15.37
+            },
+            "solidWallX": 70.67,
+            "minInnerAbsX": 37.68,
+            "hornExclusionBoxes": []
+          },
+          "aux_weapon": {
+            "worldPos": [
+              -42.41,
+              100.57,
+              9.95
+            ],
+            "rot": [
+              0.76,
+              0.0,
+              0.0
+            ],
+            "scale": 1.354
+          },
+          "aux_shield": {
+            "worldPos": [
+              49.55,
+              120.99,
+              5.1
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.722
+          },
+          "waist_ordnance": {
+            "worldPos": [
+              0.0,
+              134.57,
+              3.29
+            ],
+            "rot": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": 1.595
+          },
+          "leg_thrusters": {
+            "worldPos": [
+              0.0,
+              40.83,
+              -1.0
+            ],
+            "scale": 1.57,
+            "wallX": 44.85,
+            "wallZ": -2.28,
+            "flareDeg": 1.5,
+            "yawDeg": 2.5
+          }
+        },
+        "manifest_version": "unit_rig_manifest.v1"
+      },
+      "combatProfile": {
+        "name": "NX-17 SOLAR REIGN",
+        "shortName": "REIGN_17",
+        "accent": "#18f0ff",
+        "beamColor": [
+          0.094,
+          0.941,
+          1.0
+        ],
+        "saberColor": [
+          0.784,
+          0.196,
+          0.38
+        ],
+        "shieldColor": [
+          0.094,
+          0.941,
+          1.0
+        ],
+        "hp": 24900,
+        "firepower": 1.006,
+        "speed": 0.987,
+        "blockMitigation": 0.554,
+        "evadeChance": 0.13,
+        "critBonus": 0.055,
+        "staggerMax": 163,
+        "hitboxRadius": 35,
+        "preferredRange": [
+          220,
+          480
+        ],
+        "stockWeaponType": "beam_shotgun",
         "stockMelee": false,
         "stockHasShield": true,
         "powerBudget": 0.9805
