@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-11 23:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1334`
+> **Last Synchronized:** `2026-12-12 05:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1344`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1334 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1344 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1359,3 +1359,13 @@ mecha-assets/
 | `GXM-GEN-WPN-1332` | **RX-78-02 Auxiliary Battleaxe Mk.III 'Federation Precision'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,400 kg | `9c3fe3ff651f…` | [`llm_gen_aux_weapon_165_743f96.glb`](models/parts/llm_gen_aux_weapon_165_743f96.glb) |
 | `GXM-GEN-SHD-1333` | **ZGMF-X20A Strike Freedom Hyper-Deuterion Bunker Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 4,200 kg | `ed1e1cf91368…` | [`llm_gen_aux_shield_165_786e0d.glb`](models/parts/llm_gen_aux_shield_165_786e0d.glb) |
 | `GXM-GEN-DPK-1334` | **Destiny Gundam Dorsal Rail Cannon Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `d98fbbac0581…` | [`llm_gen_dorsal_pack_165_18ada0.glb`](models/parts/llm_gen_dorsal_pack_165_18ada0.glb) |
+| `GXM-GEN-HED-1335` | **MSN-04 Sazabi Neo‑Zeon Commander Cranial Sensor Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `7990e9fbecc0…` | [`llm_gen_head_sensor_166_eb9b4f.glb`](models/parts/llm_gen_head_sensor_166_eb9b4f.glb) |
+| `GXM-GEN-CHS-1336` | **GAT-X105 Launcher Strike Pectoral Cuirass** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,850 kg | `54a1a9a859b7…` | [`llm_gen_chest_armor_166_732de8.glb`](models/parts/llm_gen_chest_armor_166_732de8.glb) |
+| `GXM-GEN-SHL-1337` | **GAT-X103 Buster Gundam Radar Dish Rear Surge Vernier (Kampfer Midnight)** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 2,850 kg | `1345d9a39289…` | [`llm_gen_shoulder_pods_166_842144.glb`](models/parts/llm_gen_shoulder_pods_166_842144.glb) |
+| `GXM-GEN-WST-1338` | **Zeta Gundam Hyper Pulse Waist Thruster Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 850 kg | `81c7ba78aa69…` | [`llm_gen_waist_ordnance_166_8df28c.glb`](models/parts/llm_gen_waist_ordnance_166_8df28c.glb) |
+| `GXM-GEN-LEG-1339` | **RX-78-02 Hathaway Unicorn Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,150 kg | `1e6e9835eeed…` | [`llm_gen_leg_thrusters_166_5a087a.glb`](models/parts/llm_gen_leg_thrusters_166_5a087a.glb) |
+| `GXM-GEN-WPN-1340` | **RX-78-02 Side-7 Close Assault Pulse Scatter Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 845 kg | `6cc762b8dec9…` | [`llm_gen_aux_weapon_166_9c1f6c.glb`](models/parts/llm_gen_aux_weapon_166_9c1f6c.glb) |
+| `GXM-GEN-SHD-1341` | **XVX-016 Aerial Rotary Disc Forearm Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 800 kg | `03976baba1f6…` | [`llm_gen_aux_shield_166_b4eca2.glb`](models/parts/llm_gen_aux_shield_166_b4eca2.glb) |
+| `GXM-GEN-DPK-1342` | **GN-00 00 Raiser Twin Drive Dorsal GN Emitter Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `a4632a458627…` | [`llm_gen_dorsal_pack_166_af0e4f.glb`](models/parts/llm_gen_dorsal_pack_166_af0e4f.glb) |
+| `GXM-GEN-HED-1343` | **RX-105 Ξ Gundam Cranial Sensor & Beam Barrier Control Unit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `b7aca645f92a…` | [`llm_gen_head_sensor_167_7f5de1.glb`](models/parts/llm_gen_head_sensor_167_7f5de1.glb) |
+| `GXM-GEN-CHS-1344` | **F91 Mega-Particle Chest Armor** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 3,500 kg | `477680ff7ca7…` | [`llm_gen_chest_armor_167_e5e436.glb`](models/parts/llm_gen_chest_armor_167_e5e436.glb) |
