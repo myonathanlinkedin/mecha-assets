@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-16 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1523`
+> **Last Synchronized:** `2026-12-16 23:02 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1533`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1523 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1533 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1548,3 +1548,13 @@ mecha-assets/
 | `GXM-GEN-SHL-1521` | **RX-78GP02A Physalis Zeon-Tech Artillery Pauldrons** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 4,200 kg | `68615327e7c8…` | [`llm_gen_shoulder_pods_189_2beb6d.glb`](models/parts/llm_gen_shoulder_pods_189_2beb6d.glb) |
 | `GXM-GEN-WST-1522` | **MS-09 Dom Hover‑Jet Propellant & Rail‑Grenade Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 820 kg | `edd2dda52345…` | [`llm_gen_waist_ordnance_189_391aba.glb`](models/parts/llm_gen_waist_ordnance_189_391aba.glb) |
 | `GXM-GEN-LEG-1523` | **RX-78-02 Federation Hover Leg Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `0bdbba80b631…` | [`llm_gen_leg_thrusters_189_f22336.glb`](models/parts/llm_gen_leg_thrusters_189_f22336.glb) |
+| `GXM-GEN-WPN-1524` | **RX-78-02 Auxiliary Kinetic Siege Mace Mk.I 'Side-7 Breaker'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 4,200 kg | `4ac202adc0b5…` | [`llm_gen_aux_weapon_189_0a312c.glb`](models/parts/llm_gen_aux_weapon_189_0a312c.glb) |
+| `GXM-GEN-SHD-1525` | **YMS-15 Gyan Mine‑Missile Forearm Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 950 kg | `c0b8a6c7b989…` | [`llm_gen_aux_shield_189_32644e.glb`](models/parts/llm_gen_aux_shield_189_32644e.glb) |
+| `GXM-GEN-DPK-1526` | **GSX-401FW Stargazer Dorsal Propulsion Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `0f88fc14bccc…` | [`llm_gen_dorsal_pack_189_d33669.glb`](models/parts/llm_gen_dorsal_pack_189_d33669.glb) |
+| `GXM-GEN-HED-1527` | **RMS-119 EWAC Zack Dual Blade Twin Vfin Antennae (Unicorn Destroy)** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 810 kg | `81b9cbfbd155…` | [`llm_gen_head_sensor_190_7ae270.glb`](models/parts/llm_gen_head_sensor_190_7ae270.glb) |
+| `GXM-GEN-CHS-1528` | **MS-09 Dom Hovercraft Pectoral Cuirass** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 4,850 kg | `0a8f7225d838…` | [`llm_gen_chest_armor_190_5c604d.glb`](models/parts/llm_gen_chest_armor_190_5c604d.glb) |
+| `GXM-GEN-SHL-1529` | **Duel Gundam Heavy Missile Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 850 kg | `d474537d4291…` | [`llm_gen_shoulder_pods_190_96bcd4.glb`](models/parts/llm_gen_shoulder_pods_190_96bcd4.glb) |
+| `GXM-GEN-WST-1530` | **PMX-003 The-O Waist Thruster & Ambac Rig** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 2,000 kg | `4363500065d4…` | [`llm_gen_waist_ordnance_190_da344f.glb`](models/parts/llm_gen_waist_ordnance_190_da344f.glb) |
+| `GXM-GEN-LEG-1531` | **RX-78-02 GOUF Calf Thruster Kit (Rapid-Deploy)** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `7240173716f9…` | [`llm_gen_leg_thrusters_190_85adc1.glb`](models/parts/llm_gen_leg_thrusters_190_85adc1.glb) |
+| `GXM-GEN-WPN-1532` | **RX-78-02 Gundam Tri Barrel Extended Sniper Scope (Char Crimson)** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 4,150 kg | `1c0852b30cc0…` | [`llm_gen_aux_weapon_190_dc3a06.glb`](models/parts/llm_gen_aux_weapon_190_dc3a06.glb) |
+| `GXM-GEN-SHD-1533` | **OZ-00MS Tallgeese Super Vernier Breacher Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 4,200 kg | `7fd675891e9f…` | [`llm_gen_aux_shield_190_3ae3cd.glb`](models/parts/llm_gen_aux_shield_190_3ae3cd.glb) |
