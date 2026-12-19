@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-18 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1613`
+> **Last Synchronized:** `2026-12-19 05:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1623`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1613 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1623 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1638,3 +1638,13 @@ mecha-assets/
 | `GXM-GEN-LEG-1611` | **RX-78-02 Hathaway Kinetic Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 950 kg | `43bb4227cc0b…` | [`llm_gen_leg_thrusters_200_eb75ff.glb`](models/parts/llm_gen_leg_thrusters_200_eb75ff.glb) |
 | `GXM-GEN-WPN-1612` | **RX-78-02 Auxiliary Anti-Ship Sniper Railgun Mk.IV 'GrenScope'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `f1e83e0ce76a…` | [`llm_gen_aux_weapon_200_9cafff.glb`](models/parts/llm_gen_aux_weapon_200_9cafff.glb) |
 | `GXM-GEN-SHD-1613` | **RX-0 Unicorn Gundam La+ Program Hex I-Field Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `47fbeb0eee1f…` | [`llm_gen_aux_shield_200_be0d4d.glb`](models/parts/llm_gen_aux_shield_200_be0d4d.glb) |
+| `GXM-GEN-DPK-1614` | **FA-010S Full Armor ZZ Anti-Beam Salvo Dorsal** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,850 kg | `e6f4d82437b4…` | [`llm_gen_dorsal_pack_200_cecf27.glb`](models/parts/llm_gen_dorsal_pack_200_cecf27.glb) |
+| `GXM-GEN-HED-1615` | **RX-93 ν Gundam Head V‑Fin Sensor Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `251795b19b20…` | [`llm_gen_head_sensor_201_ac4fd2.glb`](models/parts/llm_gen_head_sensor_201_ac4fd2.glb) |
+| `GXM-GEN-CHS-1616` | **XXXG-01H Barton Foundation Suppressive Cuirass** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 4,850 kg | `0dd877448e2d…` | [`llm_gen_chest_armor_201_60f995.glb`](models/parts/llm_gen_chest_armor_201_60f995.glb) |
+| `GXM-GEN-SHL-1617` | **NZ-666 Kshatriya Twin Beam Shoulder Pods (Psycho-Frame)** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,200 kg | `e9046e7bf486…` | [`llm_gen_shoulder_pods_201_ae2e81.glb`](models/parts/llm_gen_shoulder_pods_201_ae2e81.glb) |
+| `GXM-GEN-WST-1618` | **F91 Gundam Formula Project High-Mobility Waist Rig** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 850 kg | `7b320497dc25…` | [`llm_gen_waist_ordnance_201_2f0b1c.glb`](models/parts/llm_gen_waist_ordnance_201_2f0b1c.glb) |
+| `GXM-GEN-LEG-1619` | **RX-78-02 HP-24 Hover Skirt Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `28cb767513bd…` | [`llm_gen_leg_thrusters_201_dfaffc.glb`](models/parts/llm_gen_leg_thrusters_201_dfaffc.glb) |
+| `GXM-GEN-WPN-1620` | **RX-78-02 Auxiliary Plasma War Scythe Mk.V 'Side-7 Vanguard'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 850 kg | `5d31d29c62ab…` | [`llm_gen_aux_weapon_201_d6fe4e.glb`](models/parts/llm_gen_aux_weapon_201_d6fe4e.glb) |
+| `GXM-GEN-SHD-1621` | **RX-0［N］ Unicorn Gundam 02 Banshee Norn Booster Wing Top Ram Spikes (Exia** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 3,180 kg | `2948f71e898f…` | [`llm_gen_aux_shield_201_0fcef6.glb`](models/parts/llm_gen_aux_shield_201_0fcef6.glb) |
+| `GXM-GEN-DPK-1622` | **Wing Gundam Zero Dorsal Wing Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,500 kg | `da40c1e62fa5…` | [`llm_gen_dorsal_pack_201_b87d89.glb`](models/parts/llm_gen_dorsal_pack_201_b87d89.glb) |
+| `GXM-GEN-HED-1623` | **S Gundam Gundarium Gamma Head Fortress** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `b95096583503…` | [`llm_gen_head_sensor_202_0d7212.glb`](models/parts/llm_gen_head_sensor_202_0d7212.glb) |
