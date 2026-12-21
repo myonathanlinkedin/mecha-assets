@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-21 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1723`
+> **Last Synchronized:** `2026-12-21 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1733`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1723 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1733 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1748,3 +1748,13 @@ mecha-assets/
 | `GXM-GEN-SHL-1721` | **ZGMF-X09A Justice Fatum-00 Aerial Tactics Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,850 kg | `376dc3866aeb…` | [`llm_gen_shoulder_pods_214_df2d23.glb`](models/parts/llm_gen_shoulder_pods_214_df2d23.glb) |
 | `GXM-GEN-WST-1722` | **RGM-89S Stark Jegan Saber Quickdraw Rear Ambac Verniers (Barbatos Iron)** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 2,120 kg | `fbfaf28d842d…` | [`llm_gen_waist_ordnance_214_f0e895.glb`](models/parts/llm_gen_waist_ordnance_214_f0e895.glb) |
 | `GXM-GEN-LEG-1723` | **RX-78-02 Gundam Heavy Gouf Calf Thruster MkII** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,350 kg | `5ade93527ccd…` | [`llm_gen_leg_thrusters_214_1b507a.glb`](models/parts/llm_gen_leg_thrusters_214_1b507a.glb) |
+| `GXM-GEN-WPN-1724` | **RX-78-02 Auxiliary Heavy Beam Magnum Mk.I 'Federation Edge'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `9138b43f8707…` | [`llm_gen_aux_weapon_214_6ae86c.glb`](models/parts/llm_gen_aux_weapon_214_6ae86c.glb) |
+| `GXM-GEN-SHD-1725` | **MSN-04 Sazabi Shear Mantle Vernier Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `a78a2b510dbf…` | [`llm_gen_aux_shield_214_ec6cdf.glb`](models/parts/llm_gen_aux_shield_214_ec6cdf.glb) |
+| `GXM-GEN-DPK-1726` | **Tallgeese II Super Vernier Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 2,600 kg | `715139e9e80b…` | [`llm_gen_dorsal_pack_214_54628d.glb`](models/parts/llm_gen_dorsal_pack_214_54628d.glb) |
+| `GXM-GEN-HED-1727` | **ASW-G-08 Gundam Barbatos Asymmetric Monocle Twin Vfin Antennae (Banshee ** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 690 kg | `cc030f7f1734…` | [`llm_gen_head_sensor_215_2f1f24.glb`](models/parts/llm_gen_head_sensor_215_2f1f24.glb) |
+| `GXM-GEN-CHS-1728` | **RX-78GP01 Zephyranthes Pectoral Armor Kit** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,200 kg | `677eb3816137…` | [`llm_gen_chest_armor_215_40b3e0.glb`](models/parts/llm_gen_chest_armor_215_40b3e0.glb) |
+| `GXM-GEN-SHL-1729` | **Kimaris Recon Radar Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,350 kg | `359fd3e27d77…` | [`llm_gen_shoulder_pods_215_beabb0.glb`](models/parts/llm_gen_shoulder_pods_215_beabb0.glb) |
+| `GXM-GEN-WST-1730` | **MS-18E Kämpfer Turbo‑Thrust HP‑13 Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,200 kg | `5c431517c20e…` | [`llm_gen_waist_ordnance_215_1a3436.glb`](models/parts/llm_gen_waist_ordnance_215_1a3436.glb) |
+| `GXM-GEN-LEG-1731` | **RX-78-02 Gundam Knee Spike Outer Aero Stabilizer (Gouf Cobalt)** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 3,540 kg | `c55f414b42e2…` | [`llm_gen_leg_thrusters_215_725e08.glb`](models/parts/llm_gen_leg_thrusters_215_725e08.glb) |
+| `GXM-GEN-WPN-1732` | **RX-78-02 Auxiliary Double Beam Glaive Mk.I 'Side-7 Edge'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 820 kg | `b14399c4951b…` | [`llm_gen_aux_weapon_215_1a1ff9.glb`](models/parts/llm_gen_aux_weapon_215_1a1ff9.glb) |
+| `GXM-GEN-SHD-1733` | **MSN-06S Sinanju Stein Heavy Bunker I-Field Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 4,200 kg | `b64220bd0653…` | [`llm_gen_aux_shield_215_d153ce.glb`](models/parts/llm_gen_aux_shield_215_d153ce.glb) |
