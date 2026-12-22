@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-21 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1733`
+> **Last Synchronized:** `2026-12-22 05:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1743`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1733 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1743 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1758,3 +1758,13 @@ mecha-assets/
 | `GXM-GEN-LEG-1731` | **RX-78-02 Gundam Knee Spike Outer Aero Stabilizer (Gouf Cobalt)** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 3,540 kg | `c55f414b42e2…` | [`llm_gen_leg_thrusters_215_725e08.glb`](models/parts/llm_gen_leg_thrusters_215_725e08.glb) |
 | `GXM-GEN-WPN-1732` | **RX-78-02 Auxiliary Double Beam Glaive Mk.I 'Side-7 Edge'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 820 kg | `b14399c4951b…` | [`llm_gen_aux_weapon_215_1a1ff9.glb`](models/parts/llm_gen_aux_weapon_215_1a1ff9.glb) |
 | `GXM-GEN-SHD-1733` | **MSN-06S Sinanju Stein Heavy Bunker I-Field Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 4,200 kg | `b64220bd0653…` | [`llm_gen_aux_shield_215_d153ce.glb`](models/parts/llm_gen_aux_shield_215_d153ce.glb) |
+| `GXM-GEN-DPK-1734` | **RX-160S Byarlant Custom Heavy 12Tube Lower Propellant Tanks (Strike Free** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 5,850 kg | `4605bde55b6a…` | [`llm_gen_dorsal_pack_215_fc98ba.glb`](models/parts/llm_gen_dorsal_pack_215_fc98ba.glb) |
+| `GXM-GEN-HED-1735` | **XM-X1 Crossbone X-1 Jovian Gravity Recon Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,850 kg | `e5929f2f47ed…` | [`llm_gen_head_sensor_216_19a6f4.glb`](models/parts/llm_gen_head_sensor_216_19a6f4.glb) |
+| `GXM-GEN-CHS-1736` | **Providence Nuclear Mega‑Particle Chest** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,800 kg | `8bf39fb92e5d…` | [`llm_gen_chest_armor_216_4a5b94.glb`](models/parts/llm_gen_chest_armor_216_4a5b94.glb) |
+| `GXM-GEN-SHL-1737` | **MSN-06S Sinanju Missile Pod Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,200 kg | `ab424e633fcc…` | [`llm_gen_shoulder_pods_216_190e3e.glb`](models/parts/llm_gen_shoulder_pods_216_190e3e.glb) |
+| `GXM-GEN-WST-1738` | **Kyrios MS-Mode Waist Beam Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,200 kg | `91ee4f7e43e9…` | [`llm_gen_waist_ordnance_216_c52230.glb`](models/parts/llm_gen_waist_ordnance_216_c52230.glb) |
+| `GXM-GEN-LEG-1739` | **RX-78-02 Hathaway Nova Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `03a5ada1319e…` | [`llm_gen_leg_thrusters_216_cf3ac6.glb`](models/parts/llm_gen_leg_thrusters_216_cf3ac6.glb) |
+| `GXM-GEN-WPN-1740` | **RX-78-02 Auxiliary Anti-Ship Sniper Railgun Mk.IV 'Eclipse'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 3,500 kg | `2cee31c2c162…` | [`llm_gen_aux_weapon_216_e30daa.glb`](models/parts/llm_gen_aux_weapon_216_e30daa.glb) |
+| `GXM-GEN-SHD-1741` | **GAT-X207 Blitz Mirage Forearm Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,200 kg | `d40ee202e8de…` | [`llm_gen_aux_shield_216_addc58.glb`](models/parts/llm_gen_aux_shield_216_addc58.glb) |
+| `GXM-GEN-DPK-1742` | **ZGMF-X10A Freedom Full Burst Mode Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `111eebf96003…` | [`llm_gen_dorsal_pack_216_14b6b7.glb`](models/parts/llm_gen_dorsal_pack_216_14b6b7.glb) |
+| `GXM-GEN-HED-1743` | **LM314V21 Victory 2 Gundam Core Block Command Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `4ed1b5da88ad…` | [`llm_gen_head_sensor_217_622229.glb`](models/parts/llm_gen_head_sensor_217_622229.glb) |
