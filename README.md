@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-23 11:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1793`
+> **Last Synchronized:** `2026-12-23 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1803`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1793 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1803 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1818,3 +1818,13 @@ mecha-assets/
 | `GXM-GEN-HED-1791` | **RX-0 Unicorn Gundam La+ Program Psychoframe Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `2d5301b8c083…` | [`llm_gen_head_sensor_223_54e910.glb`](models/parts/llm_gen_head_sensor_223_54e910.glb) |
 | `GXM-GEN-CHS-1792` | **RX-178 Mk-II Titans Chest Plastron (Reactor Core)** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 2,000 kg | `e6913372cd2b…` | [`llm_gen_chest_armor_223_c4f469.glb`](models/parts/llm_gen_chest_armor_223_c4f469.glb) |
 | `GXM-GEN-SHL-1793` | **MS-06F Zaku II Scout Missile Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 850 kg | `3d1e47af73ed…` | [`llm_gen_shoulder_pods_223_494f7a.glb`](models/parts/llm_gen_shoulder_pods_223_494f7a.glb) |
+| `GXM-GEN-WST-1794` | **RX-178 Mk-II Titans Waist Missile & Grenade Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 850 kg | `e107ba3511f5…` | [`llm_gen_waist_ordnance_223_15f6c7.glb`](models/parts/llm_gen_waist_ordnance_223_15f6c7.glb) |
+| `GXM-GEN-LEG-1795` | **RX-78-02 Gundam HP-24 Calf Propellant Booster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `8e34d18083a5…` | [`llm_gen_leg_thrusters_223_335c27.glb`](models/parts/llm_gen_leg_thrusters_223_335c27.glb) |
+| `GXM-GEN-WPN-1796` | **RX-78-02 Auxiliary Plasma War Scythe Mk.IX 'Crimson Guard'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,800 kg | `8855559b16bd…` | [`llm_gen_aux_weapon_223_224987.glb`](models/parts/llm_gen_aux_weapon_223_224987.glb) |
+| `GXM-GEN-SHD-1797` | **MS-14A Gelgoog Zeon Heavy Bunker Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `705fa81fd6e5…` | [`llm_gen_aux_shield_223_dfbf8a.glb`](models/parts/llm_gen_aux_shield_223_dfbf8a.glb) |
+| `GXM-GEN-DPK-1798` | **Wing Zero Vernier Array Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 6,000 kg | `38d78ca01c4e…` | [`llm_gen_dorsal_pack_223_59c1f0.glb`](models/parts/llm_gen_dorsal_pack_223_59c1f0.glb) |
+| `GXM-GEN-HED-1799` | **MSZ-006 Zeta Gundam TMS Recon Crown Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `a6e0368320e3…` | [`llm_gen_head_sensor_224_a1c69e.glb`](models/parts/llm_gen_head_sensor_224_a1c69e.glb) |
+| `GXM-GEN-CHS-1800` | **MSZ-010 ΖΖ Gundam V‑Crest Chest Kit with Mega‑Emitter** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,300 kg | `a51e993615aa…` | [`llm_gen_chest_armor_224_1f7222.glb`](models/parts/llm_gen_chest_armor_224_1f7222.glb) |
+| `GXM-GEN-SHL-1801` | **FA-78-1 FSWS Samurai Missile Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,850 kg | `f807ca821e12…` | [`llm_gen_shoulder_pods_224_bb3bf9.glb`](models/parts/llm_gen_shoulder_pods_224_bb3bf9.glb) |
+| `GXM-GEN-WST-1802` | **Barbatos Lupus Quickdraw Saber Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 820 kg | `704679f58b67…` | [`llm_gen_waist_ordnance_224_c1fcbe.glb`](models/parts/llm_gen_waist_ordnance_224_c1fcbe.glb) |
+| `GXM-GEN-LEG-1803` | **RX-78-02 Hathaway HP-24 Cyan Vector Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 950 kg | `f3105acecdc4…` | [`llm_gen_leg_thrusters_224_0609f8.glb`](models/parts/llm_gen_leg_thrusters_224_0609f8.glb) |
