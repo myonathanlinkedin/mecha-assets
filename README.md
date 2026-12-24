@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-24 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1843`
+> **Last Synchronized:** `2026-12-24 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1850`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1843 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1850 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1868,3 +1868,10 @@ mecha-assets/
 | `GXM-GEN-SHL-1841` | **Physalis Nuclear Strike Shoulder Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,850 kg | `bdf3a36f1893…` | [`llm_gen_shoulder_pods_229_c41389.glb`](models/parts/llm_gen_shoulder_pods_229_c41389.glb) |
 | `GXM-GEN-WST-1842` | **MS-09 Dom HP‑13 Missile, Rail & Grenade Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,200 kg | `cf2683757e9a…` | [`llm_gen_waist_ordnance_229_500dda.glb`](models/parts/llm_gen_waist_ordnance_229_500dda.glb) |
 | `GXM-GEN-LEG-1843` | **RX-78-02 Aero Fin Stabilizer & Vector Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 780 kg | `6544343f4dc5…` | [`llm_gen_leg_thrusters_229_742110.glb`](models/parts/llm_gen_leg_thrusters_229_742110.glb) |
+| `GXM-GEN-WPN-1844` | **RX-78-02 Auxiliary Great Buster Plasma Scythe Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,800 kg | `c9a9acbb0443…` | [`llm_gen_aux_weapon_229_96e603.glb`](models/parts/llm_gen_aux_weapon_229_96e603.glb) |
+| `GXM-GEN-SHD-1845` | **YMS-15 Gyan Booster Wing Top Ram Spikes (Full Armor Tactical)** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 3,180 kg | `52cd2348dfd7…` | [`llm_gen_aux_shield_229_df7967.glb`](models/parts/llm_gen_aux_shield_229_df7967.glb) |
+| `GXM-GEN-DPK-1846` | **GSX-401FW Stargazer Dorsal Deep Space Comm Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `0c09840b59d4…` | [`llm_gen_dorsal_pack_229_7d7171.glb`](models/parts/llm_gen_dorsal_pack_229_7d7171.glb) |
+| `GXM-GEN-HED-1847` | **RMS-119 EWAC Zack Radome Recon Head (Gold)** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `b8f201ad08de…` | [`llm_gen_head_sensor_230_35bb3f.glb`](models/parts/llm_gen_head_sensor_230_35bb3f.glb) |
+| `GXM-GEN-CHS-1848` | **MS-09 Dom Hovercraft Pectoral Intake Kit** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 4,200 kg | `c838dfe9fc32…` | [`llm_gen_chest_armor_230_de1c45.glb`](models/parts/llm_gen_chest_armor_230_de1c45.glb) |
+| `GXM-GEN-SHL-1849` | **Duel Phase‑Shift Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 950 kg | `fe7a47e70aa5…` | [`llm_gen_shoulder_pods_230_b8cdf1.glb`](models/parts/llm_gen_shoulder_pods_230_b8cdf1.glb) |
+| `GXM-GEN-WST-1850` | **PMX-003 The-O Spatial Beam Hip Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 950 kg | `ff09f96433ef…` | [`llm_gen_waist_ordnance_230_05e27b.glb`](models/parts/llm_gen_waist_ordnance_230_05e27b.glb) |
