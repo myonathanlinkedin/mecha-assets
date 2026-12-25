@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-25 05:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1859`
+> **Last Synchronized:** `2026-12-25 11:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1869`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1859 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1869 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1884,3 +1884,13 @@ mecha-assets/
 | `GXM-GEN-SHL-1857` | **GN-005 Virtue Artillery Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 780 kg | `807dae0d720a…` | [`llm_gen_shoulder_pods_231_a51bbb.glb`](models/parts/llm_gen_shoulder_pods_231_a51bbb.glb) |
 | `GXM-GEN-WST-1858` | **MSN-04 Sazabi HP-13 High-Mobility Propellant Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,850 kg | `64d3a97deae8…` | [`llm_gen_waist_ordnance_231_b12516.glb`](models/parts/llm_gen_waist_ordnance_231_b12516.glb) |
 | `GXM-GEN-LEG-1859` | **RX-78-02 Hathaway Hyper Calf Vector Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 840 kg | `7dfd68a0fc0e…` | [`llm_gen_leg_thrusters_231_76a055.glb`](models/parts/llm_gen_leg_thrusters_231_76a055.glb) |
+| `GXM-GEN-WPN-1860` | **RX-78-02 Auxiliary Great Buster Vernier Mk.II** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 3,500 kg | `b3e35265771e…` | [`llm_gen_aux_weapon_231_9c5df5.glb`](models/parts/llm_gen_aux_weapon_231_9c5df5.glb) |
+| `GXM-GEN-SHD-1861` | **XXXG-01SR Gundam Sandrock Heavy Tower Top Ram Spikes (Hyaku Shiki Gold)** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 4,420 kg | `e175664a24cc…` | [`llm_gen_aux_shield_231_74d3c9.glb`](models/parts/llm_gen_aux_shield_231_74d3c9.glb) |
+| `GXM-GEN-DPK-1862` | **RX-93-ν2 Hi-ν Gundam Six Fin Funnel Emitter Halo** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `d7a109af48eb…` | [`llm_gen_dorsal_pack_231_11179e.glb`](models/parts/llm_gen_dorsal_pack_231_11179e.glb) |
+| `GXM-GEN-HED-1863` | **00 Gundam Sync Sensor Crown Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 950 kg | `0c171ea0cbc4…` | [`llm_gen_head_sensor_232_e1a69f.glb`](models/parts/llm_gen_head_sensor_232_e1a69f.glb) |
+| `GXM-GEN-CHS-1864` | **GAT-X102 Duel Gundam Vcrest Core Upper Collar Gorget (Wing Zero Pearl)** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 3,680 kg | `c1e69a3ad3ff…` | [`llm_gen_chest_armor_232_73e78e.glb`](models/parts/llm_gen_chest_armor_232_73e78e.glb) |
+| `GXM-GEN-SHL-1865` | **MS-07B Gouf Mobility Missile Pods** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,200 kg | `3c74484fd618…` | [`llm_gen_shoulder_pods_232_380e4d.glb`](models/parts/llm_gen_shoulder_pods_232_380e4d.glb) |
+| `GXM-GEN-WST-1866` | **RX-0 Unicorn Gundam Aurora Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 820 kg | `a9a027a64c65…` | [`llm_gen_waist_ordnance_232_8eda9e.glb`](models/parts/llm_gen_waist_ordnance_232_8eda9e.glb) |
+| `GXM-GEN-LEG-1867` | **RX-78-02 Gundam HP-24 Dual Vector Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,800 kg | `718d3425c60b…` | [`llm_gen_leg_thrusters_232_387938.glb`](models/parts/llm_gen_leg_thrusters_232_387938.glb) |
+| `GXM-GEN-WPN-1868` | **RX-78-02 Auxiliary Anti-Ship Sniper Railgun Mk.VI 'Starlight'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `b3a068287c27…` | [`llm_gen_aux_weapon_232_1869fd.glb`](models/parts/llm_gen_aux_weapon_232_1869fd.glb) |
+| `GXM-GEN-SHD-1869` | **ZGMF-X24S Chaos MA-Mode Rotary Buckler** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `71bf5179e880…` | [`llm_gen_aux_shield_232_3356b8.glb`](models/parts/llm_gen_aux_shield_232_3356b8.glb) |
