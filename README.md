@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-25 11:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1869`
+> **Last Synchronized:** `2026-12-25 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1879`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1869 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1879 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1894,3 +1894,13 @@ mecha-assets/
 | `GXM-GEN-LEG-1867` | **RX-78-02 Gundam HP-24 Dual Vector Calf Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,800 kg | `718d3425c60b…` | [`llm_gen_leg_thrusters_232_387938.glb`](models/parts/llm_gen_leg_thrusters_232_387938.glb) |
 | `GXM-GEN-WPN-1868` | **RX-78-02 Auxiliary Anti-Ship Sniper Railgun Mk.VI 'Starlight'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `b3a068287c27…` | [`llm_gen_aux_weapon_232_1869fd.glb`](models/parts/llm_gen_aux_weapon_232_1869fd.glb) |
 | `GXM-GEN-SHD-1869` | **ZGMF-X24S Chaos MA-Mode Rotary Buckler** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `71bf5179e880…` | [`llm_gen_aux_shield_232_3356b8.glb`](models/parts/llm_gen_aux_shield_232_3356b8.glb) |
+| `GXM-GEN-DPK-1870` | **GAT-X105+AQM/E-X03 Launcher Strike Gundam Orbital Funnel Twin Over Shoul** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,420 kg | `d176b8c61a30…` | [`llm_gen_dorsal_pack_232_d2405a.glb`](models/parts/llm_gen_dorsal_pack_232_d2405a.glb) |
+| `GXM-GEN-HED-1871` | **Duel Gundam CIWS Sensor Visor Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 950 kg | `79988bc1e369…` | [`llm_gen_head_sensor_233_e237db.glb`](models/parts/llm_gen_head_sensor_233_e237db.glb) |
+| `GXM-GEN-CHS-1872` | **ASW-G-11 Gundam Gusion Rebake Demolition Cage Upper Collar Gorget (Strik** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 3,920 kg | `505b9c52b590…` | [`llm_gen_chest_armor_233_edf71a.glb`](models/parts/llm_gen_chest_armor_233_edf71a.glb) |
+| `GXM-GEN-SHL-1873` | **RX-77-2 Guncannon Wing Shield Upper Missile Cap (Wing Zero Pearl)** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 3,680 kg | `b4f3e6987ae7…` | [`llm_gen_shoulder_pods_233_a5271a.glb`](models/parts/llm_gen_shoulder_pods_233_a5271a.glb) |
+| `GXM-GEN-WST-1874` | **XXXG-01H Heavyarms Suppressive Missile Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,300 kg | `d183ca77d1f0…` | [`llm_gen_waist_ordnance_233_b7a740.glb`](models/parts/llm_gen_waist_ordnance_233_b7a740.glb) |
+| `GXM-GEN-LEG-1875` | **RX-78-02 Gundam Knee Spike Outer Aero Stabilizer (Zeon Olive Ace)** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 3,540 kg | `2eb2ced299a2…` | [`llm_gen_leg_thrusters_233_66f89e.glb`](models/parts/llm_gen_leg_thrusters_233_66f89e.glb) |
+| `GXM-GEN-WPN-1876` | **RX-78-02 Auxiliary Kinetic Piercer Mk.I 'Side-7 Vanguard'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 850 kg | `1308cec1e0da…` | [`llm_gen_aux_weapon_233_ca6c7a.glb`](models/parts/llm_gen_aux_weapon_233_ca6c7a.glb) |
+| `GXM-GEN-SHD-1877` | **RX-78NT-1 Auxiliary I‑Field Shield Kit** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 820 kg | `2656f65abe39…` | [`llm_gen_aux_shield_233_cb26c3.glb`](models/parts/llm_gen_aux_shield_233_cb26c3.glb) |
+| `GXM-GEN-DPK-1878` | **MSZ-006 Zeta Gundam TMS Endurance Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `530db1a73543…` | [`llm_gen_dorsal_pack_233_52d575.glb`](models/parts/llm_gen_dorsal_pack_233_52d575.glb) |
+| `GXM-GEN-HED-1879` | **OZ-00MS Tallgeese Quad Blade Twin Vfin Antennae (Banshee Obsidian)** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 820 kg | `71e60f494a40…` | [`llm_gen_head_sensor_234_33559e.glb`](models/parts/llm_gen_head_sensor_234_33559e.glb) |
