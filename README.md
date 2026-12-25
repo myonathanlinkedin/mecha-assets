@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-25 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1879`
+> **Last Synchronized:** `2026-12-25 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1882`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1879 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1882 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1904,3 +1904,6 @@ mecha-assets/
 | `GXM-GEN-SHD-1877` | **RX-78NT-1 Auxiliary I‑Field Shield Kit** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 820 kg | `2656f65abe39…` | [`llm_gen_aux_shield_233_cb26c3.glb`](models/parts/llm_gen_aux_shield_233_cb26c3.glb) |
 | `GXM-GEN-DPK-1878` | **MSZ-006 Zeta Gundam TMS Endurance Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `530db1a73543…` | [`llm_gen_dorsal_pack_233_52d575.glb`](models/parts/llm_gen_dorsal_pack_233_52d575.glb) |
 | `GXM-GEN-HED-1879` | **OZ-00MS Tallgeese Quad Blade Twin Vfin Antennae (Banshee Obsidian)** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 820 kg | `71e60f494a40…` | [`llm_gen_head_sensor_234_33559e.glb`](models/parts/llm_gen_head_sensor_234_33559e.glb) |
+| `GXM-GEN-CHS-1880` | **Zephyranthes Sensor‑Enhanced Mega‑Particle Chest** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,800 kg | `21f48aab58f0…` | [`llm_gen_chest_armor_234_6da0db.glb`](models/parts/llm_gen_chest_armor_234_6da0db.glb) |
+| `GXM-GEN-SHL-1881` | **ZGMF-X09A Justice Fatum HiMAT Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,850 kg | `f96b6d8b58bc…` | [`llm_gen_shoulder_pods_234_cf58a6.glb`](models/parts/llm_gen_shoulder_pods_234_cf58a6.glb) |
+| `GXM-GEN-WST-1882` | **RGM-89S Stark Jegan Purgeable Missile Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,850 kg | `8c17d05d6e28…` | [`llm_gen_waist_ordnance_234_fccee1.glb`](models/parts/llm_gen_waist_ordnance_234_fccee1.glb) |
