@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-24 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1850`
+> **Last Synchronized:** `2026-12-25 05:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1859`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1850 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1859 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1875,3 +1875,12 @@ mecha-assets/
 | `GXM-GEN-CHS-1848` | **MS-09 Dom Hovercraft Pectoral Intake Kit** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 4,200 kg | `c838dfe9fc32…` | [`llm_gen_chest_armor_230_de1c45.glb`](models/parts/llm_gen_chest_armor_230_de1c45.glb) |
 | `GXM-GEN-SHL-1849` | **Duel Phase‑Shift Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 950 kg | `fe7a47e70aa5…` | [`llm_gen_shoulder_pods_230_b8cdf1.glb`](models/parts/llm_gen_shoulder_pods_230_b8cdf1.glb) |
 | `GXM-GEN-WST-1850` | **PMX-003 The-O Spatial Beam Hip Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 950 kg | `ff09f96433ef…` | [`llm_gen_waist_ordnance_230_05e27b.glb`](models/parts/llm_gen_waist_ordnance_230_05e27b.glb) |
+| `GXM-GEN-LEG-1851` | **RX-78-02 Hathaway HP-24 Hover Vector Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 780 kg | `9b6c975b3d57…` | [`llm_gen_leg_thrusters_230_9c5b5c.glb`](models/parts/llm_gen_leg_thrusters_230_9c5b5c.glb) |
+| `GXM-GEN-WPN-1852` | **RX-78-02 Auxiliary Heavy Beam Magnum Mk.III 'Side-7 Assault'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 3,200 kg | `4c7c26e28a9f…` | [`llm_gen_aux_weapon_230_8ac55e.glb`](models/parts/llm_gen_aux_weapon_230_8ac55e.glb) |
+| `GXM-GEN-SHD-1853` | **OZ-00MS Tallgeese Scissor Beam Top Ram Spikes (Nu Vanguard)** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 3,360 kg | `0083bda84f0b…` | [`llm_gen_aux_shield_230_89bb1b.glb`](models/parts/llm_gen_aux_shield_230_89bb1b.glb) |
+| `GXM-GEN-DPK-1854` | **Victory 2 Core Block Dorsal Pack (Twin Rail Artillery)** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,800 kg | `55c1ad53abad…` | [`llm_gen_dorsal_pack_230_f679f8.glb`](models/parts/llm_gen_dorsal_pack_230_f679f8.glb) |
+| `GXM-GEN-HED-1855` | **GN-0000 00 Gundam Exia-Sync Recon Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `928f298900e4…` | [`llm_gen_head_sensor_231_60cbcc.glb`](models/parts/llm_gen_head_sensor_231_60cbcc.glb) |
+| `GXM-GEN-CHS-1856` | **MS-09 Dom Hover‑Vent Chest Kit** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,300 kg | `d3403af0eb93…` | [`llm_gen_chest_armor_231_f63e24.glb`](models/parts/llm_gen_chest_armor_231_f63e24.glb) |
+| `GXM-GEN-SHL-1857` | **GN-005 Virtue Artillery Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 780 kg | `807dae0d720a…` | [`llm_gen_shoulder_pods_231_a51bbb.glb`](models/parts/llm_gen_shoulder_pods_231_a51bbb.glb) |
+| `GXM-GEN-WST-1858` | **MSN-04 Sazabi HP-13 High-Mobility Propellant Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,850 kg | `64d3a97deae8…` | [`llm_gen_waist_ordnance_231_b12516.glb`](models/parts/llm_gen_waist_ordnance_231_b12516.glb) |
+| `GXM-GEN-LEG-1859` | **RX-78-02 Hathaway Hyper Calf Vector Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 840 kg | `7dfd68a0fc0e…` | [`llm_gen_leg_thrusters_231_76a055.glb`](models/parts/llm_gen_leg_thrusters_231_76a055.glb) |
