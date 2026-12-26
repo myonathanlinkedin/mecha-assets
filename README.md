@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-26 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1912`
+> **Last Synchronized:** `2026-12-26 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1922`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1912 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1922 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1937,3 +1937,13 @@ mecha-assets/
 | `GXM-GEN-DPK-1910` | **Super Gundam FXA‑05D Dorsal Fighter Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,250 kg | `6bc32c1973b7…` | [`llm_gen_dorsal_pack_237_4de884.glb`](models/parts/llm_gen_dorsal_pack_237_4de884.glb) |
 | `GXM-GEN-HED-1911` | **ZGMF-X56S Impulse Gundam Zeon Commander Twin Vfin Antennae (Sazabi Verka** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 780 kg | `45ed07ac2383…` | [`llm_gen_head_sensor_238_d9f346.glb`](models/parts/llm_gen_head_sensor_238_d9f346.glb) |
 | `GXM-GEN-CHS-1912` | **XVX-016 Gundam Aerial Chest Cowl (V-Crest)** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,200 kg | `4d40fc01c289…` | [`llm_gen_chest_armor_238_a3e0f3.glb`](models/parts/llm_gen_chest_armor_238_a3e0f3.glb) |
+| `GXM-GEN-SHL-1913` | **Astray Red Frame Quad Missile Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 950 kg | `82b000dc85b3…` | [`llm_gen_shoulder_pods_238_36177d.glb`](models/parts/llm_gen_shoulder_pods_238_36177d.glb) |
+| `GXM-GEN-WST-1914` | **RX-105 Ξ Gundam Minovsky Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,200 kg | `57e01d91865a…` | [`llm_gen_waist_ordnance_238_f939d1.glb`](models/parts/llm_gen_waist_ordnance_238_f939d1.glb) |
+| `GXM-GEN-LEG-1915` | **RX-78-02 Gundam Hover Skirt Forward Knee Spike (Barbatos Iron)** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 4,050 kg | `d6190c7dd7a2…` | [`llm_gen_leg_thrusters_238_644ba7.glb`](models/parts/llm_gen_leg_thrusters_238_644ba7.glb) |
+| `GXM-GEN-WPN-1916` | **RX-78-02 Auxiliary Rotary Suppression Cannon Mk.I 'Side-7 Guard'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `a0b51621c86b…` | [`llm_gen_aux_weapon_238_9f6b86.glb`](models/parts/llm_gen_aux_weapon_238_9f6b86.glb) |
+| `GXM-GEN-SHD-1917` | **RX-93 ν Gundam Advanced I-Field Forearm Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,500 kg | `6a3a98d1ad33…` | [`llm_gen_aux_shield_238_8a04cc.glb`](models/parts/llm_gen_aux_shield_238_8a04cc.glb) |
+| `GXM-GEN-DPK-1918` | **ZGMF-X10A Freedom HMA Skywing Railburst Dorsal** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `6a2591b80b80…` | [`llm_gen_dorsal_pack_238_e3a010.glb`](models/parts/llm_gen_dorsal_pack_238_e3a010.glb) |
+| `GXM-GEN-HED-1919` | **RX-78GP03S Gundam "Stamen" Dual Blade Twin Vfin Antennae (Exia Gn Cyan)** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 810 kg | `9c46a32145f9…` | [`llm_gen_head_sensor_239_7ee692.glb`](models/parts/llm_gen_head_sensor_239_7ee692.glb) |
+| `GXM-GEN-CHS-1920` | **FA-78-1 Magnet-Coated Chobham Pectoral Kit** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,850 kg | `b46368479217…` | [`llm_gen_chest_armor_239_c47ee8.glb`](models/parts/llm_gen_chest_armor_239_c47ee8.glb) |
+| `GXM-GEN-SHL-1921` | **YMS-15 Gyan Close‑Combat Shoulder Shield Assembly** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 850 kg | `66a1c6109d90…` | [`llm_gen_shoulder_pods_239_1c075e.glb`](models/parts/llm_gen_shoulder_pods_239_1c075e.glb) |
+| `GXM-GEN-WST-1922` | **GAT-X105 Strike Gundam HP‑13 Mobility Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,350 kg | `acee075147ff…` | [`llm_gen_waist_ordnance_239_6ff2f7.glb`](models/parts/llm_gen_waist_ordnance_239_6ff2f7.glb) |
