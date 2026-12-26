@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-25 23:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1882`
+> **Last Synchronized:** `2026-12-26 05:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1892`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1882 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (1892 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -1907,3 +1907,13 @@ mecha-assets/
 | `GXM-GEN-CHS-1880` | **Zephyranthes Sensor‑Enhanced Mega‑Particle Chest** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,800 kg | `21f48aab58f0…` | [`llm_gen_chest_armor_234_6da0db.glb`](models/parts/llm_gen_chest_armor_234_6da0db.glb) |
 | `GXM-GEN-SHL-1881` | **ZGMF-X09A Justice Fatum HiMAT Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,850 kg | `f96b6d8b58bc…` | [`llm_gen_shoulder_pods_234_cf58a6.glb`](models/parts/llm_gen_shoulder_pods_234_cf58a6.glb) |
 | `GXM-GEN-WST-1882` | **RGM-89S Stark Jegan Purgeable Missile Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,850 kg | `8c17d05d6e28…` | [`llm_gen_waist_ordnance_234_fccee1.glb`](models/parts/llm_gen_waist_ordnance_234_fccee1.glb) |
+| `GXM-GEN-LEG-1883` | **RX-78-02 Hathaway Aero-Calf Propulsion Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 2,100 kg | `325ae883f24e…` | [`llm_gen_leg_thrusters_234_31ebf4.glb`](models/parts/llm_gen_leg_thrusters_234_31ebf4.glb) |
+| `GXM-GEN-WPN-1884` | **RX-78-02 Auxiliary Twin Beam Scatter Mk.I 'Side-7 Storm'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 850 kg | `953eb31d2c4a…` | [`llm_gen_aux_weapon_234_50d8e8.glb`](models/parts/llm_gen_aux_weapon_234_50d8e8.glb) |
+| `GXM-GEN-SHD-1885` | **MSN-04 Sazabi Scissor-Mantle Forearm Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,200 kg | `72dbdb80864a…` | [`llm_gen_aux_shield_234_5a113b.glb`](models/parts/llm_gen_aux_shield_234_5a113b.glb) |
+| `GXM-GEN-DPK-1886` | **Tallgeese II Aero‑Binder Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,350 kg | `94129ade0888…` | [`llm_gen_dorsal_pack_234_c71bfa.glb`](models/parts/llm_gen_dorsal_pack_234_c71bfa.glb) |
+| `GXM-GEN-HED-1887` | **ASW-G-08 Barbatos Powerhead Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `c73cbabc9f53…` | [`llm_gen_head_sensor_235_730af6.glb`](models/parts/llm_gen_head_sensor_235_730af6.glb) |
+| `GXM-GEN-CHS-1888` | **ZGMF-X13A Providence DRAGOON Reactor Cowl** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,850 kg | `e9968844673c…` | [`llm_gen_chest_armor_235_8f3794.glb`](models/parts/llm_gen_chest_armor_235_8f3794.glb) |
+| `GXM-GEN-SHL-1889` | **ASW-G-66 Kimaris Dual-React CIWS Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 4,200 kg | `0172086c7119…` | [`llm_gen_shoulder_pods_235_f82859.glb`](models/parts/llm_gen_shoulder_pods_235_f82859.glb) |
+| `GXM-GEN-WST-1890` | **MS-18E Kämpfer Missile‑Rail‑Vernier Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 5,200 kg | `4f8a00eec990…` | [`llm_gen_waist_ordnance_235_016f14.glb`](models/parts/llm_gen_waist_ordnance_235_016f14.glb) |
+| `GXM-GEN-LEG-1891` | **RX-78-02 Hathaway Aero Vector Caliber Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `c8245d7f9651…` | [`llm_gen_leg_thrusters_235_008d30.glb`](models/parts/llm_gen_leg_thrusters_235_008d30.glb) |
+| `GXM-GEN-WPN-1892` | **RX-78-02 Auxiliary Beam Scythe Mk.III 'Golden Edge'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `4002c54900d8…` | [`llm_gen_aux_weapon_235_a2b3d5.glb`](models/parts/llm_gen_aux_weapon_235_a2b3d5.glb) |
