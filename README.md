@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2026-12-31 05:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `1991`
+> **Last Synchronized:** `2026-12-31 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `2001`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (1991 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (2001 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -2016,3 +2016,13 @@ mecha-assets/
 | `GXM-GEN-SHD-1989` | **GN-001 Exia GN-Particle Hexagonal Barricade** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 850 kg | `6bab50ba1a5e…` | [`llm_gen_aux_shield_247_ddb703.glb`](models/parts/llm_gen_aux_shield_247_ddb703.glb) |
 | `GXM-GEN-DPK-1990` | **Destiny Gundam Phantom Dorsal Halo Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,300 kg | `3fda3b86ed69…` | [`llm_gen_dorsal_pack_247_4951c7.glb`](models/parts/llm_gen_dorsal_pack_247_4951c7.glb) |
 | `GXM-GEN-HED-1991` | **RX-121-1 Gundam TR-1 Hazel Custom Sensor Head Kit** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `df47ce37a8ad…` | [`llm_gen_head_sensor_248_28f92b.glb`](models/parts/llm_gen_head_sensor_248_28f92b.glb) |
+| `GXM-GEN-CHS-1992` | **GN-005 Virtue Heavy Artillery Chest Kit** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,350 kg | `1b557f049c4c…` | [`llm_gen_chest_armor_248_e45200.glb`](models/parts/llm_gen_chest_armor_248_e45200.glb) |
+| `GXM-GEN-SHL-1993` | **RX-93-ν2 Fin Funnel Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,500 kg | `318eb2d09436…` | [`llm_gen_shoulder_pods_248_57b16f.glb`](models/parts/llm_gen_shoulder_pods_248_57b16f.glb) |
+| `GXM-GEN-WST-1994` | **RX-93 ν Gundam Vanguard Hip Beam & Ambac Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,850 kg | `6f6e7fd77d4d…` | [`llm_gen_waist_ordnance_248_58ca33.glb`](models/parts/llm_gen_waist_ordnance_248_58ca33.glb) |
+| `GXM-GEN-LEG-1995` | **RX-78-02 Gundam Aero Fin Forward Knee Spike (Char Crimson)** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 2,950 kg | `3b41f609e4c8…` | [`llm_gen_leg_thrusters_248_d4b7b7.glb`](models/parts/llm_gen_leg_thrusters_248_d4b7b7.glb) |
+| `GXM-GEN-WPN-1996` | **RX-78-02 Auxiliary Beam Magnum with Grenade Launcher** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,200 kg | `d74263e6a75e…` | [`llm_gen_aux_weapon_248_467fe9.glb`](models/parts/llm_gen_aux_weapon_248_467fe9.glb) |
+| `GXM-GEN-SHD-1997` | **RX-121-1 Hazel Custom Aero-Bay Forearm Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 840 kg | `872e0e0c5ab7…` | [`llm_gen_aux_shield_248_784c3f.glb`](models/parts/llm_gen_aux_shield_248_784c3f.glb) |
+| `GXM-GEN-DPK-1998` | **Providence DRAGOON Dorsal EW Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,800 kg | `156f8e64959e…` | [`llm_gen_dorsal_pack_248_99cde5.glb`](models/parts/llm_gen_dorsal_pack_248_99cde5.glb) |
+| `GXM-GEN-HED-1999` | **EWAC GM Passive Radome Sensor Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `84283aaf3a83…` | [`llm_gen_head_sensor_249_cc0e3a.glb`](models/parts/llm_gen_head_sensor_249_cc0e3a.glb) |
+| `GXM-GEN-CHS-2000` | **GN-005 Virtue Heavy Artillery Breastplate** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 4,850 kg | `3957a1a5ac6c…` | [`llm_gen_chest_armor_249_b75d0a.glb`](models/parts/llm_gen_chest_armor_249_b75d0a.glb) |
+| `GXM-GEN-SHL-2001` | **RX-78GP02A Physalis Nuclear Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 4,700 kg | `dc2b5ed7b565…` | [`llm_gen_shoulder_pods_249_c7d006.glb`](models/parts/llm_gen_shoulder_pods_249_c7d006.glb) |
