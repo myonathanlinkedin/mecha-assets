@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2027-01-01 05:04 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `2021`
+> **Last Synchronized:** `2027-01-01 09:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `2031`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (2021 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (2031 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -2046,3 +2046,13 @@ mecha-assets/
 | `GXM-GEN-LEG-2019` | **RX-78-02 Hathaway Calf Vector Flare Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 840 kg | `64316b7a5744…` | [`llm_gen_leg_thrusters_251_a51b75.glb`](models/parts/llm_gen_leg_thrusters_251_a51b75.glb) |
 | `GXM-GEN-WPN-2020` | **RX-78-02 Auxiliary Beam Lance Mk.II 'Solar Guard'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,150 kg | `9abc0d58d21d…` | [`llm_gen_aux_weapon_251_611c13.glb`](models/parts/llm_gen_aux_weapon_251_611c13.glb) |
 | `GXM-GEN-SHD-2021` | **XXXG-01SR Sandrock Rotary Buckler Aux Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,300 kg | `e9e48a03de03…` | [`llm_gen_aux_shield_251_d0b5da.glb`](models/parts/llm_gen_aux_shield_251_d0b5da.glb) |
+| `GXM-GEN-DPK-2022` | **RX-93-ν2 Hi-ν Six-Funnel Halo Dorsal Array** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,850 kg | `a9b826a2c477…` | [`llm_gen_dorsal_pack_251_cd7f3f.glb`](models/parts/llm_gen_dorsal_pack_251_cd7f3f.glb) |
+| `GXM-GEN-HED-2023` | **GN-0000 00 Gundam Sensor Crown Kit (Exia GN Cyan)** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `b0444e4c9214…` | [`llm_gen_head_sensor_252_1a9c57.glb`](models/parts/llm_gen_head_sensor_252_1a9c57.glb) |
+| `GXM-GEN-CHS-2024` | **GAT-X102 Duel Igelstellung CIWS Chest Bay** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,850 kg | `c481c981574b…` | [`llm_gen_chest_armor_252_60da52.glb`](models/parts/llm_gen_chest_armor_252_60da52.glb) |
+| `GXM-GEN-SHL-2025` | **MS-07B Gouf Cobalt Spike Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 5,800 kg | `1afe41960e02…` | [`llm_gen_shoulder_pods_252_788ecb.glb`](models/parts/llm_gen_shoulder_pods_252_788ecb.glb) |
+| `GXM-GEN-WST-2026` | **RX-0 Unicorn Beam Cannon Waist Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,500 kg | `567bcc994b4b…` | [`llm_gen_waist_ordnance_252_7a409c.glb`](models/parts/llm_gen_waist_ordnance_252_7a409c.glb) |
+| `GXM-GEN-LEG-2027` | **RX-78-02 Hathaway Aero-Fin Cobalt Thruster Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,800 kg | `abff63895ce7…` | [`llm_gen_leg_thrusters_252_127ca4.glb`](models/parts/llm_gen_leg_thrusters_252_127ca4.glb) |
+| `GXM-GEN-WPN-2028` | **RX-78-02 Auxiliary Rotary Suppression Cannon Mk.IV 'Eclipse'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 2,100 kg | `e4568f8eb8e5…` | [`llm_gen_aux_weapon_252_3d47e5.glb`](models/parts/llm_gen_aux_weapon_252_3d47e5.glb) |
+| `GXM-GEN-SHD-2029` | **ZGMF-X24S Chaos MA-Mode Phase-Shift Rotary Buckler** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,850 kg | `5c6a8860e44c…` | [`llm_gen_aux_shield_252_28b23f.glb`](models/parts/llm_gen_aux_shield_252_28b23f.glb) |
+| `GXM-GEN-DPK-2030` | **GAT-X105 Hyper-Impulse Fortress Dorsal Array** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 4,200 kg | `d8d68012fd94…` | [`llm_gen_dorsal_pack_252_509f27.glb`](models/parts/llm_gen_dorsal_pack_252_509f27.glb) |
+| `GXM-GEN-HED-2031` | **Duel Gundam Igelstellung Sensor Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 950 kg | `ccc7cd1b43b1…` | [`llm_gen_head_sensor_253_c68d8c.glb`](models/parts/llm_gen_head_sensor_253_c68d8c.glb) |
