@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2027-01-01 17:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `2041`
+> **Last Synchronized:** `2027-01-02 01:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `2051`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (2041 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (2051 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -2066,3 +2066,13 @@ mecha-assets/
 | `GXM-GEN-HED-2039` | **OZ-00MS Tallgeese Super Vernier Command Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 850 kg | `d61556e48009…` | [`llm_gen_head_sensor_254_f8757e.glb`](models/parts/llm_gen_head_sensor_254_f8757e.glb) |
 | `GXM-GEN-CHS-2040` | **GP01 Zephyranthes V-Crest Chest Kit** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 720 kg | `8cf10fb15ee8…` | [`llm_gen_chest_armor_254_8ce5a3.glb`](models/parts/llm_gen_chest_armor_254_8ce5a3.glb) |
 | `GXM-GEN-SHL-2041` | **Justice Gundam Assault Spike Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 950 kg | `0a31ab71ad29…` | [`llm_gen_shoulder_pods_254_a7e82f.glb`](models/parts/llm_gen_shoulder_pods_254_a7e82f.glb) |
+| `GXM-GEN-WST-2042` | **RGM-89S Stark Jegan Anti-Ship Waist Beam & Rail Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,800 kg | `e27d729fe83b…` | [`llm_gen_waist_ordnance_254_0e06bc.glb`](models/parts/llm_gen_waist_ordnance_254_0e06bc.glb) |
+| `GXM-GEN-LEG-2043` | **RX-78-02 Hathaway HP-24 Calf Propulsion Plus Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,300 kg | `0cfac306a2a2…` | [`llm_gen_leg_thrusters_254_465537.glb`](models/parts/llm_gen_leg_thrusters_254_465537.glb) |
+| `GXM-GEN-WPN-2044` | **RX-78-02 Auxiliary Beam Sniper Cannon Mk.I 'Celestial Focus'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 800 kg | `e6c51a0914b6…` | [`llm_gen_aux_weapon_254_74aacc.glb`](models/parts/llm_gen_aux_weapon_254_74aacc.glb) |
+| `GXM-GEN-SHD-2045` | **MSN-04 Sazabi Verka Pincer Barricade** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 4,200 kg | `ddc40752ac67…` | [`llm_gen_aux_shield_254_f5435f.glb`](models/parts/llm_gen_aux_shield_254_f5435f.glb) |
+| `GXM-GEN-DPK-2046` | **OZ-00MS2 Tallgeese II Dorsal Vernier Booster Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `9da2332b2203…` | [`llm_gen_dorsal_pack_254_f5e4e2.glb`](models/parts/llm_gen_dorsal_pack_254_f5e4e2.glb) |
+| `GXM-GEN-HED-2047` | **Barbatos Reactor Sensor Crown Mk.II** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `5d84926e2071…` | [`llm_gen_head_sensor_255_a28ded.glb`](models/parts/llm_gen_head_sensor_255_a28ded.glb) |
+| `GXM-GEN-CHS-2048` | **ZGMF-X13A Providence DRAGOON Pectoral Cowl** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 1,850 kg | `de07ac07d4f6…` | [`llm_gen_chest_armor_255_eee0df.glb`](models/parts/llm_gen_chest_armor_255_eee0df.glb) |
+| `GXM-GEN-SHL-2049` | **Kimaris Dual-Beam Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 950 kg | `27763bbf7d34…` | [`llm_gen_shoulder_pods_255_fc5740.glb`](models/parts/llm_gen_shoulder_pods_255_fc5740.glb) |
+| `GXM-GEN-WST-2050` | **MS-18E Kämpfer Einhaugen Rapid Strike Hip Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 840 kg | `2b34b1ba3b21…` | [`llm_gen_waist_ordnance_255_f7bdb0.glb`](models/parts/llm_gen_waist_ordnance_255_f7bdb0.glb) |
+| `GXM-GEN-LEG-2051` | **RX-78-02 HP‑24 Federation Calf Propulsion Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,200 kg | `3a8a527c473a…` | [`llm_gen_leg_thrusters_255_70f66b.glb`](models/parts/llm_gen_leg_thrusters_255_70f66b.glb) |
