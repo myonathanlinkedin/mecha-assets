@@ -2,7 +2,7 @@
 
 > **Lean Public Binary Asset Store for the 3D Agentic Mecha WebGL Viewer**  
 > **Live 3D WebGL Engineering Hangar:** [https://myonathanlinkedin.github.io/mecha.html](https://myonathanlinkedin.github.io/mecha.html)  
-> **Last Synchronized:** `2027-01-02 05:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `2061`
+> **Last Synchronized:** `2027-01-02 09:03 UTC` • **Baselines:** `2` • **Active Modular GLBs:** `2071`
 
 ---
 
@@ -21,7 +21,7 @@ mecha-assets/
 
 ---
 
-## 🦾 Active 8-Zone Modular Parts Catalog (2061 Compiled GLBs)
+## 🦾 Active 8-Zone Modular Parts Catalog (2071 Compiled GLBs)
 
 | Serial | Part Name | Body Zone (`UHIS`) | Physical Adapter | Mass | SHA-256 | Binary GLB |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -2086,3 +2086,13 @@ mecha-assets/
 | `GXM-GEN-LEG-2059` | **RX-78-02 Hathaway Calf Ram Stabilizer Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 840 kg | `ba5580280c03…` | [`llm_gen_leg_thrusters_256_c285ff.glb`](models/parts/llm_gen_leg_thrusters_256_c285ff.glb) |
 | `GXM-GEN-WPN-2060` | **RX-78-02 Auxiliary Heavy Magnum 'Side-7 Storm'** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 1,850 kg | `81281f527078…` | [`llm_gen_aux_weapon_256_72d6fe.glb`](models/parts/llm_gen_aux_weapon_256_72d6fe.glb) |
 | `GXM-GEN-SHD-2061` | **GAT-X207 Mirage Colloid Forearm Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 1,200 kg | `aab7e913b6e9…` | [`llm_gen_aux_shield_256_9ac714.glb`](models/parts/llm_gen_aux_shield_256_9ac714.glb) |
+| `GXM-GEN-DPK-2062` | **GAT-X105 Aile Striker Thruster Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,200 kg | `754c98d3dc37…` | [`llm_gen_dorsal_pack_256_df09d7.glb`](models/parts/llm_gen_dorsal_pack_256_df09d7.glb) |
+| `GXM-GEN-HED-2063` | **LM314V21 Victory 2 Core Block Sensor Crown** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 950 kg | `7ef71a4b58d3…` | [`llm_gen_head_sensor_257_78e21a.glb`](models/parts/llm_gen_head_sensor_257_78e21a.glb) |
+| `GXM-GEN-CHS-2064` | **ORX-005 Gaplant Magnet-Coated Gamma Pectoral Kit** | `chest_armor` (`HP-09`) | `ADP-HP09-PECTORAL` | 4,850 kg | `e7513725eb88…` | [`llm_gen_chest_armor_257_c47ec4.glb`](models/parts/llm_gen_chest_armor_257_c47ec4.glb) |
+| `GXM-GEN-SHL-2065` | **XM-X1 Jupiter Gravity Thruster Shoulder Array** | `shoulder_pods` (`HP-03`) | `ADP-HP03-SHOULDER` | 1,800 kg | `c4f27e30593d…` | [`llm_gen_shoulder_pods_257_62390b.glb`](models/parts/llm_gen_shoulder_pods_257_62390b.glb) |
+| `GXM-GEN-WST-2066` | **ZGMF-X09A Justice Gundam HP‑13 Waist Thruster‑Rail‑Ambac Pack** | `waist_ordnance` (`HP-13`) | `ADP-HP13-WAIST` | 1,200 kg | `a25a523b32c1…` | [`llm_gen_waist_ordnance_257_43aeb6.glb`](models/parts/llm_gen_waist_ordnance_257_43aeb6.glb) |
+| `GXM-GEN-LEG-2067` | **RX-78-02 Gundam Gouf Cobalt Calf Propulsion Kit** | `leg_thrusters` (`HP-24`) | `ADP-HP24-CALF` | 1,800 kg | `300da70a3220…` | [`llm_gen_leg_thrusters_257_70b5d6.glb`](models/parts/llm_gen_leg_thrusters_257_70b5d6.glb) |
+| `GXM-GEN-WPN-2068` | **RX-78-02 Auxiliary Hyper-Bazooka Scythe Mk.I** | `aux_weapon` (`HP-11`) | `ADP-HP11-WEAPON` | 820 kg | `1c61cf013433…` | [`llm_gen_aux_weapon_257_c5e200.glb`](models/parts/llm_gen_aux_weapon_257_c5e200.glb) |
+| `GXM-GEN-SHD-2069` | **GN-002 Dynames GN-Shear Mantle Forearm Shield** | `aux_shield` (`HP-07`) | `ADP-HP07-FOREARM` | 840 kg | `172f9442fbf4…` | [`llm_gen_aux_shield_257_0f5f42.glb`](models/parts/llm_gen_aux_shield_257_0f5f42.glb) |
+| `GXM-GEN-DPK-2070` | **Freedom Gundam Aerial Harmony Dorsal Pack** | `dorsal_pack` (`HP-00`) | `ADP-HP00-DORSAL` | 1,800 kg | `3257f0ceb13d…` | [`llm_gen_dorsal_pack_257_388f16.glb`](models/parts/llm_gen_dorsal_pack_257_388f16.glb) |
+| `GXM-GEN-HED-2071` | **Impulse Gundam Sensor Crown (Recon + Ears + Cooling Crest)** | `head_sensor` (`HP-01`) | `ADP-HP01-CRANIAL` | 1,200 kg | `2ecd52ab9f2b…` | [`llm_gen_head_sensor_258_626c2c.glb`](models/parts/llm_gen_head_sensor_258_626c2c.glb) |
